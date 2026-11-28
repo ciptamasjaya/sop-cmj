@@ -75,3 +75,6 @@
 
 
 | 2026-11-28 | Batch Warehouse Truck & Material Handling: reach truck, reach truck operation, order picker, powered/manual pallet truck, battery charging, warehouse pedestrian traffic dan loading dock/ramp | 8 draft instruksi teknis di branch `docs/forklift-warehouse-truck-batch-2`; inspeksi, konfigurasi, grade/ramp, charging, traffic control dan emergency response harus divalidasi dengan OEM, regulasi dan risk assessment site |
+
+
+| 2026-11-28 | Batch Forklift Safety Special: fork/mast inspection, load stability, pedestrian interaction, LPG refueling, emergency response dan slope operation | 6 draft instruksi teknis; acceptance criteria fork dan operasi ramp harus mengikuti OEM/regulasi, hindari parameter universal; emergency dan segregasi pedestrian dibahas terpisah |
