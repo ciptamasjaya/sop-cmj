@@ -1,0 +1,48 @@
+# Register Audit dan Perbaikan Substansial Dokumen SOP
+
+> Dokumen kerja untuk mencatat audit, prioritas, keputusan, dan progres revisi Markdown agar pekerjaan berkelanjutan dan tidak hilang saat percakapan berakhir.
+> 
+> **Status:** Audit awal  
+> **Basis audit:** Markdown hasil konversi PDF pada `MARKDOWN/` (commit `c3b2ff7`)  
+> **Prinsip:** Markdown saat ini diperlakukan sebagai transkripsi sumber, bukan otomatis sebagai SOP yang sudah tervalidasi. Revisi teknis harus diverifikasi terhadap peraturan, standar, manual alat, kompetensi personel, dan praktik keselamatan yang relevan.
+
+## Dokumen yang masuk audit
+
+| Dokumen | Prioritas awal | Status | Alasan / fokus audit |
+|---|---|---|---|
+| [SOP BIDANG PAA.md](SOP%20BIDANG%20PAA.md) | P1 – tinggi | Belum direvisi | Ruang lingkup berbagai jenis PAA terlalu luas bila prosedur generik; perlu metode per jenis alat, pemeriksaan dokumen, inspeksi, pengujian, kriteria penerimaan, keselamatan, dan rekaman yang dapat dilaksanakan. |
+| [SOP BIDANG PTP.md](SOP%20BIDANG%20PTP.md) | P1 – tinggi | Belum direvisi | File sangat besar dan terdiri atas ITP, prosedur dan checklist berbagai mesin/jenis pekerjaan; perlu inventarisasi struktur, pemisahan/penataan materi, kriteria inspeksi dan pengujian, serta konsistensi. Jangan menghilangkan checklist teknis. |
+| [SOP BIDANG PUBT.md](SOP%20BIDANG%20PUBT.md) | P1 – tinggi | Belum direvisi | SOP induk singkat dan petunjuk boiler/bejana/compressor serta ITP bercampur; perlu kejelasan alur proses, referensi dokumen terkendali, tanggung jawab, dan batas prosedur induk vs petunjuk spesifik. |
+| [SOP BIDANG PENANGGULANGAN KEBAKARAN.md](SOP%20BIDANG%20PENANGGULANGAN%20KEBAKARAN.md) | P1 – tinggi | Belum direvisi | Prosedur hydrant/fire alarm perlu metode pemeriksaan terstruktur, parameter/kriteria, urutan pengujian, koordinasi dan pengamanan sistem, dokumentasi, serta tindak lanjut temuan. |
+| [SOP BIDANG ELEVATOR DAN ESKALATOR.md](SOP%20BIDANG%20ELEVATOR%20DAN%20ESKALATOR.md) | P1 – tinggi | Belum direvisi | Dokumen memuat dua prosedur dan lampiran/JSA; perlu kontrol keselamatan kerja yang rinci, urutan dan metode pengujian, kriteria hasil, koordinasi operator, pengamanan, serta pemeriksaan konsistensi JSA. |
+
+## Temuan awal lintas dokumen
+
+1. **Transkripsi bukan validasi:** penanda halaman dan isi PDF dipertahankan. Kesalahan OCR, ejaan, pengulangan, tabel yang kehilangan struktur, dan teks yang terpotong perlu dikoreksi dengan merujuk sumber PDF.
+2. **Kriteria penerimaan belum konsisten atau belum eksplisit:** setiap metode pemeriksaan/pengujian perlu menyatakan dasar kriteria, metode, alat ukur, satuan, rekaman, dan penanganan hasil yang tidak memenuhi—sesuai jenis alat dan standar yang berlaku.
+3. **Keselamatan kerja perlu menjadi bagian prosedur operasional:** analisis bahaya, izin kerja, isolasi energi/LOTO, pengamanan area, koordinasi pemilik/operator, batas kondisi aman, dan prosedur penghentian kerja harus disesuaikan dengan kegiatan sebenarnya.
+4. **Pembagian dokumen perlu jelas:** SOP utama, petunjuk pelaksanaan, checklist, ITP, JSA, dan formulir laporan harus saling merujuk tanpa duplikasi atau kontradiksi.
+5. **Kendali dokumen:** setiap revisi perlu mempertahankan identitas dokumen, revisi, persetujuan, rekam perubahan, serta penelusuran ke sumber.
+
+## Urutan kerja
+
+- [ ] Tahap 1 — Audit mendalam dan perbaikan PAA.
+- [ ] Tahap 2 — Audit mendalam PTP; inventarisasi konten dan checklist sebelum perubahan besar.
+- [ ] Tahap 3 — Perbaikan PUBT dan penataan hubungan SOP induk dengan petunjuk boiler, bejana tekan, compressor.
+- [ ] Tahap 4 — Perbaikan SOP Proteksi Kebakaran.
+- [ ] Tahap 5 — Perbaikan SOP Elevator dan Eskalator.
+- [ ] Tahap 6 — Review silang seluruh dokumen, referensi, terminologi, keselamatan, format, dan rekaman.
+- [ ] Tahap 7 — Pembaruan register ini dengan status, PR, commit, keputusan, dan item yang masih menunggu verifikasi.
+
+## Catatan keselamatan dan validasi
+
+- Revisi tidak boleh mengarang nilai batas, toleransi, faktor uji, tekanan, beban, interval, atau kriteria kelayakan. Nilai harus dapat ditelusuri ke sumber resmi, standar yang berlaku, spesifikasi pabrikan, atau dasar teknis yang disetujui.
+- Jika sumber lama bertentangan dengan persyaratan terkini atau sumber teknis lain, catat isu tersebut dan lakukan verifikasi sebelum menetapkan teks pengganti.
+- Revisi substansial adalah usulan untuk review dan persetujuan internal, bukan otomatis berlaku sebagai dokumen terkendali.
+- Checklist dan lampiran operasional yang masih berguna harus dipertahankan atau direkonstruksi, bukan dibuang hanya demi merapikan dokumen.
+
+## Log aktivitas
+
+| Tanggal | Aktivitas | Status / referensi |
+|---|---|---|
+| 2026-11-28 | Audit awal lima file Markdown; dibuat register dan urutan perbaikan | Audit awal; branch `review/perbaikan-substansial-sop-markdown` |
