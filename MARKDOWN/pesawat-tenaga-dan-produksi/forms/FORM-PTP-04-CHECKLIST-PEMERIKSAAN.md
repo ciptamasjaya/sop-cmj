@@ -1,6 +1,6 @@
 # Form PTP-04 — Checklist / Form Pemeriksaan PTP
 
-> **Status: TEMPLATE INDUK TELAH DITINJAU — BELUM DISETUJUI.** Form ini adalah kerangka pengendalian checklist. Item teknis harus dibuat per kelompok/tipe PTP dan divalidasi SME; jangan menggunakan satu checklist generik sebagai kriteria universal.
+> **Status: TEMPLATE INDUK TELAH DITINJAU — BELUM DISETUJUI.** Form ini adalah kerangka pengendalian checklist lintas kelompok. Item teknis harus dibuat per kelompok/tipe PTP dan divalidasi SME; jangan menggunakan satu checklist generik sebagai kriteria universal.
 
 ## A. Identitas
 | Isian | Keterangan |
@@ -31,5 +31,18 @@ Tetapkan definisi status sebelum digunakan. Minimal bedakan: sesuai/diterima, ti
 ## E. Pernyataan keterbatasan
 Catat area yang tidak diakses, data yang tidak tersedia, pengujian yang tidak dilakukan, kondisi operasi yang membatasi, dan pengaruhnya terhadap kesimpulan.
 
-## F. Pengesahan
+## F. Checklist khusus Mesin Perkakas dan Produksi
+Tujuh checklist terpisah telah direkonstruksi sebagai turunan dari template induk ini. Pilih hanya checklist yang sesuai dengan jenis dan konfigurasi mesin:
+
+1. [FORM-PTP-MP-01 — Mesin Bubut (Konvensional/CNC)](FORM-PTP-MP-01-CHECKLIST-MESIN-BUBUT.md)
+2. [FORM-PTP-MP-02 — Mesin Frais](FORM-PTP-MP-02-CHECKLIST-MESIN-FRAIS.md)
+3. [FORM-PTP-MP-03 — Mesin Molding](FORM-PTP-MP-03-CHECKLIST-MESIN-MOLDING.md)
+4. [FORM-PTP-MP-04 — Mesin Sekrap](FORM-PTP-MP-04-CHECKLIST-MESIN-SEKRAP.md)
+5. [FORM-PTP-MP-05 — Mesin Bor](FORM-PTP-MP-05-CHECKLIST-MESIN-BOR.md)
+6. [FORM-PTP-MP-06 — Mesin Gerinda](FORM-PTP-MP-06-CHECKLIST-MESIN-GERINDA.md)
+7. [FORM-PTP-MP-07 — Mesin Gergaji](FORM-PTP-MP-07-CHECKLIST-MESIN-GERGAJI.md)
+
+**Batas status:** ketujuh checklist merupakan hasil rekonstruksi yang telah ditinjau berbasis transkripsi sumber halaman 16–43. Daftar tautan ini tidak menyatakan dokumen telah diverifikasi terhadap PDF visual, divalidasi SME, disetujui, atau berlaku operasional.
+
+## G. Pengesahan
 Pemeriksa: ____  Reviewer teknis: ____  Wakil pemilik/pengelola (bila dipersyaratkan): ____  Tanggal: ____
