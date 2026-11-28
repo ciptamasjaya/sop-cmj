@@ -1,6 +1,6 @@
 # Form PTP-03 — Job Safety Analysis / Risk Assessment
 
-> **Status: TEMPLATE DRAFT — BELUM DISETUJUI.** Kajian wajib divalidasi terhadap kondisi lapangan dan prosedur K3 pemilik/pengelola. Bukan pengganti izin kerja, HIRADC perusahaan, atau prosedur tanggap darurat lokasi.
+> **Status: TEMPLATE TELAH DITINJAU — BELUM DISETUJUI.** Kajian wajib divalidasi terhadap kondisi lapangan dan prosedur K3 pemilik/pengelola. Bukan pengganti izin kerja, HIRADC perusahaan, atau prosedur tanggap darurat lokasi.
 
 ## A. Identitas pekerjaan
 | Isian | Keterangan |

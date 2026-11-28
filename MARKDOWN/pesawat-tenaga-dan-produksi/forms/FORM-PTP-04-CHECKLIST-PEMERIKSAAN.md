@@ -1,6 +1,6 @@
 # Form PTP-04 — Checklist / Form Pemeriksaan PTP
 
-> **Status: TEMPLATE INDUK DRAFT — BELUM DISETUJUI.** Form ini adalah kerangka pengendalian checklist. Item teknis harus dibuat per kelompok/tipe PTP dan divalidasi SME; jangan menggunakan satu checklist generik sebagai kriteria universal.
+> **Status: TEMPLATE INDUK TELAH DITINJAU — BELUM DISETUJUI.** Form ini adalah kerangka pengendalian checklist. Item teknis harus dibuat per kelompok/tipe PTP dan divalidasi SME; jangan menggunakan satu checklist generik sebagai kriteria universal.
 
 ## A. Identitas
 | Isian | Keterangan |

@@ -1,6 +1,6 @@
 # SOP Khusus Riksa Uji K3 Tanur (Furnace)
 
-> **Status: DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU.** SOP ini merupakan turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah direkonstruksi dari materi sumber PTP halaman 68–82, ITP halaman 68–69, form/checklist halaman 83–99, dan JSA halaman 100–102. Identitas dokumen sumber, header, revisi, metode, kriteria teknis, dan persetujuan belum seluruhnya diverifikasi terhadap PDF asli. Nomor dokumen, revisi terkendali, tanggal berlaku, pemilik dokumen, reviewer, dan approver harus ditetapkan sebelum penerbitan. Dokumen kerja/audit tidak menjadi bagian dari SOP ini.
+> **Status: TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU.** SOP ini merupakan turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah direkonstruksi dari materi sumber PTP halaman 68–82, ITP halaman 68–69, form/checklist halaman 83–99, dan JSA halaman 100–102. Identitas dokumen sumber, header, revisi, metode, kriteria teknis, dan persetujuan belum seluruhnya diverifikasi terhadap PDF asli. Nomor dokumen, revisi terkendali, tanggal berlaku, pemilik dokumen, reviewer, dan approver harus ditetapkan sebelum penerbitan. Dokumen kerja/audit tidak menjadi bagian dari SOP ini.
 
 ## 1. Maksud dan tujuan
 
@@ -423,6 +423,6 @@ Rekonstruksi OCR yang belum diverifikasi dan disahkan tidak boleh digunakan seba
 3. Persyaratan regulasi tidak boleh dikesampingkan oleh SOP, ITP, instruksi teknis atau dokumen OEM.
 4. Bila ditemukan konflik antara dokumen, standar, desain/OEM, atau kondisi aktual, hentikan bagian pekerjaan yang terdampak dan eskalasikan kepada penanggung jawab teknis/pemilik dokumen.
 5. Perubahan SOP ini harus ditinjau dampaknya terhadap SOP Payung PTP, SOP kelompok PTP lainnya, ITP, checklist, JSA dan dokumen pendukung.
-6. Status draft SOP payung atau SOP kelompok lain tidak menjadi persetujuan otomatis atas SOP ini.
+6. Status "TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU" pada SOP payung atau SOP kelompok lain tidak menjadi persetujuan otomatis atas SOP ini.
 
 > Naskah ini memerlukan verifikasi visual PDF sumber, review SME furnace/process safety, validasi legal dan teknis, validasi lapangan, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.

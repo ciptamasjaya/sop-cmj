@@ -6,7 +6,7 @@
 
 Bab 7.3 **lengkap secara cakupan dan struktur**: kesembilan butir yang tercantum di dalamnya masing-masing memiliki satu template, `FORM-PTP-01` sampai `FORM-PTP-09`, di folder `../forms/`. Tautan dari Bab 7.3 ke kesembilan template aktif, dan README mengindeks kesembilan template tersebut.
 
-Kesembilan template masih berstatus **draft, belum disetujui**. Bab 7.3 menyatakan bahwa template belum berstatus dokumen terkendali/berlaku sampai nomor, revisi, pemilik, reviewer, approver, dan persetujuan formal ditetapkan; checklist teknis rinci, metode, acceptance criteria, frekuensi, parameter, dan batas ukur masih harus ditentukan per jenis serta konfigurasi unit. SOP payung dan keempat SOP khusus juga masih berstatus **DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU** menurut bagian 15.
+Kesembilan template masih berstatus **telah ditinjau, belum disetujui**. Bab 7.3 menyatakan bahwa template belum berstatus dokumen terkendali/berlaku sampai nomor, revisi, pemilik, reviewer, approver, dan persetujuan formal ditetapkan; checklist teknis rinci, metode, acceptance criteria, frekuensi, parameter, dan batas ukur masih harus ditentukan per jenis serta konfigurasi unit. SOP payung dan keempat SOP khusus juga berstatus **TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU** menurut bagian 15.
 
 **Kesimpulan: cakupan dan struktur Bab 7.3 sudah lengkap (9/9); paket dokumen perencanaan yang sah dan siap dipakai operasional belum tersedia.**
 

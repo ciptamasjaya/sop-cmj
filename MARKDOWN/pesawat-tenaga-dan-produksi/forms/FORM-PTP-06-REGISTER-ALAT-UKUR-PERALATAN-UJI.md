@@ -1,6 +1,6 @@
 # Form PTP-06 — Daftar Alat Ukur dan Peralatan Uji
 
-> **Status: TEMPLATE DRAFT — BELUM DISETUJUI.** Persyaratan kalibrasi/verifikasi ditentukan berdasarkan alat, penggunaan, metode, regulasi, standar, dan sistem mutu yang berlaku; tidak diasumsikan sama untuk semua alat.
+> **Status: TEMPLATE TELAH DITINJAU — BELUM DISETUJUI.** Persyaratan kalibrasi/verifikasi ditentukan berdasarkan alat, penggunaan, metode, regulasi, standar, dan sistem mutu yang berlaku; tidak diasumsikan sama untuk semua alat.
 
 ## A. Identitas pekerjaan
 Nomor pekerjaan: ____  Objek/unit: ____  Lokasi: ____  Tanggal: ____

@@ -1,6 +1,6 @@
 # SOP Khusus Riksa Uji K3 Transmisi Tenaga Mekanik
 
-> **Status: DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU.** SOP khusus ini merupakan turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah disusun dengan merekonstruksi materi prosedur, ITP, checklist, dan JSA transmisi tenaga mekanik pada transkripsi sumber PTP halaman 47–67. Identitas dokumen, nomor revisi terkendali, tanggal berlaku, validasi teknis/legal, serta persetujuan formal belum ditetapkan. Dokumen kerja, audit, dan progres tidak menjadi bagian dari SOP ini.
+> **Status: TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU.** SOP khusus ini merupakan turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah disusun dengan merekonstruksi materi prosedur, ITP, checklist, dan JSA transmisi tenaga mekanik pada transkripsi sumber PTP halaman 47–67. Identitas dokumen, nomor revisi terkendali, tanggal berlaku, validasi teknis/legal, serta persetujuan formal belum ditetapkan. Dokumen kerja, audit, dan progres tidak menjadi bagian dari SOP ini.
 
 ## 1. Maksud dan tujuan
 
@@ -346,6 +346,6 @@ Dokumen sumber yang belum diverifikasi dan disahkan tidak boleh digunakan sebaga
 2. Jika terjadi perbedaan antara SOP payung, SOP ini, ITP, instruksi teknis, drawing/OEM, atau dokumen sumber, pekerjaan yang terdampak ditahan dan perbedaan dieskalasikan kepada penanggung jawab teknis/pemilik dokumen.
 3. Persyaratan regulasi yang berlaku tidak boleh dikesampingkan oleh SOP, ITP, atau instruksi internal.
 4. Perubahan SOP ini harus ditinjau dampaknya terhadap SOP Payung PTP, SOP mesin perkakas dan produksi, SOP penggerak mula, dokumen ITP/checklist/JSA, serta prosedur mesin induk.
-5. Status draft SOP payung dan SOP terkait tidak menjadi persetujuan otomatis atas SOP ini.
+5. Status "TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU" pada SOP payung dan SOP terkait tidak menjadi persetujuan otomatis atas SOP ini.
 
-> Draft ini memerlukan review SME, validasi legal dan teknis, verifikasi visual PDF sumber, validasi lapangan, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.
+> Naskah hasil peninjauan ini memerlukan review SME, validasi legal dan teknis, verifikasi visual PDF sumber, validasi lapangan, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.

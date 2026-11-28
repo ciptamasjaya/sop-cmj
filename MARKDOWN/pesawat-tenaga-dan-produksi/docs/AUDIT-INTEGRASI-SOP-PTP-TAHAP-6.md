@@ -2,7 +2,9 @@
 
 > **Dokumen kerja audit; bukan SOP dan bukan persetujuan teknis.** Audit ini memeriksa struktur repositori, pemisahan artefak, hubungan antar-SOP, indeks, dan konsistensi status berdasarkan isi Markdown pada branch `main` setelah merge PR #12. Audit ini bukan verifikasi visual PDF sumber, legal opinion, SME review, atau validasi lapangan.
 
-> **Pembaruan (`e846d53`, 28 November 2026):** setelah snapshot audit diambil, Bab 7.3 SOP Payung dihubungkan ke sembilan template draft di folder `../forms/`. Temuan dan kesimpulan Tahap 6 tetap merupakan kondisi pada `891050b`; pembaruan ini hanya mencatat perubahan struktur dan status yang sudah dapat dibuktikan dari repositori. Status draft tidak berubah.
+> **Pembaruan (`e846d53`, 28 November 2026):** setelah snapshot audit diambil, Bab 7.3 SOP Payung dihubungkan ke sembilan template di folder `../forms/`. Temuan dan kesimpulan Tahap 6 tetap merupakan kondisi pada `891050b`; pembaruan ini hanya mencatat perubahan struktur dan status yang sudah dapat dibuktikan dari repositori.
+
+> **Pembaruan status (28 November 2026):** kelima SOP dan sembilan template telah ditinjau secara struktural. Label terkini adalah "TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU" untuk SOP dan "TEMPLATE TELAH DITINJAU — BELUM DISETUJUI" untuk form. Peninjauan ini bukan persetujuan teknis, legal, atau operasional; temuan Tahap 6 tetap berlaku pada snapshot `891050b`.
 
 ## 1. Identitas audit
 
@@ -20,7 +22,7 @@ Struktur PTP pada repositori telah mengikuti pemisahan sumber, naskah SOP, catat
 | `source/` | Transkripsi sumber asli | Ada `../source/SOP-BIDANG-PTP.md` sebagai sumber transkripsi 139 halaman |
 | `sop/` | Naskah SOP hasil rekonstruksi | Ada 5 naskah: 1 SOP payung dan 4 SOP kelompok |
 | `docs/` | Dokumen kerja, rekonstruksi, audit, inventaris, discrepancy dan validasi | Dokumen kerja PTP berada di sini; bukan bagian dari naskah SOP |
-| `forms/` | Template draft pendukung Bab 7.3 SOP Payung | Sembilan template `FORM-PTP-01` sampai `FORM-PTP-09` tersedia; belum disetujui |
+| `forms/` | Template pendukung Bab 7.3 SOP Payung (saat itu draft) | Sembilan template `FORM-PTP-01` sampai `FORM-PTP-09` tersedia; belum disetujui |
 
 Lima naskah pada `sop/`:
 1. `../sop/SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md`
@@ -31,7 +33,7 @@ Lima naskah pada `sop/`:
 
 **Kesimpulan struktur:** pembagian folder sudah benar secara arsitektur. SOP khusus tidak ditempatkan di `docs/`; dokumen rekonstruksi/audit tidak dimasukkan ke `sop/`. ITP, checklist, JSA, prosedur NDT dan test record tetap diperlakukan sebagai artefak terpisah yang perlu dibuat/dikendalikan sesuai kebutuhan, bukan dianggap otomatis telah tersedia sebagai dokumen operasional.
 
-Pada `e846d53`, artefak pendukung Bab 7.3 diberi folder tersendiri, `../forms/`, dan seluruh sembilan template ditautkan dari Bab 7.3 SOP Payung. Penempatan ini menjaga pemisahan antara naskah SOP, catatan kerja, dan instrumen pelaksanaan. Karena template masih draft, kesimpulan di atas tetap berlaku.
+Pada `e846d53`, artefak pendukung Bab 7.3 diberi folder tersendiri, `../forms/`, dan seluruh sembilan template ditautkan dari Bab 7.3 SOP Payung. Penempatan ini menjaga pemisahan antara naskah SOP, catatan kerja, dan instrumen pelaksanaan. Karena template saat itu masih draft, kesimpulan di atas tetap berlaku.
 
 ## 3. Integrasi SOP payung dan SOP khusus
 
@@ -100,8 +102,8 @@ ID yang konsisten tidak berarti discrepancy telah ditutup. Status setiap item ha
 | PTP-I02 | Lima SOP PTP tersedia: payung dan empat kelompok | Cakupan struktur empat kelompok telah terwakili | Pertahankan relasi payung–khusus; lakukan review teknis per kelompok |
 | PTP-I03 | README mengindeks lima SOP dan dokumen penyusunan utama, tetapi belum menjadi katalog lengkap seluruh dokumen kerja/rekonstruksi PTP | Pembaca belum memperoleh satu titik masuk untuk seluruh artefak kerja | Tambahkan tautan audit integrasi; bila diperlukan, buat katalog docs terpisah setelah inventaris final |
 | PTP-I04 | Register discrepancy memiliki ID PTP-D001–PTP-D012 yang konsisten, tetapi item-item substantif masih terbuka | Risiko gap sumber/teknis dianggap selesai hanya karena SOP telah disusun | Pertahankan status terbuka sampai bukti verifikasi tersedia |
-| PTP-I05 | Semua naskah masih berstatus draft dan belum berlaku | Tidak boleh digunakan sebagai prosedur operasional yang disahkan | Lengkapi legal review, SME review, validasi lapangan, approval dan document control |
-| PTP-I06 | ITP, checklist, JSA, prosedur NDT dan test record disebut sebagai dokumen terkait/terpisah, tetapi audit ini tidak membuktikan bahwa paket terkendali untuk seluruh kelompok telah diterbitkan | Pelaksanaan belum dapat mengandalkan keberadaan artefak pendukung yang belum disahkan | Inventaris, susun, review, beri ID/revisi, dan setujui artefak berdasarkan scope layanan. Sembilan template draft Bab 7.3 di `../forms/` telah tersedia pasca-snapshot, tetapi belum disahkan |
+| PTP-I05 | Semua naskah berstatus draft dan belum berlaku pada snapshot audit | Tidak boleh digunakan sebagai prosedur operasional yang disahkan | Lengkapi legal review, SME review, validasi lapangan, approval dan document control |
+| PTP-I06 | ITP, checklist, JSA, prosedur NDT dan test record disebut sebagai dokumen terkait/terpisah, tetapi audit ini tidak membuktikan bahwa paket terkendali untuk seluruh kelompok telah diterbitkan | Pelaksanaan belum dapat mengandalkan keberadaan artefak pendukung yang belum disahkan | Inventaris, susun, review, beri ID/revisi, dan setujui artefak berdasarkan scope layanan. Sembilan template Bab 7.3 di `../forms/` tersedia pasca-snapshot (label terkini: telah ditinjau), tetapi belum disahkan |
 | PTP-I07 | Peta rekonstruksi menegaskan 139 halaman baru ditutup pada tahap desk review OCR; verifikasi PDF visual masih pending | Kesalahan tabel, angka, identitas, gambar atau batas halaman mungkin belum terdeteksi | Cocokkan seluruh 139 halaman PDF dengan transkripsi dan hasil rekonstruksi |
 
 ## 7. Gate sebelum penerbitan SOP
@@ -122,7 +124,7 @@ Tidak boleh menghapus peringatan draft hanya karena PR telah di-merge atau selur
 
 **Struktur dan hierarki dokumen PTP telah terintegrasi pada tingkat repositori:** sumber berada di `source/`, lima naskah SOP berada di `sop/`, dan dokumen rekonstruksi/audit berada di `docs/`. SOP Payung menjadi kerangka umum bagi empat SOP khusus. Register discrepancy memiliki penomoran konsisten PTP-D001–PTP-D012.
 
-Namun, **integrasi repositori bukan pengesahan teknis.** Verifikasi visual PDF 139 halaman, penutupan discrepancy, legal review, SME review, penyelesaian artefak pendukung, validasi lapangan dan approval formal masih merupakan pekerjaan terbuka. Seluruh lima SOP harus tetap berstatus DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU sampai gate tersebut dipenuhi. Hal yang sama berlaku untuk sembilan template Bab 7.3 yang ditambahkan setelah snapshot audit: struktur sudah lengkap, status draft dan gate persetujuan belum berubah.
+Namun, **integrasi repositori bukan pengesahan teknis.** Verifikasi visual PDF 139 halaman, penutupan discrepancy, legal review, SME review, penyelesaian artefak pendukung, validasi lapangan dan approval formal masih merupakan pekerjaan terbuka. Pada snapshot audit, seluruh lima SOP berstatus DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU; status itu belum diubah menjadi berlaku sampai gate tersebut dipenuhi. Hal yang sama berlaku untuk sembilan template Bab 7.3 yang ditambahkan setelah snapshot audit: struktur sudah lengkap, status draft dan gate persetujuan belum berubah.
 
 ---
 Audit ini menutup Tahap 6/6 untuk integrasi struktur dan dokumen kerja PTP. Audit ini tidak menutup validasi teknis, legal, sumber visual, atau penerbitan operasional.

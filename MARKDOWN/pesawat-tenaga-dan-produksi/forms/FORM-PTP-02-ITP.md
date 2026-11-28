@@ -1,6 +1,6 @@
 # Form PTP-02 — Inspection and Test Plan (ITP)
 
-> **Status: TEMPLATE DRAFT — BELUM DISETUJUI.** ITP wajib disesuaikan dengan objek, konfigurasi, scope, dasar teknis dan regulasi. Template ini tidak menetapkan metode, frekuensi, nilai batas, atau acceptance criteria universal.
+> **Status: TEMPLATE TELAH DITINJAU — BELUM DISETUJUI.** ITP wajib disesuaikan dengan objek, konfigurasi, scope, dasar teknis dan regulasi. Template ini tidak menetapkan metode, frekuensi, nilai batas, atau acceptance criteria universal.
 
 ## A. Identitas
 | Isian | Keterangan |

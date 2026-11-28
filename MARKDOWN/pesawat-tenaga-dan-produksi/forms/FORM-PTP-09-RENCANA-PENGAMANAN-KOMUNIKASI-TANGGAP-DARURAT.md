@@ -1,6 +1,6 @@
 # Form PTP-09 — Rencana Pengamanan Area, Komunikasi, dan Tanggap Darurat
 
-> **Status: TEMPLATE DRAFT — BELUM DISETUJUI.** Harus diselaraskan dengan emergency response plan, aturan akses, dan sistem komunikasi pemilik/pengelola lokasi.
+> **Status: TEMPLATE TELAH DITINJAU — BELUM DISETUJUI.** Harus diselaraskan dengan emergency response plan, aturan akses, dan sistem komunikasi pemilik/pengelola lokasi.
 
 ## A. Identitas
 Nomor pekerjaan: ____  Lokasi / unit: ____  Aktivitas: ____  Tanggal / shift: ____

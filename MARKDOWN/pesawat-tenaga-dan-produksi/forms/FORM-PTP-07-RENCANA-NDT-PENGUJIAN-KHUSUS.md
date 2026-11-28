@@ -1,6 +1,6 @@
 # Form PTP-07 — Rencana NDT / Pengujian Khusus
 
-> **Status: TEMPLATE DRAFT — BELUM DISETUJUI.** Tidak berisi prosedur NDT atau acceptance criteria universal. Pelaksanaan hanya berdasarkan prosedur tertulis yang sesuai, personel berkualifikasi, dan persetujuan pihak berwenang.
+> **Status: TEMPLATE TELAH DITINJAU — BELUM DISETUJUI.** Tidak berisi prosedur NDT atau acceptance criteria universal. Pelaksanaan hanya berdasarkan prosedur tertulis yang sesuai, personel berkualifikasi, dan persetujuan pihak berwenang.
 
 ## A. Identitas dan justifikasi
 | Isian | Keterangan |

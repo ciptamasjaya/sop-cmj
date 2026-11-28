@@ -1,6 +1,6 @@
 # Form PTP-05 — Register Prosedur / Instruksi Teknis Khusus
 
-> **Status: TEMPLATE DRAFT — BELUM DISETUJUI.** Register ini mengendalikan identifikasi dan kelayakan prosedur yang dipakai. Bukan pengganti isi prosedur teknis.
+> **Status: TEMPLATE TELAH DITINJAU — BELUM DISETUJUI.** Register ini mengendalikan identifikasi dan kelayakan prosedur yang dipakai. Bukan pengganti isi prosedur teknis.
 
 ## A. Register dokumen metode
 | No. | Aktivitas / metode | Dokumen / nomor / revisi | Pemilik dokumen | Dasar teknis / standar / OEM | Personel berwenang / kualifikasi | Alat / consumable | Kriteria penerimaan | Status review / persetujuan |

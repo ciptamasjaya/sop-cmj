@@ -14,15 +14,15 @@ Konversi teks dari PDF di folder `SOP/`, dikelompokkan per bidang. Tiap file has
 
 ## SOP hasil rekonstruksi
 
-- Pesawat Tenaga dan Produksi — [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](pesawat-tenaga-dan-produksi/sop/SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md) (**draft; belum disahkan**).
-- Mesin Perkakas dan Produksi — [SOP Riksa Uji Mesin Perkakas dan Produksi](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-MESIN-PERKAKAS-DAN-PRODUKSI.md) (**draft; belum disahkan; berada di bawah SOP payung**).
-- Transmisi Tenaga Mekanik — [SOP Riksa Uji Transmisi Tenaga Mekanik](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TRANSMISI-TENAGA-MEKANIK.md) (**draft; belum disahkan; berada di bawah SOP payung**).
-- Tanur (Furnace) — [SOP Riksa Uji Tanur (Furnace)](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TANUR-FURNACE.md) (**draft; belum disahkan; berada di bawah SOP payung**).
-- Penggerak Mula — [SOP Riksa Uji Penggerak Mula](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-PENGGERAK-MULA.md) (**draft; belum disahkan; berada di bawah SOP payung**).
+- Pesawat Tenaga dan Produksi — [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](pesawat-tenaga-dan-produksi/sop/SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md) (**telah ditinjau; belum disahkan**).
+- Mesin Perkakas dan Produksi — [SOP Riksa Uji Mesin Perkakas dan Produksi](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-MESIN-PERKAKAS-DAN-PRODUKSI.md) (**telah ditinjau; belum disahkan; berada di bawah SOP payung**).
+- Transmisi Tenaga Mekanik — [SOP Riksa Uji Transmisi Tenaga Mekanik](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TRANSMISI-TENAGA-MEKANIK.md) (**telah ditinjau; belum disahkan; berada di bawah SOP payung**).
+- Tanur (Furnace) — [SOP Riksa Uji Tanur (Furnace)](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TANUR-FURNACE.md) (**telah ditinjau; belum disahkan; berada di bawah SOP payung**).
+- Penggerak Mula — [SOP Riksa Uji Penggerak Mula](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-PENGGERAK-MULA.md) (**telah ditinjau; belum disahkan; berada di bawah SOP payung**).
 
 ## Formulir perencanaan PTP
 
-Sembilan template pendukung untuk implementasi Bab 7.3 SOP Payung PTP (seluruhnya berstatus draft, belum disahkan):
+Sembilan template pendukung untuk implementasi Bab 7.3 SOP Payung PTP (seluruhnya berstatus telah ditinjau, belum disahkan):
 
 - [FORM-PTP-01 — Rencana kerja dan personel](pesawat-tenaga-dan-produksi/forms/FORM-PTP-01-RENCANA-KERJA-DAN-PERSONEL.md)
 - [FORM-PTP-02 — ITP](pesawat-tenaga-dan-produksi/forms/FORM-PTP-02-ITP.md)
@@ -36,7 +36,9 @@ Sembilan template pendukung untuk implementasi Bab 7.3 SOP Payung PTP (seluruhny
 
 Audit integrasi PTP Tahap 6: [AUDIT-INTEGRASI-SOP-PTP-TAHAP-6.md](pesawat-tenaga-dan-produksi/docs/AUDIT-INTEGRASI-SOP-PTP-TAHAP-6.md) — audit struktur, hierarki SOP payung/khusus, pemisahan dokumen kerja, dan gate validasi sebelum penerbitan.
 
-Catatan cakupan Bab 7.3: [CATATAN-CAKUPAN-DOKUMEN-PERENCANAAN-7-3.md](pesawat-tenaga-dan-produksi/docs/CATATAN-CAKUPAN-DOKUMEN-PERENCANAAN-7-3.md) — kesesuaian sembilan butir dengan template dan status draftnya.
+Catatan cakupan Bab 7.3: [CATATAN-CAKUPAN-DOKUMEN-PERENCANAAN-7-3.md](pesawat-tenaga-dan-produksi/docs/CATATAN-CAKUPAN-DOKUMEN-PERENCANAAN-7-3.md) — kesesuaian sembilan butir dengan template dan status peninjauannya.
+
+Catatan peninjauan SOP dan form: [CATATAN-PENINJAUAN-SOP-DAN-FORM-PTP.md](pesawat-tenaga-dan-produksi/docs/CATATAN-PENINJAUAN-SOP-DAN-FORM-PTP.md) — dasar perubahan label status menjadi "telah ditinjau, belum disetujui dan belum berlaku".
 
 Dokumen kerja PTP: [WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md), [WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md](pesawat-tenaga-dan-produksi/docs/WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md), [WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md), [WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md), dan [WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md).
 

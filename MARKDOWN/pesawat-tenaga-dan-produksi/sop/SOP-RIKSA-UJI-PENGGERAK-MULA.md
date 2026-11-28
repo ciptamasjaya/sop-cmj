@@ -1,6 +1,6 @@
 # SOP Khusus Riksa Uji K3 Penggerak Mula
 
-> **Status: DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU.** SOP ini merupakan turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah disusun dari rekonstruksi sumber PTP halaman 103–139: ITP halaman 103–104, prosedur halaman 105–116, form/checklist unit halaman 117–136, dan JSA halaman 137–139. Identitas, tabel, metode, kriteria teknis, dan persetujuan sumber belum seluruhnya diverifikasi secara visual terhadap PDF asli. Nomor dokumen, revisi, tanggal berlaku, pemilik dokumen, reviewer, dan approver harus ditetapkan sebelum penerbitan. Dokumen kerja/audit bukan bagian dari SOP ini.
+> **Status: TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU.** SOP ini merupakan turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah disusun dari rekonstruksi sumber PTP halaman 103–139: ITP halaman 103–104, prosedur halaman 105–116, form/checklist unit halaman 117–136, dan JSA halaman 137–139. Identitas, tabel, metode, kriteria teknis, dan persetujuan sumber belum seluruhnya diverifikasi secara visual terhadap PDF asli. Nomor dokumen, revisi, tanggal berlaku, pemilik dokumen, reviewer, dan approver harus ditetapkan sebelum penerbitan. Dokumen kerja/audit bukan bagian dari SOP ini.
 
 ## 1. Maksud dan tujuan
 
@@ -463,6 +463,6 @@ Rekonstruksi OCR yang belum diverifikasi dan disahkan tidak boleh digunakan seba
 3. Persyaratan regulasi tidak boleh dikesampingkan oleh SOP, ITP, instruksi teknis atau dokumen OEM.
 4. Bila ditemukan konflik antara dokumen, standar, desain/OEM, atau kondisi aktual, hentikan bagian pekerjaan yang terdampak dan eskalasikan kepada penanggung jawab teknis/pemilik dokumen.
 5. Perubahan SOP ini harus ditinjau dampaknya terhadap SOP Payung PTP, SOP kelompok PTP lainnya, ITP, checklist, JSA dan dokumen pendukung.
-6. Status draft SOP payung atau SOP kelompok lain tidak menjadi persetujuan otomatis atas SOP ini.
+6. Status "TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU" pada SOP payung atau SOP kelompok lain tidak menjadi persetujuan otomatis atas SOP ini.
 
 > Naskah ini memerlukan verifikasi visual PDF sumber, review SME motor bakar/turbin dan rotating equipment, review NDT, validasi legal dan teknis, validasi lapangan, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.

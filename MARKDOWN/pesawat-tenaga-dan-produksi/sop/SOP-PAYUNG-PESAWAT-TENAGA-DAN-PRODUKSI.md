@@ -1,6 +1,6 @@
 # SOP Payung Riksa Uji Pesawat Tenaga dan Produksi
 
-> **Status dokumen: DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU.** Naskah ini merupakan kerangka umum pelaksanaan jasa pemeriksaan dan pengujian Pesawat Tenaga dan Produksi (PTP) oleh CMJ. Nomor dokumen, pemilik dokumen, revisi terkendali, tanggal berlaku, pejabat pengesah, serta penyesuaian terhadap sistem manajemen CMJ harus ditetapkan sebelum penerbitan.
+> **Status dokumen: TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU.** Naskah ini merupakan kerangka umum pelaksanaan jasa pemeriksaan dan pengujian Pesawat Tenaga dan Produksi (PTP) oleh CMJ. Nomor dokumen, pemilik dokumen, revisi terkendali, tanggal berlaku, pejabat pengesah, serta penyesuaian terhadap sistem manajemen CMJ harus ditetapkan sebelum penerbitan.
 
 ## 1. Tujuan
 
@@ -152,7 +152,7 @@ Perubahan kondisi atau temuan selama pekerjaan yang memengaruhi scope, metode, k
 
 ### 7.3 Dokumen perencanaan
 
-Sebelum pekerjaan dimulai, penanggung jawab pekerjaan harus menetapkan dokumen perencanaan yang applicable berdasarkan objek, scope, metode, risiko, regulasi, kontrak, dan persyaratan pemilik/pengelola. Sembilan kelompok dokumen berikut memiliki template pada folder `forms/` bidang PTP (statusnya masih draft; lihat keterangan di bawah):
+Sebelum pekerjaan dimulai, penanggung jawab pekerjaan harus menetapkan dokumen perencanaan yang applicable berdasarkan objek, scope, metode, risiko, regulasi, kontrak, dan persyaratan pemilik/pengelola. Sembilan kelompok dokumen berikut memiliki template pada folder `forms/` bidang PTP (statusnya telah ditinjau, belum disetujui; lihat keterangan di bawah):
 
 1. **Rencana kerja dan daftar personel** — [FORM-PTP-01](../forms/FORM-PTP-01-RENCANA-KERJA-DAN-PERSONEL.md).
 2. **Inspection and Test Plan (ITP)** — [FORM-PTP-02](../forms/FORM-PTP-02-ITP.md).
@@ -168,7 +168,7 @@ Template tersebut merupakan instrumen pelaksanaan, bukan catatan rekonstruksi. T
 
 Checklist teknis rinci, prosedur metode, acceptance criteria, frekuensi, parameter, dan batas ukur harus ditetapkan untuk jenis serta konfigurasi unit berdasarkan regulasi, desain, OEM, standar/kode yang berlaku, dan review personel kompeten. Template induk tidak dengan sendirinya menjadi checklist teknis yang siap digunakan.
 
-**Status implementasi:** struktur sembilan template telah disediakan sebagai draft di folder `forms/`. Template belum berstatus dokumen terkendali/berlaku sampai nomor, revisi, pemilik, reviewer, approver, dan persetujuan formal ditetapkan.
+**Status implementasi:** struktur sembilan template telah disediakan sebagai hasil peninjauan di folder `forms/`. Template belum berstatus dokumen terkendali/berlaku sampai nomor, revisi, pemilik, reviewer, approver, dan persetujuan formal ditetapkan.
 
 ## 8. Persyaratan keselamatan sebelum dan selama pekerjaan
 
@@ -344,4 +344,4 @@ SOP ini hanya dapat diberlakukan setelah:
 - dilakukan review oleh personel/SME yang kompeten;
 - nomor dokumen, revisi, tanggal berlaku, dan persetujuan formal ditetapkan.
 
-Sebelum seluruh persyaratan tersebut dipenuhi, naskah ini tetap berstatus draft dan tidak boleh diperlakukan sebagai SOP operasional yang telah disahkan.
+Sebelum seluruh persyaratan tersebut dipenuhi, naskah ini tetap berstatus **TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU** dan tidak boleh diperlakukan sebagai SOP operasional yang telah disahkan.

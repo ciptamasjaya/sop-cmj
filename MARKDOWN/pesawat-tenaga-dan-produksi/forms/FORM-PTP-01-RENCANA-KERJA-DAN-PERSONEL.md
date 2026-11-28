@@ -1,6 +1,6 @@
 # Form PTP-01 — Rencana Kerja dan Daftar Personel
 
-> **Status: TEMPLATE DRAFT — BELUM DISETUJUI.** Bukan izin kerja, bukan penugasan personel, dan tidak menggantikan persetujuan pemilik/pengelola lokasi. Nomor formulir, revisi, pemilik, reviewer, dan approver ditetapkan melalui pengendalian dokumen CMJ.
+> **Status: TEMPLATE TELAH DITINJAU — BELUM DISETUJUI.** Bukan izin kerja, bukan penugasan personel, dan tidak menggantikan persetujuan pemilik/pengelola lokasi. Nomor formulir, revisi, pemilik, reviewer, dan approver ditetapkan melalui pengendalian dokumen CMJ.
 
 ## A. Identitas pekerjaan
 | Isian | Keterangan |

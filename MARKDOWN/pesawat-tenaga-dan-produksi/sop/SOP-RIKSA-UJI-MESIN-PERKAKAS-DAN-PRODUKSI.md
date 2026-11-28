@@ -1,6 +1,6 @@
 # SOP Khusus Riksa Uji K3 Mesin Perkakas dan Produksi
 
-> **Status: DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU.** Naskah ini merupakan SOP khusus turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah direkonstruksi dari materi prosedural dalam transkripsi sumber 139 halaman dan telah diharmonisasi pada tingkat kerangka dengan SOP payung. Nomor dokumen, revisi terkendali, tanggal berlaku, pemilik dokumen, pejabat pengesah, serta validasi legal dan teknis tetap harus ditetapkan sebelum penerbitan. Dokumen kerja, audit, dan progres tidak menjadi bagian dari SOP ini.
+> **Status: TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU.** Naskah ini merupakan SOP khusus turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah direkonstruksi dari materi prosedural dalam transkripsi sumber 139 halaman dan telah diharmonisasi pada tingkat kerangka dengan SOP payung. Nomor dokumen, revisi terkendali, tanggal berlaku, pemilik dokumen, pejabat pengesah, serta validasi legal dan teknis tetap harus ditetapkan sebelum penerbitan. Dokumen kerja, audit, dan progres tidak menjadi bagian dari SOP ini.
 
 ## 1. Maksud dan tujuan
 
@@ -493,6 +493,6 @@ SOP Payung Riksa Uji Pesawat Tenaga dan Produksi merupakan acuan tata kelola umu
 2. Rincian metode, titik pemeriksaan, parameter, dan kriteria harus ditetapkan berdasarkan regulasi yang berlaku, standar/kode yang applicable, desain, dokumen OEM, kondisi aktual, serta kompetensi dan kewenangan personel. SOP ini tidak menetapkan angka atau kriteria universal untuk seluruh mesin.
 3. Jika ditemukan perbedaan antara SOP payung, SOP ini, ITP, instruksi teknis, atau dokumen sumber, pekerjaan yang terdampak ditahan dan perbedaan dieskalasikan kepada penanggung jawab teknis/pemilik dokumen untuk ditinjau. Tidak boleh memilih ketentuan secara sepihak atau menggunakan ketentuan yang bertentangan dengan regulasi.
 4. Perubahan terhadap SOP payung atau SOP khusus harus ditinjau dampaknya terhadap dokumen lain, termasuk SOP kelompok PTP lainnya, ITP, checklist, JSA, dan formulir.
-5. Status draft SOP payung tidak dapat dianggap sebagai persetujuan otomatis atas SOP khusus ini. Kedua dokumen memerlukan review dan persetujuan formal masing-masing sebelum digunakan secara operasional.
+5. Status "TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU" pada SOP payung tidak dapat dianggap sebagai persetujuan otomatis atas SOP khusus ini. Kedua dokumen memerlukan review dan persetujuan formal masing-masing sebelum digunakan secara operasional.
 
-> Draft ini memerlukan review teknis/SME, verifikasi referensi dan applicability regulasi, pemeriksaan konsistensi terhadap sumber asli, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.
+> Naskah hasil peninjauan ini memerlukan review teknis/SME, verifikasi referensi dan applicability regulasi, pemeriksaan konsistensi terhadap sumber asli, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.

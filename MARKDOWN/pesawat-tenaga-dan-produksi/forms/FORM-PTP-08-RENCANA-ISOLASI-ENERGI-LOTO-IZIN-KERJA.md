@@ -1,6 +1,6 @@
 # Form PTP-08 — Rencana Isolasi Energi / LOTO dan Izin Kerja
 
-> **Status: TEMPLATE KOORDINASI DRAFT — BELUM DISETUJUI.** Tidak menggantikan prosedur LOTO, permit to work, atau otorisasi pemilik/pengelola. Isolasi dan pelepasan hanya dilakukan personel berwenang menurut prosedur lokasi.
+> **Status: TEMPLATE KOORDINASI TELAH DITINJAU — BELUM DISETUJUI.** Tidak menggantikan prosedur LOTO, permit to work, atau otorisasi pemilik/pengelola. Isolasi dan pelepasan hanya dilakukan personel berwenang menurut prosedur lokasi.
 
 ## A. Identitas pekerjaan
 Nomor pekerjaan: ____  Unit / sistem: ____  Lokasi: ____  Aktivitas: ____  Tanggal/shift: ____
