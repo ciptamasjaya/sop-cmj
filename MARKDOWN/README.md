@@ -124,3 +124,15 @@ Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/
 - Sumber konversi adalah folder `SOP/`, bukan `SOURCE/`. File `SOURCE/SOP BIDANG PENANGGULANGAN KEBAKARAN.pdf` terpotong dan tidak dapat dibaca; versi lengkap ada di `SOP/`.
 - `MARKDOWN/mesin-perkakas-dan-produksi/SOP-BIDANG-PTP.md` berupa lampiran tabel/checklist riksa uji, jadi formatnya lebih menyerupai teks tabel daripada prosedur naratif.
 - Judul bagian dan daftar poin sudah disesuaikan ke Markdown, tetapi isi kalimat tetap mengikuti PDF sumber, termasuk ejaan aslinya.
+
+
+Crane electrical systems dan controls:
+
+- [Electrical system inspection](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ELECTRICAL-SYSTEM-INSPECTION.md)
+- [Motor inspection](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-MOTOR-INSPECTION.md)
+- [Cable, festoon, reel dan conductor](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-CABLE-AND-CONDUCTOR.md)
+- [Grounding, bonding dan protection](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-GROUNDING-AND-PROTECTION.md)
+- [Electrical controls, pendant dan remote](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ELECTRICAL-CONTROL.md)
+- [VFD, inverter dan drive](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-VFD-AND-DRIVE.md)
+- [Electrical fault diagnosis](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ELECTRICAL-FAULT-DIAGNOSIS.md)
+- [Electrical test dan release](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ELECTRICAL-TEST-AND-RELEASE.md)
