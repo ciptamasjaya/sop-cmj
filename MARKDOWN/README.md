@@ -44,6 +44,8 @@ Catatan cakupan Bab 7.3: [CATATAN-CAKUPAN-DOKUMEN-PERENCANAAN-7-3.md](pesawat-te
 
 Catatan peninjauan SOP dan form: [CATATAN-PENINJAUAN-SOP-DAN-FORM-PTP.md](pesawat-tenaga-dan-produksi/docs/CATATAN-PENINJAUAN-SOP-DAN-FORM-PTP.md) — dasar perubahan label status menjadi "telah ditinjau, belum disetujui dan belum berlaku".
 
+Gate pengesahan PTP: [GATE-PENGESAHAN-PTP.md](pesawat-tenaga-dan-produksi/docs/GATE-PENGESAHAN-PTP.md) — tujuh bukti yang masih kurang sebelum status dapat diubah menjadi berlaku.
+
 Audit penerapan Bab 7.3 pada empat SOP khusus: [AUDIT-PENERAPAN-BAB-7-3-EMPAT-SOP-KHUSUS.md](pesawat-tenaga-dan-produksi/docs/AUDIT-PENERAPAN-BAB-7-3-EMPAT-SOP-KHUSUS.md) — penilaian artefak pendukung per kelompok PTP (snapshot `e846d53`).
 
 Dokumen kerja PTP: [WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md), [WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md](pesawat-tenaga-dan-produksi/docs/WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md), [WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md), [WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md), dan [WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md).

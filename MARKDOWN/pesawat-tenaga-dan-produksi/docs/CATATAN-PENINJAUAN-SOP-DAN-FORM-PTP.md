@@ -120,3 +120,7 @@ Branch `forms/ptp-checklist-penggerak-mula-batch-5` di-merge ke `main` dengan co
 - SOP penggerak mula §12, FORM-PTP-04, dan README ditautkan ke lima checklist. Bagian pengesahan FORM-PTP-04 tetap di akhir sebagai `J` setelah penambahan bagian `I`.
 - Generator, pressure systems, dan sistem di luar scope tidak otomatis tercakup; antarmuka harus ditentukan per unit dan disetujui.
 - Gate masih terbuka: verifikasi visual PDF halaman 117–136 (OCR, tabel, satuan, terminologi), review SME/OEM per jenis, review antarmuka listrik/pressure, legal/teknis, validasi lapangan, dan approval document control.
+
+## 12. Daftar gate pengesahan
+
+Tujuh gate yang masih kurang sebelum status dapat diubah menjadi berlaku dicatat terpisah di [GATE-PENGESAHAN-PTP.md](GATE-PENGESAHAN-PTP.md): verifikasi sumber visual, legal review, SME review, dokumen pendukung, validasi lapangan, document control, dan approval formal. Seluruh gate berstatus belum terpenuhi pada `3dae23e`; peninjauan struktural dan label "telah ditinjau" tidak menggantikan gate tersebut.
