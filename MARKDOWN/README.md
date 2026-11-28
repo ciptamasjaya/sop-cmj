@@ -14,11 +14,33 @@ Konversi teks dari PDF di folder `SOP/`, dikelompokkan per bidang. Tiap file has
 
 ## Instruksi teknis pesawat angkat dan angkut
 
+Crane dan forklift:
+
 - [Forklift](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-FORKLIFT.md)
 - [Overhead dan gantry crane](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-OVERHEAD-GANTRY-CRANE.md)
 - [Mobile crane](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-MOBILE-CRANE.md)
 - [Jib crane](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-JIB-CRANE.md)
 - [Tower crane](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TOWER-CRANE.md)
+
+Lifting equipment dan rigging:
+
+- [Shackle](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-SHACKLE.md)
+- [Sling umum](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-SLING.md)
+- [Wire rope sling](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-WIRE-ROPE-SLING.md)
+- [Chain sling](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CHAIN-SLING.md)
+- [Webbing sling](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-WEBBING-SLING.md)
+- [Spreader bar](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-SPREADER-BAR.md)
+- [Lifting beam](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-BEAM.md)
+
+Rigging accessories dan load test equipment:
+
+- [Master link](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-MASTER-LINK.md)
+- [Hook](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-HOOK.md)
+- [Eye bolt](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-EYE-BOLT.md)
+- [Turnbuckle](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TURNBUCKLE.md)
+- [Load cell](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LOAD-CELL.md)
+- [Test weight](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TEST-WEIGHT.md)
+- [Water bag](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-WATER-BAG.md)
 
 Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/REVISI-SOP-PAA.md).
 
