@@ -2,7 +2,7 @@
 
 **Status:** Rekonstruksi teks OCR; header dan konten visual belum diverifikasi pada PDF asli. Bukan SOP yang disahkan.
 
-**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/sop/SOP-BIDANG-PTP.md`, halaman 70–82 (segmen tanur).
+**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/source/SOP-BIDANG-PTP.md`, halaman 70–82 (segmen tanur).
 
 ## 1. Identifikasi segmen
 - Halaman 68–69: ITP/perencanaan pemeriksaan dan pengujian tanur (akan ditangani sebagai artefak ITP terpisah).

@@ -5,7 +5,7 @@
 ## Cakupan sumber
 - Halaman 62–64: formulir/checklist pemeriksaan dan pengujian transmisi tenaga mekanik.
 - Halaman 65–67: JSA pemeriksaan dan pengujian transmisi tenaga mekanik.
-- Sumber: `MARKDOWN/pesawat-tenaga-dan-produksi/sop/SOP-BIDANG-PTP.md`.
+- Sumber: `MARKDOWN/pesawat-tenaga-dan-produksi/source/SOP-BIDANG-PTP.md`.
 
 Dokumen ini merupakan artefak kerja rekonstruksi terpisah. Catatan discrepancy dan usulan penguatan bukan transkripsi SOP yang telah disahkan.
 

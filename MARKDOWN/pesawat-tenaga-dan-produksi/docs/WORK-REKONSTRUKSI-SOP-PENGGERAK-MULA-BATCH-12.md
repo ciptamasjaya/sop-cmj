@@ -1,7 +1,7 @@
 # WORK — Rekonstruksi SOP Penggerak Mula (Batch 12)
 
 **Status:** Rekonstruksi berbasis OCR/transkripsi; belum diverifikasi visual pada PDF asli dan bukan SOP terkendali.
-**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/sop/SOP-BIDANG-PTP.md`, halaman 105–116.
+**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/source/SOP-BIDANG-PTP.md`, halaman 105–116.
 
 ## 1. Identifikasi dan batas sumber
 

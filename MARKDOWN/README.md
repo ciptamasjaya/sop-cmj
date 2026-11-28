@@ -8,9 +8,13 @@ Konversi teks dari PDF di folder `SOP/`, dikelompokkan per bidang. Tiap file has
 | --- | --- | --- | ---: |
 | Elevator dan eskalator | [SOP-BIDANG-ELEVATOR-DAN-ESKALATOR.md](elevator-dan-eskalator/SOP-BIDANG-ELEVATOR-DAN-ESKALATOR.md) | `SOP/SOP BIDANG ELEVATOR DAN ESKALATOR.pdf` | 32 |
 | Pesawat angkat dan angkut | [SOP-BIDANG-PAA.md](pesawat-angkat-dan-angkut/SOP-BIDANG-PAA.md) | `SOP/SOP BIDANG PAA.pdf` | 33 |
-| Pesawat Tenaga dan Produksi | [SOP-BIDANG-PTP.md](pesawat-tenaga-dan-produksi/sop/SOP-BIDANG-PTP.md) | `SOP/SOP BIDANG PTP.pdf` | 139 |
+| Pesawat Tenaga dan Produksi | [SOP-BIDANG-PTP.md](pesawat-tenaga-dan-produksi/source/SOP-BIDANG-PTP.md) | `SOP/SOP BIDANG PTP.pdf` | 139 |
 | Pesawat uap dan bejana tekan | [SOP-BIDANG-PUBT.md](pesawat-uap-dan-bejana-tekan/SOP-BIDANG-PUBT.md) | `SOP/SOP BIDANG PUBT.pdf` | 42 |
 | Proteksi kebakaran | [SOP-BIDANG-PENANGGULANGAN-KEBAKARAN.md](proteksi-kebakaran/SOP-BIDANG-PENANGGULANGAN-KEBAKARAN.md) | `SOP/SOP BIDANG PENANGGULANGAN KEBAKARAN.pdf` | 66 |
+
+## SOP hasil rekonstruksi
+
+- Pesawat Tenaga dan Produksi — [SOP Riksa Uji Mesin Perkakas dan Produksi](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-MESIN-PERKAKAS-DAN-PRODUKSI.md) (**draft; belum disahkan**).
 
 ## Instruksi teknis pesawat angkat dan angkut
 
@@ -122,7 +126,7 @@ Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/
 ## Catatan
 
 - Sumber konversi adalah folder `SOP/`, bukan `SOURCE/`. File `SOURCE/SOP BIDANG PENANGGULANGAN KEBAKARAN.pdf` terpotong dan tidak dapat dibaca; versi lengkap ada di `SOP/`.
-- `MARKDOWN/pesawat-tenaga-dan-produksi/sop/SOP-BIDANG-PTP.md` berupa lampiran tabel/checklist riksa uji, jadi formatnya lebih menyerupai teks tabel daripada prosedur naratif.
+- `MARKDOWN/pesawat-tenaga-dan-produksi/source/SOP-BIDANG-PTP.md` berupa transkripsi sumber PDF, termasuk lampiran tabel/checklist riksa uji, jadi formatnya lebih menyerupai teks tabel daripada prosedur naratif.
 - Judul bagian dan daftar poin sudah disesuaikan ke Markdown, tetapi isi kalimat tetap mengikuti PDF sumber, termasuk ejaan aslinya.
 
 

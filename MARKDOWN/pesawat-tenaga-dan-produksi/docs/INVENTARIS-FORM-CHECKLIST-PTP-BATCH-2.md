@@ -1,7 +1,7 @@
 # Inventaris Formulir dan Checklist PTP — Batch 2
 
 **Jenis dokumen:** Dokumen kerja/audit rekonstruksi, bukan SOP operasional atau checklist siap pakai.  
-**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/sop/SOP-BIDANG-PTP.md`, transkripsi PDF SOP Bidang PTP, 139 halaman.  
+**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/source/SOP-BIDANG-PTP.md`, transkripsi PDF SOP Bidang PTP, 139 halaman.  
 **Status verifikasi:** Inventaris berdasarkan marker halaman dan teks transkripsi. Pemeriksaan visual terhadap PDF asli belum dilakukan; identitas, batas halaman, dan kelengkapan perlu dikonfirmasi.
 
 ## 1. Inventaris formulir/checklist yang teridentifikasi
