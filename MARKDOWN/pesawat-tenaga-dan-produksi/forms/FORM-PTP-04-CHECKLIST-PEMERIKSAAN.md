@@ -65,3 +65,15 @@ Checklist ini tidak mewakili kiln, oven, atau jenis tanur lain secara otomatis. 
 
 ## I. Pengesahan
 Pemeriksa: ____  Reviewer teknis: ____  Wakil pemilik/pengelola (bila dipersyaratkan): ____  Tanggal: ____
+
+
+## J. Checklist khusus Penggerak Mula
+
+Lima checklist per tipe penggerak mula direkonstruksi, pilih sesuai unit dan scope:
+1. [PM-01 — Motor Bakar](FORM-PTP-PM-01-CHECKLIST-MOTOR-BAKAR.md)
+2. [PM-02 — Turbin Uap](FORM-PTP-PM-02-CHECKLIST-TURBIN-UAP.md)
+3. [PM-03 — Turbin Gas](FORM-PTP-PM-03-CHECKLIST-TURBIN-GAS.md)
+4. [PM-04 — Turbin Air](FORM-PTP-PM-04-CHECKLIST-TURBIN-AIR.md)
+5. [PM-05 — Turbin Angin](FORM-PTP-PM-05-CHECKLIST-TURBIN-ANGIN.md)
+
+Checklist ini tidak mencakup otomatis generator, pressure systems, atau sistem lain di luar scope. Belum disetujui dan belum boleh digunakan operasional.
