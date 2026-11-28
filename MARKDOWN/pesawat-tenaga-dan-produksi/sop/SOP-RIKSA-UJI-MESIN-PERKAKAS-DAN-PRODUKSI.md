@@ -459,14 +459,17 @@ Dokumen pendukung yang dapat diperlukan meliputi:
 - rencana isolasi energi/LOTO dan pengendalian area sesuai prosedur lokasi.
 
 ### 12.2 Formulir dan checklist
-- checklist pemeriksaan visual;
-- checklist pemeriksaan kondisi shutdown;
-- checklist pengukuran dan pemeriksaan dimensi;
-- checklist pengujian fungsi/perangkat keselamatan;
-- checklist pengujian khusus, NDT atau performance/load test jika applicable;
-- lembar pencatatan temuan dan rekomendasi.
+- [FORM-PTP-04 — Template induk checklist/form pemeriksaan](../forms/FORM-PTP-04-CHECKLIST-PEMERIKSAAN.md);
+- [Checklist mesin bubut (konvensional/CNC), FORM-PTP-MP-01](../forms/FORM-PTP-MP-01-CHECKLIST-MESIN-BUBUT.md);
+- [Checklist mesin frais, FORM-PTP-MP-02](../forms/FORM-PTP-MP-02-CHECKLIST-MESIN-FRAIS.md);
+- [Checklist mesin molding, FORM-PTP-MP-03](../forms/FORM-PTP-MP-03-CHECKLIST-MESIN-MOLDING.md);
+- [Checklist mesin sekrap, FORM-PTP-MP-04](../forms/FORM-PTP-MP-04-CHECKLIST-MESIN-SEKRAP.md);
+- [Checklist mesin bor, FORM-PTP-MP-05](../forms/FORM-PTP-MP-05-CHECKLIST-MESIN-BOR.md);
+- [Checklist mesin gerinda, FORM-PTP-MP-06](../forms/FORM-PTP-MP-06-CHECKLIST-MESIN-GERINDA.md);
+- [Checklist mesin gergaji, FORM-PTP-MP-07](../forms/FORM-PTP-MP-07-CHECKLIST-MESIN-GERGAJI.md);
+- lembar pencatatan temuan dan rekomendasi serta rekaman pengukuran/pengujian sesuai scope.
 
-Formulir dapat digabung atau dipisahkan sesuai jenis mesin, scope dan kebutuhan rekaman; daftar ini tidak berarti semua formulir wajib untuk setiap unit.
+Tujuh checklist khusus di atas merupakan draft rekonstruksi berdasarkan transkripsi sumber halaman 16–43, belum disetujui, dan tidak boleh digunakan operasional sebelum verifikasi visual PDF, validasi teknis, penetapan metode/kriteria, review kompeten, serta persetujuan formal. Formulir yang dipilih harus sesuai jenis/konfigurasi unit dan scope; daftar ini tidak berarti semua checklist atau pengujian wajib untuk setiap unit.
 
 ### 12.3 Prosedur dan referensi teknis
 - prosedur isolasi energi/LOTO yang berlaku di lokasi;
