@@ -58,3 +58,5 @@
 | 2026-11-28 | Batch Lifting Operation & Rigging Planning: lifting plan, sling angle/configuration, CoG, accessory selection, tandem lift, blind lift, signaling/communication dan exclusion zone | 8 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; kalkulasi, batas operasi dan kriteria harus direview dan diverifikasi sesuai regulasi, standar, pabrikan serta lift-specific plan |
 
 | 2026-11-28 | Batch Load Handling, Transport & Storage: load handling, load securing/restraint, transport truck/trailer, storage accessories, crane components, lifting point/attachment dan irregular/fragile load | 7 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; kapasitas restraint, route/vehicle limits, attachment design dan kriteria perlu validasi teknis/engineering |
+
+| 2026-11-28 | Batch Crane Structural Inspection & Mechanical Components: boom/jib, wire rope, sheaves, drum/anchorage, hook block, slewing mechanism, outrigger/support dan weld/NDT | 8 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; kriteria ukur, discard, acceptance NDT dan repair memerlukan OEM/standar/engineering basis |
