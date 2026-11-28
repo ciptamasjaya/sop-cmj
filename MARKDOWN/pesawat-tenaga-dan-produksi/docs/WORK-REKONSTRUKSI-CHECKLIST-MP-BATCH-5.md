@@ -1,6 +1,6 @@
 # Dokumen Kerja — Rekonstruksi Checklist Mesin Gergaji dan JSA Mesin Perkakas Batch 5
 
-**Status:** Dokumen kerja rekonstruksi transkripsi; belum menjadi form operasional disahkan. Berdasarkan OCR halaman 40–46 pada `SOP-BIDANG-PTP.md`. Validasi PDF visual, review teknis, dan penyesuaian terhadap jenis mesin tetap diperlukan.
+**Status:** Dokumen kerja rekonstruksi transkripsi; belum menjadi form operasional disahkan. Berdasarkan OCR halaman 40–46 pada `../sop/SOP-BIDANG-PTP.md`. Validasi PDF visual, review teknis, dan penyesuaian terhadap jenis mesin tetap diperlukan.
 
 ## Cakupan
 - Form pemeriksaan dan pengujian mesin gergaji (hal. 40–43).

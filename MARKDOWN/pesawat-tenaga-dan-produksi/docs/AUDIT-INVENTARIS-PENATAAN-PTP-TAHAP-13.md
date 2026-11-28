@@ -1,6 +1,6 @@
 # Audit Inventaris dan Rencana Penataan PTP — Tahap 13
 
-> Tahap ini merupakan inventarisasi desk-review terhadap transkripsi Markdown `SOP-BIDANG-PTP.md` (sekitar 174 KB / 139 penanda halaman). Tidak ada checklist sumber yang dihapus atau digantikan. Penamaan kategori dan pembagian halaman di bawah adalah peta kerja awal; verifikasi terhadap PDF sumber diperlukan sebelum menetapkan batas/identitas setiap form.
+> Tahap ini merupakan inventarisasi desk-review terhadap transkripsi Markdown `../sop/SOP-BIDANG-PTP.md` (sekitar 174 KB / 139 penanda halaman). Tidak ada checklist sumber yang dihapus atau digantikan. Penamaan kategori dan pembagian halaman di bawah adalah peta kerja awal; verifikasi terhadap PDF sumber diperlukan sebelum menetapkan batas/identitas setiap form.
 
 ## 1. Temuan struktur
 

@@ -1,6 +1,6 @@
 # Dokumen Kerja — Rekonstruksi Checklist Mesin Perkakas Batch 4
 
-> **STATUS: rekonstruksi transkripsi sumber, belum menjadi formulir operasional disahkan.** Berdasarkan penanda halaman 24–39 pada `SOP-BIDANG-PTP.md`. Angka/kriteria yang tidak tersedia tidak dibuat. Isi OCR disusun ulang, typo dikoreksi seperlunya; validasi terhadap PDF visual dan review teknis tetap diperlukan.
+> **STATUS: rekonstruksi transkripsi sumber, belum menjadi formulir operasional disahkan.** Berdasarkan penanda halaman 24–39 pada `../sop/SOP-BIDANG-PTP.md`. Angka/kriteria yang tidak tersedia tidak dibuat. Isi OCR disusun ulang, typo dikoreksi seperlunya; validasi terhadap PDF visual dan review teknis tetap diperlukan.
 
 ## Cakupan sumber
 

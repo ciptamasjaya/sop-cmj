@@ -1,6 +1,6 @@
 # WORK Rekonstruksi JSA Penggerak Mula — Batch 14
 
-**Sumber:** transkripsi OCR `SOP-BIDANG-PTP.md`, halaman 137–139.  
+**Sumber:** transkripsi OCR `../sop/SOP-BIDANG-PTP.md`, halaman 137–139.  
 **Jenis dokumen:** dokumen kerja rekonstruksi dan review; bukan JSA terkendali dan bukan instruksi kerja untuk langsung diterapkan.  
 **Batas verifikasi:** belum dilakukan pemeriksaan visual terhadap PDF sumber. Ejaan, tabel, tata letak, kolom, dan tanda tangan harus dicocokkan dengan halaman asli.
 

@@ -4,7 +4,7 @@
 
 ## 1. Sasaran dan prinsip
 
-Sumber: `MARKDOWN/pesawat-tenaga-dan-produksi/SOP-BIDANG-PTP.md` (transkripsi PDF `SOP/SOP BIDANG PTP.pdf`, 139 penanda halaman).
+Sumber: `MARKDOWN/pesawat-tenaga-dan-produksi/sop/SOP-BIDANG-PTP.md` (transkripsi PDF `SOP/SOP BIDANG PTP.pdf`, 139 penanda halaman).
 
 Rekonstruksi dilakukan berdasarkan sumber; tidak menganggap transkripsi sebagai satu SOP tunggal. Materi teknis dan form tidak dihapus sebelum identitas serta batasnya diverifikasi. Kesalahan OCR/typo boleh diperbaiki pada hasil rekonstruksi, tetapi angka, kriteria, frekuensi, dan acceptance criteria tidak boleh ditafsirkan atau diubah tanpa dasar.
 
