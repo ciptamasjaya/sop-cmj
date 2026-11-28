@@ -60,3 +60,5 @@
 | 2026-11-28 | Batch Load Handling, Transport & Storage: load handling, load securing/restraint, transport truck/trailer, storage accessories, crane components, lifting point/attachment dan irregular/fragile load | 7 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; kapasitas restraint, route/vehicle limits, attachment design dan kriteria perlu validasi teknis/engineering |
 
 | 2026-11-28 | Batch Crane Structural Inspection & Mechanical Components: boom/jib, wire rope, sheaves, drum/anchorage, hook block, slewing mechanism, outrigger/support dan weld/NDT | 8 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; kriteria ukur, discard, acceptance NDT dan repair memerlukan OEM/standar/engineering basis |
+
+| 2026-11-28 | Batch Crane Safety Devices, Controls & Functional Testing: LMI/LML, capacity limiter, A2B, limit switch, E-stop, brake, functional test dan warning/interlock | 8 draft instruksi teknis; test method, tolerances, limits dan release criteria perlu OEM dan technical validation |
