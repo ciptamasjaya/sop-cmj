@@ -403,10 +403,10 @@ Rekaman pendukung dikendalikan terpisah: ITP, checklist per tipe tanur, JSA, sur
 
 Dokumen berikut harus dikendalikan terpisah dari SOP:
 - ITP riksa uji tanur sesuai jenis dan konfigurasi;
-- checklist khusus blast furnace;
-- checklist khusus basic oxygen furnace;
-- checklist khusus electric arc furnace;
-- checklist khusus reheating furnace;
+- [Checklist khusus Blast Furnace (TN-01)](../forms/FORM-PTP-TN-01-CHECKLIST-BLAST-FURNACE.md);
+- [Checklist khusus Basic Oxygen Furnace (TN-02)](../forms/FORM-PTP-TN-02-CHECKLIST-BOF.md);
+- [Checklist khusus Electric Arc Furnace (TN-03)](../forms/FORM-PTP-TN-03-CHECKLIST-EAF.md);
+- [Checklist khusus Reheating Furnace (TN-04)](../forms/FORM-PTP-TN-04-CHECKLIST-REHEATING-FURNACE.md);
 - checklist kiln/oven atau jenis lain jika masuk lingkup layanan;
 - JSA tanur sesuai unit, proses dan aktivitas;
 - prosedur NDT dan lembar hasil;

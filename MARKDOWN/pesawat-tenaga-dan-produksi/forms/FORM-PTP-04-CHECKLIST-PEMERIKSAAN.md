@@ -53,5 +53,15 @@ Tiga checklist terpisah direkonstruksi berdasarkan jenis transmisi. Pilih sesuai
 
 **Batas status:** ketiga checklist telah ditinjau, belum disetujui dan belum boleh digunakan operasional sebelum verifikasi visual PDF, validasi teknis/OEM, review kompeten dan persetujuan formal.
 
-## H. Pengesahan
+## H. Checklist khusus Tanur (Furnace)
+
+Empat checklist tipe tanur direkonstruksi sebagai checklist khusus, pilih sesuai konfigurasi unit:
+1. [TN-01 — Blast Furnace](FORM-PTP-TN-01-CHECKLIST-BLAST-FURNACE.md)
+2. [TN-02 — Basic Oxygen Furnace (BOF)](FORM-PTP-TN-02-CHECKLIST-BOF.md)
+3. [TN-03 — Electric Arc Furnace (EAF)](FORM-PTP-TN-03-CHECKLIST-EAF.md)
+4. [TN-04 — Reheating Furnace](FORM-PTP-TN-04-CHECKLIST-REHEATING-FURNACE.md)
+
+Checklist ini tidak mewakili kiln, oven, atau jenis tanur lain secara otomatis. Tentukan applicability dan checklist tambahan berdasarkan unit, scope, regulasi, desain, OEM dan validasi SME. Seluruh checklist telah ditinjau, belum disetujui dan belum boleh digunakan operasional.
+
+## I. Pengesahan
 Pemeriksa: ____  Reviewer teknis: ____  Wakil pemilik/pengelola (bila dipersyaratkan): ____  Tanggal: ____
