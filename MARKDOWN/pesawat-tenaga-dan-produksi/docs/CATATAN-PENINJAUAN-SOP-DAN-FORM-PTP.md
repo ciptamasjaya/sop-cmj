@@ -72,3 +72,9 @@ Branch `forms/ptp-checklist-mesin-perkakas-batch-2` di-merge ke `main`. Pembarua
 - SOP mesin perkakas §12.2, FORM-PTP-04, dan README ditautkan ke tujuh checklist; 22 path relatif pada berkas baru diperbaiki agar tautan dan path `.md` valid.
 - Discrepancy `MP-01-D01`, `MP-02-D01`, `MP-03-D01`, `MP-03-D02`, `MP-04-D01`, `MP-05-D01`, `MP-06-D01`, `MP-06-D02`, `MP-07-D01`, `MP-07-D02`, `MP-ALL-D01`, dan `MP-ALL-D02` masih terbuka dan wajib ditutup sebelum penerbitan.
 - Paket dokumen perencanaan belum lengkap secara keseluruhan: ITP, JSA, prosedur teknis, lembar pengukuran, dan rencana pengujian spesifik untuk kelompok/peralatan lain belum tersedia. Gate verifikasi PDF visual, review SME/legal, validasi lapangan, document control, dan approval formal tetap berlaku.
+
+## 8. Pemeriksaan remote lanjutan
+
+- `main` lokal dan remote berada pada `5d805f0ae6b1120abb0a4ef54ffa52d6709e684c`; tidak ada commit baru untuk di-merge.
+- Branch `forms/ptp-checklist-transmisi-batch-3` menunjuk ke commit yang sama dengan `main`, tanpa commit unik (`0` commit). Branch ini dihapus setelah lolos `git merge-base --is-ancestor`; tidak ada perubahan isi yang perlu di-merge atau di-push.
+- Status SOP, sembilan template, dan tujuh checklist tidak berubah dari keputusan bagian 3 dan 7: telah ditinjau, belum disetujui, belum berlaku.
