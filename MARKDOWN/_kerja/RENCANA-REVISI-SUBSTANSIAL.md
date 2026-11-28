@@ -81,3 +81,6 @@
 
 
 | 2026-11-28 | Batch Telehandler dan Loader: inspeksi telehandler, operasi, verifikasi capacity chart, attachment/changeover, stabilizer/leveling dan loader inspection-operation | 6 draft instruksi teknis pada branch `docs/telehandler-loader-safety-batch-4`; kapasitas/chart, ground support, attachment compatibility dan acceptance perlu validasi OEM, standar, engineering dan risk assessment site |
+
+
+| 2026-11-28 | Batch MEWP / platform elevasi: inspeksi pre-use, operasi aman, rescue/emergency lowering, ground setup, fall protection dan charging battery | 6 instruksi teknis pada branch `docs/mewp-platform-safety-batch-5`; diselaraskan dengan manual OEM, assessment site, rescue plan dan standar/regulasi relevan |
