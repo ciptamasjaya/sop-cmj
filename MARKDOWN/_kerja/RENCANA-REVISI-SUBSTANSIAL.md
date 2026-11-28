@@ -56,3 +56,5 @@
 | 2026-11-28 | Batch Rigging Accessories & Load Test Equipment: Master Link, Hook, Eye Bolt, Turnbuckle, Load Cell, Test Weight dan Water Bag | 7 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; draft parameter dan acceptance criteria memerlukan validasi sesuai standar, pabrikan dan test plan |
 
 | 2026-11-28 | Batch Lifting Operation & Rigging Planning: lifting plan, sling angle/configuration, CoG, accessory selection, tandem lift, blind lift, signaling/communication dan exclusion zone | 8 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; kalkulasi, batas operasi dan kriteria harus direview dan diverifikasi sesuai regulasi, standar, pabrikan serta lift-specific plan |
+
+| 2026-11-28 | Batch Load Handling, Transport & Storage: load handling, load securing/restraint, transport truck/trailer, storage accessories, crane components, lifting point/attachment dan irregular/fragile load | 7 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; kapasitas restraint, route/vehicle limits, attachment design dan kriteria perlu validasi teknis/engineering |
