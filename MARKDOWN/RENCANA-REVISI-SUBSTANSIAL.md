@@ -54,3 +54,5 @@
 | 2026-11-28 | Draft instruksi teknis Jib Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-JIB-CRANE.md`; mencakup support/anchorage, arm, pivot/slew, trolley/hoist, safety, measurement, NDT, test dan checklist; commit `3690eb1`; parameter perlu validasi |
 | 2026-11-28 | Draft instruksi teknis Tower Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-TOWER-CRANE.md`; mencakup foundation, mast, tie-in, climbing, jib/counter-jib, slew, trolley, hoist, safety, NDT, tests dan checklist; commit `1729f5e`; parameter perlu validasi |
 | 2026-11-28 | Batch Lifting Equipment & Rigging: Shackle, Sling umum, Wire Rope Sling, Chain Sling, Webbing Sling, Spreader Bar dan Lifting Beam | 7 draft instruksi teknis dibuat; commit batch individual; seluruh parameter/kriteria perlu review teknis dan validasi terhadap standar, manual serta regulasi |
+
+| 2026-11-28 | Batch Rigging Accessories & Load Test Equipment: Master Link, Hook, Eye Bolt, Turnbuckle, Load Cell, Test Weight dan Water Bag | 7 draft instruksi teknis dibuat; draft parameter dan acceptance criteria memerlukan validasi sesuai standar, pabrikan dan test plan |
