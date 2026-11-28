@@ -300,39 +300,14 @@ Rekaman yang disimpan mencakup, sesuai pekerjaan:
 
 Penyimpanan, akses, retensi dan penamaan rekaman mengikuti prosedur kendali dokumen CMJ.
 
-## 14. Lampiran teknis yang harus dikembangkan
 
-SOP induk ini perlu didukung lampiran/prosedur dan checklist yang terpisah, setidaknya untuk kategori yang benar-benar menjadi cakupan perusahaan, dengan struktur konsisten:
 
-- Forklift;
-- Overhead crane/gantry crane dan crane lain yang ditangani;
-- Tower crane/mobile crane bila masuk cakupan;
-- Wheel loader/excavator dan alat angkut terkait;
-- Hoist dan alat bantu angkat;
-- Gondola/alat akses bila relevan;
-- Komponen/attachment, sling, chain, hook dan wire rope sesuai ruang lingkup.
+## 14. Instruksi teknis dan checklist pendukung
 
-Setiap lampiran harus memuat: identifikasi dan konfigurasi; dokumen; komponen kritis; metode visual dan pengukuran; NDT jika relevan; pengujian fungsi; rencana uji beban; kriteria dan basis; keselamatan; checklist; rekaman; dan referensi spesifik.
+Pelaksanaan pemeriksaan dan pengujian harus menggunakan instruksi teknis, ITP dan checklist terkendali yang sesuai dengan kategori, jenis, konfigurasi serta kondisi Pesawat Angkat dan Pesawat Angkut yang diperiksa. Dokumen pendukung tersebut merupakan bagian dari sistem dokumen teknis CMJ dan harus digunakan bersama SOP induk ini.
 
----
+Dokumen kerja berupa catatan audit, analisis gap, daftar materi lama yang perlu koreksi, rencana integrasi, status drafting dan rencana pengembangan dokumen **tidak menjadi bagian dari SOP operasional**. Catatan tersebut dikelola terpisah dalam dokumen kerja revisi.
 
-## 15. Catatan audit atas materi SOP lama yang harus ditangani saat integrasi
+## 15. Pengendalian dan review dokumen
 
-| Materi lama | Tindakan revisi |
-|---|---|
-| Definisi dan ruang lingkup generik | Harmonisasi istilah dan batas cakupan; rujuk regulasi terkini |
-| Daftar APD dan alat ukur universal | Ubah menjadi daftar berdasarkan JSA, metode, jenis alat dan kondisi kerja |
-| Pemeriksaan dokumen | Tambah identitas, konfigurasi, modifikasi, dokumen kritis, keterbatasan dan ketertelusuran |
-| Pengukuran dimensi tanpa kriteria | Tambah lokasi, metode, alat, data aktual, pembanding dan evaluasi |
-| NDT PT/MT dengan waktu generik | Tulis ulang dengan prosedur, parameter produk/standar, kompetensi, evaluasi indikasi dan rekaman |
-| Forklift: uji statis maksimum 100% SWL | **Hapus/perbaiki setelah verifikasi ketentuan resmi, kategori dan basis uji.** Jangan dipakai sebagai instruksi kerja dalam bentuk lama |
-| Forklift: defleksi fork rumus 1/33 panjang | Verifikasi basis, applicability, metode, kondisi pengukuran dan kriteria; jangan dianggap universal |
-| Uji dinamis 25/50/75/100% dan “minimal 3 kali” | Verifikasi applicability dan dasar. Hindari menggeneralisasi metode uji satu kategori alat ke kategori lain |
-| Overhead crane: uji statis 110% pada ITP | Verifikasi terhadap jenis crane, girder/load chart, ketentuan resmi, standar dan rencana; angka template bukan instruksi universal |
-| ITP berisi item crane di template forklift/loader | Perbaiki ITP agar komponen, referensi, pihak, rekaman dan urutan sesuai kategori alat |
-| JSA hanya bahaya generik | Buat JSA per pekerjaan, termasuk isolasi, akses, area uji, beban gantung, komunikasi, NDT dan stop-work |
-| Penyerahan/pelaporan ke Disnaker dalam 30 hari | Verifikasi ketentuan, kanal, tenggat dan prosedur administratif terkini sebelum dipertahankan |
-
-## 16. Status draft
-
-Draft kerangka SOP induk telah disusun. Integrasi dengan dokumen sumber, penataan checklist dan ITP, validasi teknis per kategori, serta verifikasi referensi peraturan masih diperlukan sebelum pengajuan persetujuan.
+SOP ini, instruksi teknis, ITP, checklist dan rekaman harus dikendalikan sesuai sistem kendali dokumen CMJ. Sebelum diterbitkan, draft wajib melalui review teknis, verifikasi referensi dan kriteria, validasi lapangan yang relevan, serta persetujuan yang ditetapkan. Draft tidak boleh diperlakukan sebagai dokumen berlaku sebelum proses tersebut selesai.
