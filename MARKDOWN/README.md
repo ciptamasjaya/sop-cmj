@@ -77,6 +77,18 @@ Crane structural inspection dan mechanical components:
 - [Outrigger, jack dan support system](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-OUTRIGGER-JACK-SUPPORT.md)
 - [Pemeriksaan weld dan NDT](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-WELD-NDT.md)
 
+
+Crane safety devices, controls dan functional testing:
+
+- [LMI/LML](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-LMI-LML.md)
+- [Rated capacity limiter dan overload protection](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-RATED-CAPACITY-LIMITER.md)
+- [Anti-two-block system](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ANTI-TWO-BLOCK.md)
+- [Limit switch dan travel limit](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-LIMIT-SWITCH.md)
+- [Emergency stop dan emergency controls](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-EMERGENCY-STOP.md)
+- [Crane brake inspection](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-BRAKE-INSPECTION.md)
+- [Crane operational functional test](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-FUNCTIONAL-TEST.md)
+- [Interlock dan warning system](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-INTERLOCK-WARNING-SYSTEM.md)
+
 Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/REVISI-SOP-PAA.md).
 
 ## Dokumen kerja
