@@ -321,14 +321,47 @@ Pastikan item scope dapat ditelusuri terhadap hasil pemeriksaan. Item yang tidak
 
 ## 9. Evaluasi hasil
 
-Evaluasi dilakukan terhadap data aktual, dokumentasi, metode, kriteria dan persyaratan yang relevan. Identifikasi:
-- kesesuaian/ketidaksesuaian;
-- kondisi tidak aman dan fungsi proteksi;
-- hasil pengukuran dan pengujian;
-- keterbatasan pemeriksaan, kendala, atau area yang tidak diperiksa;
-- temuan, rekomendasi, tindakan korektif dan kebutuhan pemeriksaan lanjutan.
+Evaluasi hasil dilakukan oleh pemeriksa sesuai kompetensi dan kewenangannya, dengan mempertimbangkan scope, kondisi aktual, hasil pemeriksaan, metode, kriteria, referensi, dokumen pendukung dan keterbatasan. Evaluasi harus dapat ditelusuri serta tidak didasarkan pada asumsi, kategori generik atau kriteria yang tidak memiliki dasar.
 
-Kategori atau label primer/sekunder dari sumber lama tidak digunakan sebagai satu-satunya dasar penilaian; penilaian harus memiliki basis teknis dan regulasi yang sesuai.
+### 9.1 Review kelengkapan hasil
+
+- Tinjau checklist, ITP, hasil pengukuran, pengujian fungsi, NDT (jika dilakukan), foto, catatan lapangan dan rekaman terkait.
+- Pastikan identitas mesin, item, titik ukur, metode, kondisi, alat, hasil, kriteria serta pelaksana dapat ditelusuri.
+- Identifikasi item scope yang belum diperiksa, belum diuji, tidak dapat diakses, tidak applicable atau hasilnya belum tersedia; jangan menyamakan status tersebut dengan hasil memenuhi kriteria.
+- Tinjau keterbatasan dokumen, metode, alat, kondisi pengujian dan bukti yang dapat memengaruhi keandalan evaluasi.
+
+### 9.2 Penilaian terhadap kriteria
+
+- Bandingkan hasil dengan persyaratan peraturan yang applicable, standar/kode teknis, spesifikasi pabrikan, desain, metode dan kriteria yang ditetapkan untuk unit tersebut.
+- Gunakan kriteria yang telah ditetapkan sebelum atau selama perencanaan pemeriksaan dan dapat ditelusuri sumbernya. Jika kriteria tidak tersedia atau tidak jelas, jangan membuat nilai batas sendiri; dokumentasikan dan eskalasikan untuk peninjauan teknis.
+- Pertimbangkan keterkaitan antara hasil pemeriksaan, kondisi komponen, fungsi mesin, perangkat keselamatan, kondisi operasi dan potensi konsekuensi kegagalan.
+- Hasil pengukuran atau indikasi yang berada di luar kriteria, meragukan, tidak konsisten atau memerlukan interpretasi khusus harus ditinjau lebih lanjut oleh personel yang kompeten.
+
+### 9.3 Identifikasi dan klasifikasi temuan
+
+Identifikasi temuan berdasarkan bukti objektif. Temuan dapat mencakup kerusakan, keausan, penyimpangan, kegagalan fungsi, perangkat proteksi tidak memadai, kondisi instalasi, ketidaksesuaian dokumen atau kondisi lain yang relevan terhadap keselamatan dan scope.
+
+Klasifikasi tingkat temuan, jika digunakan, harus memiliki definisi, dasar teknis, kriteria dan aturan tindak lanjut yang jelas serta disetujui dalam sistem yang berlaku. Jangan menggunakan label primer/sekunder dari materi lama atau klasifikasi generik tanpa definisi dan dasar yang dapat dipertanggungjawabkan.
+
+### 9.4 Penilaian risiko dan rekomendasi
+
+- Pertimbangkan risiko yang terkait dengan temuan berdasarkan bahaya, kemungkinan paparan, konsekuensi, kondisi operasi, pengendalian yang tersedia dan informasi relevan lainnya.
+- Rekomendasikan pengendalian sementara, pembatasan, penghentian penggunaan, perbaikan, penggantian komponen, pemeriksaan lanjutan atau tindakan lain sesuai hasil dan kewenangan.
+- Temuan yang berpotensi menimbulkan bahaya segera harus disampaikan tanpa menunggu penyelesaian laporan, dan pengendalian yang diperlukan harus dikoordinasikan dengan pengelola/pemilik.
+- Rekomendasi tidak boleh melampaui kompetensi, penugasan atau kewenangan pemeriksa.
+
+### 9.5 Penetapan kesimpulan
+
+Kesimpulan pemeriksaan harus merangkum scope yang dilaksanakan, hasil utama, temuan, keterbatasan dan rekomendasi. Pernyataan status, kelayakan, kepatuhan atau disposition hanya diberikan apabila memiliki dasar, bukti, kriteria serta kewenangan yang sesuai.
+
+Jika scope belum lengkap, pengujian tidak terlaksana, kriteria belum tersedia, hasil belum dapat dievaluasi atau terdapat keterbatasan material, nyatakan secara jelas dalam kesimpulan. Jangan menggeneralisasi hasil pada item atau kondisi yang tidak diperiksa.
+
+### 9.6 Peninjauan dan rekaman evaluasi
+
+- Pastikan kesimpulan konsisten dengan hasil dan bukti yang direkam.
+- Lakukan review atau approval sesuai workflow, kompetensi dan kewenangan organisasi.
+- Rekam basis evaluasi, referensi/kriteria, temuan, tingkat atau prioritas (jika digunakan), rekomendasi, keterbatasan, kesimpulan serta peninjau/approver sesuai kebutuhan.
+- Jika ada perbedaan pendapat teknis, data tidak memadai atau keputusan di luar kewenangan pemeriksa, eskalasikan dan dokumentasikan penyelesaiannya sebelum kesimpulan final diterbitkan.
 
 ## 10. Penanganan temuan dan penutupan
 
