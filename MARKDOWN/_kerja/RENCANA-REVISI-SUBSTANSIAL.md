@@ -90,3 +90,6 @@
 
 
 | 2026-11-28 | Batch Material Hoist, Suspended Access Platform dan Winch: inspection/operation material hoist, suspended platform inspection/operation, winch inspection-operation | 5 draft instruksi teknis pada branch `docs/hoist-winch-suspended-platform-batch-7`; kelayakan, anchorage, capacity, test dan acceptance perlu validasi OEM, engineering, standar, regulasi dan site assessment |
+
+
+| 2026-11-28 | Batch Special Lifting Devices: magnetic lifter, vacuum lifter, drum lifting/handling, pipe/tube lifting dan pengendalian personnel lifting dengan crane basket | 5 draft instruksi teknis pada branch `docs/special-lifting-devices-batch-8`; penggunaan dan kelayakan memerlukan validasi OEM, engineering, regulasi, izin dan risk assessment spesifik |
