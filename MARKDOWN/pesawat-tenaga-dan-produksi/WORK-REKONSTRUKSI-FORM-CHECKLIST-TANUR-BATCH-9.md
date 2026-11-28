@@ -2,7 +2,7 @@
 
 **Status:** Rekonstruksi OCR/transkripsi sumber, bukan checklist operasional terkendali. Belum diverifikasi visual pada PDF asli.
 
-**Sumber:** `MARKDOWN/mesin-perkakas-dan-produksi/SOP-BIDANG-PTP.md`, halaman 83–99. JSA halaman 100–102 tidak termasuk dokumen ini dan akan direkonstruksi terpisah.
+**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/SOP-BIDANG-PTP.md`, halaman 83–99. JSA halaman 100–102 tidak termasuk dokumen ini dan akan direkonstruksi terpisah.
 
 ## 1. Batas segmen dan temuan awal
 

@@ -2,7 +2,7 @@
 
 **Status:** Rekonstruksi OCR/transkripsi; bukan ITP terkendali dan belum diverifikasi visual pada PDF sumber.
 
-**Sumber:** `MARKDOWN/mesin-perkakas-dan-produksi/SOP-BIDANG-PTP.md`, halaman 103–104.
+**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/SOP-BIDANG-PTP.md`, halaman 103–104.
 
 ## 1. Batas dan konteks segmen
 

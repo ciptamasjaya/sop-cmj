@@ -2,7 +2,7 @@
 
 **Status:** Rekonstruksi OCR/transkripsi sumber; bukan JSA operasional terkendali dan belum diverifikasi visual terhadap PDF asli.
 
-**Sumber:** `MARKDOWN/mesin-perkakas-dan-produksi/SOP-BIDANG-PTP.md`, halaman 100–102. Rekonstruksi checklist/form Tanur Batch 9 tetap terpisah.
+**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/SOP-BIDANG-PTP.md`, halaman 100–102. Rekonstruksi checklist/form Tanur Batch 9 tetap terpisah.
 
 ## 1. Identitas sumber
 

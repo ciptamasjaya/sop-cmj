@@ -4,7 +4,7 @@
 
 ## 1. Sasaran dan prinsip
 
-Sumber: `MARKDOWN/mesin-perkakas-dan-produksi/SOP-BIDANG-PTP.md` (transkripsi PDF `SOP/SOP BIDANG PTP.pdf`, 139 penanda halaman).
+Sumber: `MARKDOWN/pesawat-tenaga-dan-produksi/SOP-BIDANG-PTP.md` (transkripsi PDF `SOP/SOP BIDANG PTP.pdf`, 139 penanda halaman).
 
 Rekonstruksi dilakukan berdasarkan sumber; tidak menganggap transkripsi sebagai satu SOP tunggal. Materi teknis dan form tidak dihapus sebelum identitas serta batasnya diverifikasi. Kesalahan OCR/typo boleh diperbaiki pada hasil rekonstruksi, tetapi angka, kriteria, frekuensi, dan acceptance criteria tidak boleh ditafsirkan atau diubah tanpa dasar.
 
@@ -77,7 +77,7 @@ Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi (tercatat 
 3. **Transmisi tenaga mekanik** — BAB VI, Pasal 84–92.
 4. **Tanur (furnace)** — BAB VII, Pasal 93–109.
 
-Klasifikasi ini dipakai sebagai kerangka audit sumber 139 halaman. Nama folder saat ini `mesin-perkakas-dan-produksi` tidak boleh dipahami sebagai batas keseluruhan bidang PTP; folder tersebut menampung dokumen sumber bidang yang mencakup keempat kelompok di atas.
+Klasifikasi ini dipakai sebagai kerangka audit sumber 139 halaman. Nama folder saat ini `pesawat-tenaga-dan-produksi` tidak boleh dipahami sebagai batas keseluruhan bidang PTP; folder tersebut menampung dokumen sumber bidang yang mencakup keempat kelompok di atas.
 
 ### 7.2 Pemeriksaan dan pengujian
 

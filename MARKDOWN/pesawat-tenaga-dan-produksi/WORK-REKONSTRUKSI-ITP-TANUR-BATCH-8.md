@@ -2,7 +2,7 @@
 
 **Status:** Rekonstruksi OCR/transkripsi sumber; belum diverifikasi terhadap PDF visual dan bukan ITP operasional yang disahkan.
 
-**Sumber:** `MARKDOWN/mesin-perkakas-dan-produksi/SOP-BIDANG-PTP.md`, halaman 68–69.
+**Sumber:** `MARKDOWN/pesawat-tenaga-dan-produksi/SOP-BIDANG-PTP.md`, halaman 68–69.
 
 ## 1. Identifikasi sumber
 
