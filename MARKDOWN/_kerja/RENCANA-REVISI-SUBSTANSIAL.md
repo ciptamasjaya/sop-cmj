@@ -62,3 +62,5 @@
 | 2026-11-28 | Batch Crane Structural Inspection & Mechanical Components: boom/jib, wire rope, sheaves, drum/anchorage, hook block, slewing mechanism, outrigger/support dan weld/NDT | 8 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; kriteria ukur, discard, acceptance NDT dan repair memerlukan OEM/standar/engineering basis |
 
 | 2026-11-28 | Batch Crane Safety Devices, Controls & Functional Testing: LMI/LML, capacity limiter, A2B, limit switch, E-stop, brake, functional test dan warning/interlock | 8 draft instruksi teknis; test method, tolerances, limits dan release criteria perlu OEM dan technical validation |
+
+| 2026-11-28 | Batch Crane Installation, Erection, Dismantling & Site Preparation: erection planning, mobile crane setup/ground, tower crane erection/dismantling, boom/jib assembly, counterweight, leveling, relocation/transport preparation dan commissioning/post-erection | 8 draft instruksi teknis di `MARKDOWN/pesawat-angkat-dan-angkut/`; setup, tolerances, load limits, sequence dan commissioning acceptance perlu validasi OEM/engineering/regulasi |
