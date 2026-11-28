@@ -1,7 +1,7 @@
 # DRAFT REVISI — SOP PEMERIKSAAN DAN PENGUJIAN PESAWAT ANGKAT DAN PESAWAT ANGKUT
 
 > **Status:** Draft substansial untuk review teknis dan persetujuan internal; bukan dokumen terkendali/izin operasi.  
-> **Dokumen sumber:** `MARKDOWN/pesawat-angkat-dan-angkut/SOP BIDANG PAA.md` dan `SOP/SOP BIDANG PAA.pdf`.  
+> **Dokumen sumber:** `MARKDOWN/pesawat-angkat-dan-angkut/SOP-BIDANG-PAA.md` dan `SOP/SOP BIDANG PAA.pdf`.  
 > **Nomor dokumen, revisi, tanggal, persetujuan:** harus ditetapkan melalui kendali dokumen CMJ.  
 > **Peringatan:** prosedur uji, parameter, kriteria penerimaan dan metode khusus alat wajib dikonfirmasi terhadap peraturan yang berlaku, standar yang tepat, manual pabrikan, load chart, desain dan kondisi unit. Draft ini tidak menggantikan petunjuk spesifik alat atau keputusan pemeriksa kompeten.
 
