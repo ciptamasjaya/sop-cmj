@@ -365,12 +365,39 @@ Jika scope belum lengkap, pengujian tidak terlaksana, kriteria belum tersedia, h
 
 ## 10. Penanganan temuan dan penutupan
 
-1. Sampaikan temuan dan kondisi yang berpotensi membahayakan kepada pihak terkait.
-2. Rekomendasikan tindakan pengendalian, perbaikan atau pemeriksaan lanjutan sesuai tingkat risiko dan kewenangan.
-3. Jangan menyatakan mesin layak operasi bila evaluasi, kriteria, bukti atau persyaratan belum terpenuhi.
-4. Dokumentasikan batas pemeriksaan, kondisi saat inspeksi, hasil, rekomendasi, dan disposition.
-5. Setelah pengujian, kembalikan area dan mesin ke kondisi aman; pastikan perangkat pengaman dan komponen yang dilepas dipulihkan sesuai prosedur.
-6. Serahkan rekaman dan laporan melalui proses document control.
+Penanganan temuan dilakukan berdasarkan bukti pemeriksaan, evaluasi teknis, risiko, persyaratan yang berlaku dan kewenangan pihak terkait. Tindakan harus dapat ditelusuri terhadap temuan dan tidak mengubah atau menghilangkan rekaman hasil pemeriksaan awal.
+
+### 10.1 Penyampaian dan pencatatan temuan
+- Sampaikan temuan kepada pemilik/pengelola atau perwakilan berwenang, termasuk kondisi, lokasi/item, bukti, dasar kriteria dan konsekuensi relevan.
+- Rekam temuan secara jelas, objektif dan dapat ditelusuri.
+- Temuan yang berpotensi menimbulkan bahaya segera dikomunikasikan langsung tanpa menunggu laporan final.
+- Jika temuan belum dapat dipastikan atau memerlukan evaluasi tambahan, nyatakan status dan keterbatasan; jangan membuat kesimpulan definitif tanpa dasar.
+
+### 10.2 Pengendalian kondisi berbahaya
+- Rekomendasikan pengamanan area, pembatasan akses, pengendalian energi, penghentian/pembatasan penggunaan atau tindakan lain sesuai risiko.
+- Koordinasikan pengendalian dengan pemilik/pengelola dan pihak berwenang. Jangan menganggap rekomendasi telah dilaksanakan tanpa konfirmasi atau bukti.
+- Hentikan kegiatan jika risiko tidak terkendali atau kondisi pemeriksaan tidak aman; eskalasikan sesuai prosedur.
+- Dokumentasikan komunikasi, pengendalian sementara, pihak penerima, waktu dan status tindak lanjut.
+
+### 10.3 Rekomendasi tindakan korektif
+- Rekomendasikan perbaikan, penggantian, penyesuaian, pemeliharaan, pemeriksaan lanjutan atau tindakan lain sesuai bukti, kriteria, risiko dan kompetensi.
+- Jelaskan item/kondisi yang ditangani dan kebutuhan verifikasi setelah tindakan bila relevan.
+- Jangan memberikan instruksi perbaikan di luar kompetensi atau scope; rujuk kepada OEM atau personel teknis yang sesuai.
+- Modifikasi yang memengaruhi desain, fungsi, kapasitas atau perangkat keselamatan harus ditinjau sesuai persyaratan teknis dan regulasi.
+
+### 10.4 Tindak lanjut dan verifikasi
+- Tindak lanjut dan penyelesaian tindakan korektif menjadi tanggung jawab pihak yang ditetapkan organisasi atau kesepakatan pekerjaan.
+- Jika verifikasi ulang diperlukan, tetapkan scope, metode, kriteria, prasyarat dan personel kompeten. Verifikasi dapat berupa review bukti, pemeriksaan ulang, pengukuran atau pengujian.
+- Verifikasi harus menunjukkan tindakan telah dilaksanakan dan hasil memenuhi kriteria. Bukti administratif saja tidak otomatis membuktikan kondisi teknis pulih.
+- Rekam hasil verifikasi, bukti, keterbatasan, status dan reviewer. Temuan belum boleh dinyatakan tertutup bila verifikasi yang dipersyaratkan belum selesai.
+- Jika tindakan belum dilaksanakan, tidak efektif atau bukti tidak memadai, pertahankan status terbuka/tertunda dan dokumentasikan eskalasi serta pengendalian.
+
+### 10.5 Penutupan kegiatan pemeriksaan
+- Pastikan pemeriksaan selesai sesuai scope atau keterbatasan telah direkam.
+- Pulihkan mesin, area, guard, enclosure, perangkat keselamatan, komponen dan perlengkapan yang dilepas sementara; verifikasi sebelum serah terima.
+- Pengaktifan kembali mesin, pelepasan isolasi energi dan keputusan operasional dilakukan personel berwenang sesuai prosedur lokasi. Pemeriksa tidak melepas LOTO pihak lain.
+- Serahkan temuan, rekomendasi, batasan dan rekaman kepada pihak yang ditetapkan serta rekam penyampaiannya.
+- Penutupan pekerjaan pemeriksaan tidak berarti temuan telah diperbaiki, verifikasi telah selesai, atau mesin otomatis dinyatakan laik digunakan. Status tersebut ditentukan terpisah berdasarkan bukti, kriteria dan kewenangan.
 
 ## 11. Pelaporan dan rekaman
 
