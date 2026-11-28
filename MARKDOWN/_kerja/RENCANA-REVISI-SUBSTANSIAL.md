@@ -96,3 +96,6 @@
 
 
 | 2026-11-28 | Batch Mounted Crane & Specialized Lifting: truck-mounted crane, excavator lifting (hanya unit yang diizinkan), container spreader, verifikasi load chart/configuration | 4 draft instruksi teknis di branch `docs-mounted-crane-excavator-lifting-batch-9`; kapasitas, konfigurasi dan kelayakan harus diverifikasi terhadap OEM, regulasi, engineering dan lift plan |
+
+
+| 2026-11-28 | Batch Hoist & Winch Systems: wire rope hoist, chain hoist, winch brake/drum dan hoist limit/load protection | 4 instruksi teknis pada branch `docs-hoist-winch-suspended-load-batch-10`; overlap dengan batch terdahulu dibatasi melalui fokus pada pemeriksaan komponen dan proteksi sistem |
