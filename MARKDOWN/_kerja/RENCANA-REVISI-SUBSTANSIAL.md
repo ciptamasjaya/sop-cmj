@@ -102,3 +102,5 @@
 
 
 | 2026-11-28 | Batch Rail Crane & Travel Systems: monorail crane, RMG, crane rail/runway inspection dan travel/anti-collision/end-stop systems | 4 draft instruksi teknis di branch `docs-rail-monorail-crane-systems-batch-11`; tolerances, assessment structural, test method dan safety settings memerlukan basis OEM/engineering/standar/site-specific |
+
+| 2026-11-28 | Batch 12 — audit gap cakupan dan konsistensi instruksi teknis PAA (desk-review) | `MARKDOWN/pesawat-angkat-dan-angkut/AUDIT-GAP-KONSISTENSI-PAA-BATCH-12.md` pada branch `docs-paa-final-gap-audit-batch-12`; drafting batch ditutup, SME/OEM/regulatory validation, field review dan approval masih outstanding |
