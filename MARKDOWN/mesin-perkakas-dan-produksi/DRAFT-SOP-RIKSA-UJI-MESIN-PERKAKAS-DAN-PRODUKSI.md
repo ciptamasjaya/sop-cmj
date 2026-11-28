@@ -161,19 +161,37 @@ Gunakan APD yang ditentukan melalui penilaian risiko dan persyaratan lokasi. APD
 
 ## 6. Peralatan pemeriksaan
 
-Peralatan ditentukan berdasarkan scope dan metode. Contoh yang disebut dalam sumber:
-- light meter;
-- sound level meter;
-- vibration meter;
-- earth tester;
-- tachometer;
-- infrared thermometer/thermograph;
-- AC/DC clamp meter;
-- alat ukur dimensi;
-- kamera dan peralatan dokumentasi;
-- alat NDT sesuai metode.
+### 6.1 Pemilihan peralatan
 
-Alat harus sesuai rentang, resolusi, kondisi dan validitas kalibrasi/verifikasi yang diperlukan. Catat identitas alat dan statusnya pada rekaman.
+Peralatan pemeriksaan dan pengujian dipilih berdasarkan scope, jenis mesin, metode, parameter yang dinilai, kondisi lapangan, rentang ukur, resolusi, akurasi yang diperlukan, dan kriteria evaluasi. Daftar berikut merupakan contoh peralatan yang dapat digunakan, bukan daftar wajib untuk setiap mesin:
+
+- light meter untuk pengukuran pencahayaan bila termasuk scope;
+- sound level meter untuk pengukuran kebisingan;
+- vibration meter untuk pengukuran getaran;
+- earth tester atau alat ukur kelistrikan yang sesuai untuk pemeriksaan pembumian;
+- tachometer untuk pengukuran kecepatan putar;
+- infrared thermometer atau thermograph untuk pengukuran temperatur tanpa kontak;
+- AC/DC clamp meter atau instrumen kelistrikan lain sesuai parameter;
+- alat ukur dimensi, seperti caliper, micrometer, dial indicator, feeler gauge atau alat relevan lainnya;
+- kamera atau perangkat dokumentasi;
+- peralatan NDT sesuai metode, material, kondisi dan scope, apabila diperlukan;
+- alat bantu atau instrumen khusus lain sesuai kebutuhan pemeriksaan.
+
+### 6.2 Persyaratan kondisi dan status alat
+
+- Pastikan alat sesuai dengan parameter, rentang, resolusi dan kebutuhan akurasi pengukuran yang ditetapkan.
+- Periksa kondisi fisik, fungsi, baterai, kabel, probe, sensor, aksesori, serta kelengkapan alat sebelum digunakan.
+- Pastikan status kalibrasi atau verifikasi masih berlaku dan dapat ditelusuri apabila dipersyaratkan oleh metode, sistem mutu atau kriteria pemeriksaan.
+- Alat yang rusak, tidak berfungsi, status kalibrasi/verifikasinya tidak jelas atau diragukan, atau tidak sesuai kebutuhan pengukuran tidak boleh digunakan untuk menghasilkan data evaluasi yang valid.
+- Jika alat menunjukkan indikasi ketidaknormalan selama penggunaan, hentikan penggunaan, tinjau hasil yang telah diperoleh dan tentukan kebutuhan pengukuran ulang.
+
+### 6.3 Penggunaan dan rekaman alat
+
+- Gunakan alat sesuai petunjuk pabrikan, prosedur, metode dan batas operasionalnya.
+- Hindari penggunaan atau penempatan alat pada kondisi yang dapat merusak alat, memengaruhi hasil, atau menimbulkan bahaya.
+- Catat identifikasi alat, jenis atau model, nomor seri atau identitas unik, status kalibrasi/verifikasi dan informasi relevan pada checklist, ITP atau laporan sesuai kebutuhan.
+- Catat parameter, satuan, titik ukur, kondisi pengukuran, hasil, serta keterbatasan yang memengaruhi interpretasi.
+- Pengukuran atau pengujian khusus, termasuk NDT, harus menggunakan peralatan dan aksesori yang sesuai dengan prosedur metode serta dilakukan oleh personel kompeten sesuai persyaratan.
 
 ## 7. Persiapan pemeriksaan
 
