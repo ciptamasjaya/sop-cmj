@@ -136,3 +136,15 @@ Crane electrical systems dan controls:
 - [VFD, inverter dan drive](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-VFD-AND-DRIVE.md)
 - [Electrical fault diagnosis](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ELECTRICAL-FAULT-DIAGNOSIS.md)
 - [Electrical test dan release](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ELECTRICAL-TEST-AND-RELEASE.md)
+
+
+Crane operation safety and operating environment:
+
+- [Safe crane operation](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-SAFE-OPERATION.md)
+- [Wind and weather limits](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-WIND-WEATHER-LIMITS.md)
+- [Powerline hazard](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-POWERLINE-HAZARD.md)
+- [Pedestrian and traffic interaction](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-PEDESTRIAN-TRAFFIC.md)
+- [Operator cabin ergonomics and readiness](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-OPERATOR-CABIN-ERGONOMICS.md)
+- [Stop-work and abnormal conditions](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-STOP-WORK-AND-ABNORMAL.md)
+- [Shift handover](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-OPERATION-HANDOVER.md)
+- [Parking, shutdown and securing](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ABANDON-AND-PARKING.md)
