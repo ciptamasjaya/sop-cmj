@@ -17,7 +17,7 @@ Konversi teks dari PDF di folder `SOP/`, dikelompokkan per bidang. Tiap file has
 - Pesawat Tenaga dan Produksi — [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](pesawat-tenaga-dan-produksi/sop/SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md) (**draft; belum disahkan**).
 - Mesin Perkakas dan Produksi — [SOP Riksa Uji Mesin Perkakas dan Produksi](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-MESIN-PERKAKAS-DAN-PRODUKSI.md) (**draft; belum disahkan; berada di bawah SOP payung**).
 
-Dokumen kerja penyusunan SOP payung: [WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md).
+Dokumen kerja PTP: [WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md) dan [WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md](pesawat-tenaga-dan-produksi/docs/WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md).
 
 ## Instruksi teknis pesawat angkat dan angkut
 
