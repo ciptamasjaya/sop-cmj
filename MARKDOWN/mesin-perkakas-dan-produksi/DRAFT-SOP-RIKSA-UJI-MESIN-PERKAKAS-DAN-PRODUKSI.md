@@ -19,10 +19,27 @@ Prosedur ini tidak dengan sendirinya menetapkan bahwa seluruh mesin wajib menjal
 
 ## 2. Ruang lingkup
 
-Prosedur ini mencakup mesin perkakas dan produksi, konvensional maupun CNC, serta mesin sejenis dalam ruang lingkup PTP, termasuk antara lain mesin asah, poles, tuang/cetak, tempa/pres, pon, crusher/penggiling/penumbuk, bor, frais, bubut, potong/gunting plat, rol/tekuk plat, potong/belah kayu, ayak/pemisah, penyaring pasir, pintal/tenun, jahit, pengisi, pengungkit, perapat tutup, pengampuh kaleng, penutup botol, pengemasan dan pembungkus.
+Prosedur ini berlaku sebagai pedoman umum riksa uji K3 untuk mesin perkakas dan mesin produksi, baik yang dioperasikan secara konvensional maupun menggunakan sistem otomatis/CNC, sepanjang mesin dan kegiatan pemeriksaannya termasuk dalam ruang lingkup Pesawat Tenaga dan Produksi (PTP) serta ketentuan yang relevan.
 
-Scope pemeriksaan untuk setiap unit ditetapkan berdasarkan identitas dan konfigurasi mesin, dokumentasi, persyaratan peraturan, risiko, serta metode yang dapat diterapkan. Tidak semua jenis pengukuran, NDT, uji fungsi atau uji beban otomatis berlaku untuk setiap unit.
+Kelompok mesin yang dapat termasuk dalam cakupan, antara lain:
+- mesin asah, gerinda, poles dan mesin finishing sejenis;
+- mesin tuang/cetak, tempa, pres, pon dan pembentuk material;
+- mesin penghancur, penggiling, penumbuk, crusher dan proses reduksi ukuran;
+- mesin bor, frais, bubut dan mesin perkakas pemesinan lainnya;
+- mesin potong, gunting, rol, tekuk dan pembentuk plat atau material sejenis;
+- mesin potong/belah kayu dan mesin pengolahan material sejenis;
+- mesin ayak, pemisah, penyaring pasir dan mesin proses pemisahan lainnya;
+- mesin pintal, tenun, jahit dan mesin pengolahan tekstil sejenis;
+- mesin pengisi, pengungkit, perapat tutup, pengampuh kaleng, penutup botol;
+- mesin pengemasan, pembungkus dan mesin produksi lain yang sesuai dengan klasifikasi serta ruang lingkup PTP.
 
+Ruang lingkup prosedur ini mencakup prinsip persiapan, pemeriksaan visual, pemeriksaan kondisi shutdown, pengujian fungsi yang relevan, pemeriksaan atau pengujian khusus (termasuk NDT bila applicable), evaluasi, penanganan temuan, pelaporan dan rekaman. Prosedur ini tidak menggantikan instruksi teknis atau prosedur khusus yang diperlukan untuk mesin, komponen, metode pengujian, atau kondisi tertentu.
+
+Untuk setiap unit, batas dan cakupan pemeriksaan harus ditentukan secara spesifik berdasarkan identifikasi mesin dan komponennya, konfigurasi aktual, fungsi dan proses, dokumen teknis, kondisi, risiko, persyaratan peraturan, serta kriteria teknis yang dapat dipertanggungjawabkan. Cakupan dapat meliputi komponen mesin, sistem penggerak, transmisi, kendali, proteksi, instalasi dan aspek lingkungan kerja yang terkait dengan keselamatan, sepanjang masuk dalam scope yang ditetapkan.
+
+Mesin, sistem, instalasi atau peralatan yang berada di luar klasifikasi PTP, maupun komponen yang membutuhkan kompetensi, metode, kriteria atau prosedur khusus, tidak otomatis dinilai berdasarkan prosedur ini. Kebutuhan pemeriksaan tersendiri, rujukan ke prosedur lain, atau batasan scope harus dinyatakan dalam perencanaan dan laporan.
+
+Tidak semua mesin wajib menjalani pengukuran, NDT, uji fungsi, uji beban atau performance test yang sama. Pemilihan metode dan tahapan ditentukan berdasarkan applicability dan persyaratan unit yang diperiksa.
 ## 3. Referensi
 
 Referensi awal yang disebut sumber transkripsi dan perlu verifikasi status/relevansi pada saat pekerjaan:
