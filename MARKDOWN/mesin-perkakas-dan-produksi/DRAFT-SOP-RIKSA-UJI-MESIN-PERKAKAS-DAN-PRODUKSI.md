@@ -117,13 +117,47 @@ Pembagian tanggung jawab dalam prosedur ini merupakan pembagian peran pelaksanaa
 
 ## 5. Keselamatan kerja
 
-1. Lakukan koordinasi dengan pemilik/pengelola dan operator, konfirmasi scope, kondisi operasi, izin kerja, serta batas area.
-2. Identifikasi bahaya: gerakan mekanis, titik jepit, putaran, listrik, tekanan, panas, bahan kimia, kebisingan, debu, benda jatuh, energi tersimpan, serta bahaya khusus mesin.
-3. Susun JSA dan pengendalian yang sesuai; gunakan APD yang sesuai risiko dan persyaratan lokasi.
-4. Terapkan isolasi energi dan LOTO saat inspeksi shutdown, membuka guard, memasuki zona bahaya, atau melakukan pekerjaan yang mensyaratkan kondisi aman. Verifikasi zero-energy sesuai prosedur.
-5. Guarding dan interlock tidak boleh dilepas, dinonaktifkan atau di-bypass untuk pengujian tanpa prosedur, kontrol, dan persetujuan yang memadai. Jangan melakukan pengujian yang membahayakan personel.
-6. Pengujian energised/running hanya dilakukan jika dibutuhkan, direncanakan, area terkendali, personel berwenang, pengamanan memadai, dan kriteria abort/stop ditentukan.
-7. Hentikan pekerjaan jika kondisi tidak aman, scope tidak jelas, pengamanan gagal, atau kondisi lapangan menyimpang dari rencana.
+### 5.1 Koordinasi, izin dan kesiapan
+- Koordinasikan pekerjaan dengan pemilik/pengelola, operator dan personel terkait. Konfirmasi scope, kondisi operasi, jadwal, batas area, komunikasi, izin kerja dan kondisi penghentian.
+- Pastikan personel memahami tugas, bahaya, pengendalian, jalur evakuasi, dan kewenangan menghentikan pekerjaan.
+- Lakukan JSA atau kajian risiko pekerjaan yang sesuai dengan kondisi aktual, termasuk pekerjaan simultan dan perubahan kondisi.
+
+### 5.2 Identifikasi bahaya dan pengendalian
+Identifikasi dan kendalikan bahaya yang relevan, termasuk:
+- gerakan mekanis, titik jepit, bagian berputar, gerakan otomatis, dan potensi benda terlontar;
+- listrik, energi tersimpan, tekanan, pneumatik, hidraulik dan gravitasi;
+- permukaan panas/dingin, bahan kimia, pelumas, coolant, debu, kebisingan dan getaran;
+- akses, ergonomi, jatuh, pencahayaan, area kerja dan bahaya lingkungan lainnya.
+
+Tentukan pengendalian berdasarkan risiko, prioritaskan eliminasi atau pengurangan bahaya dan pengamanan teknis, kemudian pengendalian administratif serta APD sesuai kebutuhan. APD tidak menggantikan pengendalian bahaya yang lebih efektif.
+
+### 5.3 Isolasi energi dan LOTO
+- Terapkan isolasi energi/LOTO saat inspeksi shutdown, membuka guard atau enclosure, memasuki zona bahaya, melakukan intervensi, atau pekerjaan lain yang memerlukan kondisi energi terkendali.
+- Identifikasi seluruh sumber energi dan kemungkinan energi residual, termasuk listrik, mekanis, hidraulik, pneumatik, gravitasi, panas, tekanan, serta energi yang dapat terakumulasi atau diaktifkan otomatis.
+- Isolasi, kunci dan tandai sumber energi sesuai prosedur lokasi. Lepaskan, blokir atau kendalikan energi residual dengan metode yang sesuai.
+- Verifikasi kondisi aman/zero-energy sebelum pekerjaan dimulai, termasuk uji verifikasi yang sesuai dan aman.
+- Isolasi dan pelepasan LOTO hanya dilakukan oleh personel yang berwenang menurut prosedur lokasi. Jangan mengandalkan tombol stop, selector, interlock atau emergency stop sebagai isolasi energi.
+- Pengendalian dan pemulihan energi setelah pekerjaan harus dilakukan melalui koordinasi, pemeriksaan area dan prosedur yang ditetapkan.
+
+### 5.4 Guard, interlock dan perangkat keselamatan
+- Guard, enclosure, interlock, emergency stop, sensor, limit dan perangkat proteksi lainnya tidak boleh dilepas, dinonaktifkan, dibypass atau dimanipulasi tanpa metode dan pengendalian khusus yang disetujui serta aman.
+- Pemeriksaan atau pengujian perangkat keselamatan dilakukan dengan metode yang sesuai, tanpa menempatkan personel pada zona bahaya atau menciptakan kondisi berbahaya.
+- Setelah pemeriksaan atau pengujian, pastikan perangkat proteksi dan komponen yang dilepas sementara telah dipulihkan dan diverifikasi sesuai prosedur.
+
+### 5.5 Pengujian saat mesin berenergi atau running
+- Pengujian energised/running hanya dilakukan jika diperlukan oleh scope dan metode, serta setelah prasyarat keselamatan, area, personel, pengamanan, komunikasi, monitoring dan kriteria abort/stop ditetapkan.
+- Batasi akses ke zona bahaya, gunakan pengendalian yang sesuai, dan jangan menempatkan pemeriksa atau personel pendukung pada posisi yang dapat terpapar gerakan, benda terlontar atau energi berbahaya.
+- Jangan melakukan pengujian yang tidak diperlukan, tidak didukung metode atau kriteria yang jelas, atau yang berisiko tidak terkendali.
+- Hentikan pengujian jika terjadi kondisi abnormal, pengamanan tidak berfungsi, komunikasi terputus, batas pengujian terlampaui, atau risiko berubah.
+
+### 5.6 Penghentian pekerjaan dan kondisi darurat
+- Setiap personel berhak dan wajib menyampaikan penghentian pekerjaan bila menemukan kondisi tidak aman atau pengendalian tidak memadai.
+- Hentikan dan amankan kegiatan jika scope atau kondisi lapangan berubah, isolasi gagal, perangkat proteksi bermasalah, atau terjadi keadaan darurat.
+- Ikuti prosedur tanggap darurat lokasi, termasuk pelaporan, evakuasi, pertolongan dan pengamanan area sesuai penugasan.
+- Pemeriksaan atau pengujian hanya dapat dilanjutkan setelah kondisi ditinjau, pengendalian dipulihkan, dan pihak berwenang menyetujui kelanjutannya.
+
+### 5.7 APD
+Gunakan APD yang ditentukan melalui penilaian risiko dan persyaratan lokasi. APD dapat mencakup helm, pelindung mata/wajah, sarung tangan yang sesuai pekerjaan, sepatu keselamatan, pelindung pendengaran, respirator atau APD lainnya. Pemilihan APD harus mempertimbangkan bahaya spesifik; sarung tangan, misalnya, dapat menambah risiko tersangkut pada mesin berputar dan tidak boleh digunakan secara sembarangan untuk pekerjaan tersebut.
 
 ## 6. Peralatan pemeriksaan
 
