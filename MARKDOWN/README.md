@@ -101,6 +101,18 @@ Crane installation, erection, dismantling dan site preparation:
 - [Crane relocation dan transport preparation](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-RELOCATION-TRANSPORT-PREPARATION.md)
 - [Commissioning dan post-erection inspection](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-COMMISSIONING-POST-ERECTION.md)
 
+
+Crane maintenance, repair dan component management:
+
+- [Preventive maintenance](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-PREVENTIVE-MAINTENANCE.md)
+- [Lubrication](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-LUBRICATION.md)
+- [Hydraulic maintenance](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-HYDRAULIC-MAINTENANCE.md)
+- [Electrical maintenance](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ELECTRICAL-MAINTENANCE.md)
+- [Repair dan modification control](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-REPAIR-MODIFICATION-CONTROL.md)
+- [Replacement parts](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-REPLACEMENT-PARTS.md)
+- [Failure dan troubleshooting](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-FAILURE-TROUBLESHOOTING.md)
+- [Maintenance records dan component history](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-MAINTENANCE-RECORDS.md)
+
 Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/REVISI-SOP-PAA.md).
 
 ## Dokumen kerja
