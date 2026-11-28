@@ -42,6 +42,18 @@ Rigging accessories dan load test equipment:
 - [Test weight](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TEST-WEIGHT.md)
 - [Water bag](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-WATER-BAG.md)
 
+
+Operasi lifting dan perencanaan rigging:
+
+- [Lifting plan](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-PLAN.md)
+- [Sling angle dan konfigurasi rigging](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-SLING-ANGLE-AND-RIGGING-CONFIGURATION.md)
+- [Center of Gravity (CoG)](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CENTER-OF-GRAVITY.md)
+- [Pemilihan lifting accessories](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-SELECTION-LIFTING-ACCESSORIES.md)
+- [Tandem lifting](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TANDEM-LIFTING.md)
+- [Blind lifting](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-BLIND-LIFTING.md)
+- [Signaling dan komunikasi](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-SIGNALING-AND-COMMUNICATION.md)
+- [Exclusion zone](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-EXCLUSION-ZONE.md)
+
 Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/REVISI-SOP-PAA.md).
 
 ## Dokumen kerja
