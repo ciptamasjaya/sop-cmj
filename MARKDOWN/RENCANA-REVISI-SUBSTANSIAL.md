@@ -51,3 +51,4 @@
 | 2026-11-28 | Draft instruksi teknis pemeriksaan/pengujian forklift disusun | `MARKDOWN/INSTRUKSI-TEKNIS-FORKLIFT.md`; commit `8c94001`; parameter dan kriteria spesifik masih perlu validasi |
 | 2026-11-28 | Draft instruksi teknis Overhead/Gantry Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-OVERHEAD-GANTRY-CRANE.md`; draft prosedur dan checklist 30 kelompok; commit `076db89`; parameter dan kriteria belum divalidasi |
 | 2026-11-28 | Draft instruksi teknis Mobile Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-MOBILE-CRANE.md`; mencakup carrier, setup/stabilitas, outrigger/crawler, boom, counterweight, hoist, safety device, function/load test dan checklist; commit `b70df5d`; parameter dan kriteria perlu validasi |
+| 2026-11-28 | Draft instruksi teknis Jib Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-JIB-CRANE.md`; mencakup support/anchorage, arm, pivot/slew, trolley/hoist, safety, measurement, NDT, test dan checklist; commit `3690eb1`; parameter perlu validasi |
