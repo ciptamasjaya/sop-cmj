@@ -10,11 +10,11 @@
 
 | Dokumen | Prioritas awal | Status | Alasan / fokus audit |
 |---|---|---|---|
-| [SOP BIDANG PAA.md](SOP%20BIDANG%20PAA.md) | P1 – tinggi | Belum direvisi | Ruang lingkup berbagai jenis PAA terlalu luas bila prosedur generik; perlu metode per jenis alat, pemeriksaan dokumen, inspeksi, pengujian, kriteria penerimaan, keselamatan, dan rekaman yang dapat dilaksanakan. |
-| [SOP BIDANG PTP.md](SOP%20BIDANG%20PTP.md) | P1 – tinggi | Belum direvisi | File sangat besar dan terdiri atas ITP, prosedur dan checklist berbagai mesin/jenis pekerjaan; perlu inventarisasi struktur, pemisahan/penataan materi, kriteria inspeksi dan pengujian, serta konsistensi. Jangan menghilangkan checklist teknis. |
-| [SOP BIDANG PUBT.md](SOP%20BIDANG%20PUBT.md) | P1 – tinggi | Belum direvisi | SOP induk singkat dan petunjuk boiler/bejana/compressor serta ITP bercampur; perlu kejelasan alur proses, referensi dokumen terkendali, tanggung jawab, dan batas prosedur induk vs petunjuk spesifik. |
-| [SOP BIDANG PENANGGULANGAN KEBAKARAN.md](SOP%20BIDANG%20PENANGGULANGAN%20KEBAKARAN.md) | P1 – tinggi | Belum direvisi | Prosedur hydrant/fire alarm perlu metode pemeriksaan terstruktur, parameter/kriteria, urutan pengujian, koordinasi dan pengamanan sistem, dokumentasi, serta tindak lanjut temuan. |
-| [SOP BIDANG ELEVATOR DAN ESKALATOR.md](SOP%20BIDANG%20ELEVATOR%20DAN%20ESKALATOR.md) | P1 – tinggi | Belum direvisi | Dokumen memuat dua prosedur dan lampiran/JSA; perlu kontrol keselamatan kerja yang rinci, urutan dan metode pengujian, kriteria hasil, koordinasi operator, pengamanan, serta pemeriksaan konsistensi JSA. |
+| [SOP BIDANG PAA.md](../pesawat-angkat-dan-angkut/SOP%20BIDANG%20PAA.md) | P1 – tinggi | Belum direvisi | Ruang lingkup berbagai jenis PAA terlalu luas bila prosedur generik; perlu metode per jenis alat, pemeriksaan dokumen, inspeksi, pengujian, kriteria penerimaan, keselamatan, dan rekaman yang dapat dilaksanakan. |
+| [SOP BIDANG PTP.md](../mesin-perkakas-dan-produksi/SOP%20BIDANG%20PTP.md) | P1 – tinggi | Belum direvisi | File sangat besar dan terdiri atas ITP, prosedur dan checklist berbagai mesin/jenis pekerjaan; perlu inventarisasi struktur, pemisahan/penataan materi, kriteria inspeksi dan pengujian, serta konsistensi. Jangan menghilangkan checklist teknis. |
+| [SOP BIDANG PUBT.md](../pesawat-uap-dan-bejana-tekan/SOP%20BIDANG%20PUBT.md) | P1 – tinggi | Belum direvisi | SOP induk singkat dan petunjuk boiler/bejana/compressor serta ITP bercampur; perlu kejelasan alur proses, referensi dokumen terkendali, tanggung jawab, dan batas prosedur induk vs petunjuk spesifik. |
+| [SOP BIDANG PENANGGULANGAN KEBAKARAN.md](../proteksi-kebakaran/SOP%20BIDANG%20PENANGGULANGAN%20KEBAKARAN.md) | P1 – tinggi | Belum direvisi | Prosedur hydrant/fire alarm perlu metode pemeriksaan terstruktur, parameter/kriteria, urutan pengujian, koordinasi dan pengamanan sistem, dokumentasi, serta tindak lanjut temuan. |
+| [SOP BIDANG ELEVATOR DAN ESKALATOR.md](../elevator-dan-eskalator/SOP%20BIDANG%20ELEVATOR%20DAN%20ESKALATOR.md) | P1 – tinggi | Belum direvisi | Dokumen memuat dua prosedur dan lampiran/JSA; perlu kontrol keselamatan kerja yang rinci, urutan dan metode pengujian, kriteria hasil, koordinasi operator, pengamanan, serta pemeriksaan konsistensi JSA. |
 
 ## Temuan awal lintas dokumen
 
@@ -46,10 +46,9 @@
 | Tanggal | Aktivitas | Status / referensi |
 |---|---|---|
 | 2026-11-28 | Audit awal lima file Markdown; dibuat register dan urutan perbaikan | Commit `da66e8d` di `main` |
-| 2026-11-28 | Draft substansial SOP induk PAA dibuat | `MARKDOWN/REVISI-SOP-PAA.md`; commit `43913f6`; draft belum menggantikan sumber, perlu integrasi checklist dan validasi teknis per alat |
-|
-| 2026-11-28 | Draft instruksi teknis pemeriksaan/pengujian forklift disusun | `MARKDOWN/INSTRUKSI-TEKNIS-FORKLIFT.md`; commit `8c94001`; parameter dan kriteria spesifik masih perlu validasi |
-| 2026-11-28 | Draft instruksi teknis Overhead/Gantry Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-OVERHEAD-GANTRY-CRANE.md`; draft prosedur dan checklist 30 kelompok; commit `076db89`; parameter dan kriteria belum divalidasi |
-| 2026-11-28 | Draft instruksi teknis Mobile Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-MOBILE-CRANE.md`; mencakup carrier, setup/stabilitas, outrigger/crawler, boom, counterweight, hoist, safety device, function/load test dan checklist; commit `b70df5d`; parameter dan kriteria perlu validasi |
-| 2026-11-28 | Draft instruksi teknis Jib Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-JIB-CRANE.md`; mencakup support/anchorage, arm, pivot/slew, trolley/hoist, safety, measurement, NDT, test dan checklist; commit `3690eb1`; parameter perlu validasi |
-| 2026-11-28 | Draft instruksi teknis Tower Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-TOWER-CRANE.md`; mencakup foundation, mast, tie-in, climbing, jib/counter-jib, slew, trolley, hoist, safety, NDT, tests dan checklist; commit `1729f5e`; parameter perlu validasi |
+| 2026-11-28 | Draft substansial SOP induk PAA dibuat | `MARKDOWN/pesawat-angkat-dan-angkut/REVISI-SOP-PAA.md`; commit `43913f6`; draft belum menggantikan sumber, perlu integrasi checklist dan validasi teknis per alat |
+| 2026-11-28 | Draft instruksi teknis pemeriksaan/pengujian forklift disusun | `MARKDOWN/pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-FORKLIFT.md`; commit `8c94001`; parameter dan kriteria spesifik masih perlu validasi |
+| 2026-11-28 | Draft instruksi teknis Overhead/Gantry Crane disusun | `MARKDOWN/pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-OVERHEAD-GANTRY-CRANE.md`; draft prosedur dan checklist 30 kelompok; commit `076db89`; parameter dan kriteria belum divalidasi |
+| 2026-11-28 | Draft instruksi teknis Mobile Crane disusun | `MARKDOWN/pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-MOBILE-CRANE.md`; mencakup carrier, setup/stabilitas, outrigger/crawler, boom, counterweight, hoist, safety device, function/load test dan checklist; commit `b70df5d`; parameter dan kriteria perlu validasi |
+| 2026-11-28 | Draft instruksi teknis Jib Crane disusun | `MARKDOWN/pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-JIB-CRANE.md`; mencakup support/anchorage, arm, pivot/slew, trolley/hoist, safety, measurement, NDT, test dan checklist; commit `3690eb1`; parameter perlu validasi |
+| 2026-11-28 | Draft instruksi teknis Tower Crane disusun | `MARKDOWN/pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TOWER-CRANE.md`; mencakup foundation, mast, tie-in, climbing, jib/counter-jib, slew, trolley, hoist, safety, NDT, tests dan checklist; commit `1729f5e`; parameter perlu validasi |
