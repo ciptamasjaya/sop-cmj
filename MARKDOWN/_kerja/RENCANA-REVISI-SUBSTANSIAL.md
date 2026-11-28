@@ -68,3 +68,5 @@
 | 2026-11-28 | Batch Crane Maintenance, Repair & Preventive Maintenance: preventive maintenance, lubrication, hydraulic/electrical maintenance, repair/modification control, replacement parts, troubleshooting dan component history/records | 8 draft instruksi teknis; interval, lubricant, test values, adjustment, repair design dan acceptance perlu validasi OEM/engineering/standar/regulasi |
 
 | 2026-11-28 | Batch Crane Electrical Systems & Controls: electrical inspection, motor, cable/conductor, grounding/protection, control/remote, VFD/drive, fault diagnosis dan electrical test/release | 8 draft instruksi teknis; isolation, test values, protection settings, acceptance criteria dan release memerlukan validasi OEM/standar/engineering |
+
+| 2026-11-28 | Batch Crane Operation Safety & Operating Environment: safe operation, weather/wind, powerline hazard, pedestrian/traffic control, operator readiness, stop-work/abnormal conditions, shift handover dan parking/shutdown | 8 draft instruksi teknis; limit cuaca, jarak listrik, operational limits, emergency actions dan restart criteria wajib diverifikasi terhadap OEM, regulasi, risk assessment dan site procedures |
