@@ -1,0 +1,181 @@
+# Draft Rekonstruksi — Prosedur Riksa Uji K3 Mesin Perkakas dan Produksi
+
+> **Status: draft rekonstruksi untuk review teknis.** Naskah ini dibangun dari materi prosedural dalam transkripsi sumber 139 halaman, bukan SOP yang telah disahkan. Identitas, nomor dokumen, revisi, approval, interval statutory, dan klaim regulasi belum ditetapkan. Catatan audit dan progres kerja tidak disertakan dalam naskah operasional.
+
+## 1. Maksud dan tujuan
+
+Prosedur ini mengatur pendekatan pelaksanaan pemeriksaan dan pengujian K3 pada mesin perkakas dan produksi untuk:
+- menilai kondisi keselamatan, fungsi, dan integritas mesin sesuai scope pemeriksaan;
+- memastikan pemeriksaan dilaksanakan berdasarkan ketentuan yang berlaku, dokumentasi teknis, dan metode yang relevan;
+- mengidentifikasi kondisi tidak aman, kerusakan, penyimpangan, serta kebutuhan tindak lanjut;
+- mendokumentasikan hasil, temuan, rekomendasi, dan disposition secara traceable.
+
+## 2. Ruang lingkup
+
+Prosedur ini mencakup mesin perkakas dan produksi, konvensional maupun CNC, serta mesin sejenis dalam ruang lingkup PTP, termasuk antara lain mesin asah, poles, tuang/cetak, tempa/pres, pon, crusher/penggiling/penumbuk, bor, frais, bubut, potong/gunting plat, rol/tekuk plat, potong/belah kayu, ayak/pemisah, penyaring pasir, pintal/tenun, jahit, pengisi, pengungkit, perapat tutup, pengampuh kaleng, penutup botol, pengemasan dan pembungkus.
+
+Scope pemeriksaan untuk setiap unit ditetapkan berdasarkan identitas dan konfigurasi mesin, dokumentasi, persyaratan peraturan, risiko, serta metode yang dapat diterapkan. Tidak semua jenis pengukuran, NDT, uji fungsi atau uji beban otomatis berlaku untuk setiap unit.
+
+## 3. Referensi
+
+Referensi awal yang disebut sumber transkripsi dan perlu verifikasi status/relevansi pada saat pekerjaan:
+- Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.
+- Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi.
+- Permenaker Nomor 5 Tahun 2018 tentang K3 Lingkungan Kerja.
+- Standar teknis, manual OEM, drawing, metode inspeksi dan ketentuan lain yang relevan terhadap jenis mesin dan pengujian.
+
+## 4. Tanggung jawab
+
+### 4.1 Ahli K3 / pemeriksa kompeten
+- Menetapkan scope dan metode pemeriksaan sesuai kompetensi, persyaratan dan risiko.
+- Meninjau dokumen, ITP dan checklist yang relevan.
+- Melaksanakan atau mengawasi inspeksi/pengujian sesuai kewenangan.
+- Menilai, mendokumentasikan, dan menyampaikan temuan serta rekomendasi.
+
+### 4.2 Teknisi
+- Menyediakan dukungan teknis dan informasi mesin.
+- Melaksanakan pekerjaan pemasangan, pemeliharaan, perbaikan atau perubahan sesuai kewenangan.
+- Mendukung isolasi energi, persiapan, pengujian, dan pemulihan kondisi mesin.
+
+### 4.3 Operator / pemilik / perwakilan perusahaan
+- Menyediakan informasi, dokumen, akses, fasilitas, operator, dan dukungan keselamatan.
+- Menjelaskan operasi dan kondisi mesin.
+- Melaksanakan instruksi operasi atau tindakan yang disepakati; mengendalikan mesin dan area selama kegiatan.
+- Menindaklanjuti temuan dan rekomendasi sesuai tanggung jawab.
+
+## 5. Keselamatan kerja
+
+1. Lakukan koordinasi dengan pemilik/pengelola dan operator, konfirmasi scope, kondisi operasi, izin kerja, serta batas area.
+2. Identifikasi bahaya: gerakan mekanis, titik jepit, putaran, listrik, tekanan, panas, bahan kimia, kebisingan, debu, benda jatuh, energi tersimpan, serta bahaya khusus mesin.
+3. Susun JSA dan pengendalian yang sesuai; gunakan APD yang sesuai risiko dan persyaratan lokasi.
+4. Terapkan isolasi energi dan LOTO saat inspeksi shutdown, membuka guard, memasuki zona bahaya, atau melakukan pekerjaan yang mensyaratkan kondisi aman. Verifikasi zero-energy sesuai prosedur.
+5. Guarding dan interlock tidak boleh dilepas, dinonaktifkan atau di-bypass untuk pengujian tanpa prosedur, kontrol, dan persetujuan yang memadai. Jangan melakukan pengujian yang membahayakan personel.
+6. Pengujian energised/running hanya dilakukan jika dibutuhkan, direncanakan, area terkendali, personel berwenang, pengamanan memadai, dan kriteria abort/stop ditentukan.
+7. Hentikan pekerjaan jika kondisi tidak aman, scope tidak jelas, pengamanan gagal, atau kondisi lapangan menyimpang dari rencana.
+
+## 6. Peralatan pemeriksaan
+
+Peralatan ditentukan berdasarkan scope dan metode. Contoh yang disebut dalam sumber:
+- light meter;
+- sound level meter;
+- vibration meter;
+- earth tester;
+- tachometer;
+- infrared thermometer/thermograph;
+- AC/DC clamp meter;
+- alat ukur dimensi;
+- kamera dan peralatan dokumentasi;
+- alat NDT sesuai metode.
+
+Alat harus sesuai rentang, resolusi, kondisi dan validitas kalibrasi/verifikasi yang diperlukan. Catat identitas alat dan statusnya pada rekaman.
+
+## 7. Persiapan pemeriksaan
+
+### 7.1 Survey lokasi dan identifikasi unit
+- Konfirmasi pemilik, lokasi, jenis, merek, model, serial number, tahun, kapasitas, konfigurasi, dan kondisi mesin.
+- Survey lingkungan, akses, area kerja, layout, sumber energi, dan pengamanan.
+- Dokumentasikan kondisi aktual, bila diperlukan.
+
+### 7.2 Review dokumen
+Review dokumen teknis yang tersedia, termasuk:
+- drawing konstruksi/instalasi;
+- manual operasi dan pemeliharaan;
+- manufacturing data record;
+- data teknis, riwayat perbaikan/perubahan, hasil pemeriksaan sebelumnya, dan catatan pemeliharaan yang relevan.
+
+Catat ketidaklengkapan dan perbedaan antara dokumen dan unit aktual. Dokumen pendukung/non-teknis dapat ditinjau sesuai scope, tetapi tidak menggantikan evaluasi teknis.
+
+### 7.3 Perencanaan
+- Tentukan scope, metode, titik pemeriksaan, kriteria dan referensi.
+- Siapkan ITP, checklist, JSA, alat ukur, personel, koordinasi, izin dan pengendalian area.
+- Tentukan witness/hold/review points bila diperlukan.
+- Tetapkan prasyarat pengujian, batas operasi, monitoring, abort criteria, dan rencana pemulihan.
+- Pengujian beban, NDT atau running test hanya dimasukkan jika memiliki dasar dan applicability yang jelas.
+
+## 8. Pemeriksaan
+
+### 8.1 Pemeriksaan visual
+Periksa komponen dan kondisi yang relevan, antara lain:
+- struktur, rangka, pondasi, anchorage dan bantalan;
+- spindle/poros, motor, transmisi dan komponen mekanis utama;
+- sistem pelumasan dan kebocoran;
+- sistem kelistrikan, panel, kabel, koneksi dan grounding;
+- sistem pendingin;
+- guard, interlock, emergency stop, limit switch, two-hand control, dan safety device lain yang terpasang;
+- kondisi fisik, korosi, retak, deformasi, keausan, kerusakan, kebersihan, nameplate/label dan identifikasi;
+- lingkungan kerja dan akses, jika menjadi bagian scope.
+
+Dokumentasikan temuan, lokasi, kondisi, bukti foto, dan referensi kriterianya. Pemeriksaan visual tidak boleh dianggap membuktikan integritas internal yang tidak terlihat.
+
+### 8.2 Pengukuran kondisi shutdown
+Pengukuran dimensi dan parameter lain pada kondisi shutdown dilakukan sesuai metode, scope, dan batas aman. Isolasi energi diterapkan bila diperlukan. Catat titik ukur, kondisi, alat, hasil, unit, dan kriteria.
+
+### 8.3 Pengujian fungsi
+Pengujian fungsi dilakukan berdasarkan kebutuhan dan metode yang telah direncanakan. Contoh parameter yang mungkin relevan:
+- pembumian/kelistrikan;
+- kecepatan putar;
+- getaran;
+- suhu operasi;
+- fungsi safety device;
+- parameter operasi lainnya.
+
+Uji fungsi yang memerlukan energisasi hanya dilakukan setelah prasyarat keselamatan dipenuhi. Catat kondisi pengujian, hasil, respons mesin, dan setiap malfungsi. Jangan memaksakan pengujian apabila berisiko atau tidak didukung metode yang tepat.
+
+### 8.4 NDT
+NDT dilakukan bila dibutuhkan oleh scope, risiko, persyaratan atau evaluasi teknis. Metode dapat mencakup PT/DPT, MT/MPT atau metode lain yang sesuai.
+
+Pelaksanaan NDT mengikuti prosedur spesifik yang mencakup material, persiapan permukaan, coverage, teknik, personel kompeten, interpretasi, acceptance criteria dan pelaporan. NDT tidak otomatis diterapkan pada semua mesin atau komponen.
+
+### 8.5 Uji beban/performance
+Uji beban atau performance test bukan tahapan generik yang otomatis wajib untuk semua mesin. Uji hanya dilakukan jika:
+- diperlukan oleh persyaratan yang berlaku, desain, OEM, scope atau evaluasi teknis;
+- metode, beban/parameter, durasi, kondisi, instrumentasi, kriteria dan batas aman telah ditentukan;
+- area, personel, pengamanan, monitoring dan abort criteria tersedia;
+- uji tidak menimbulkan risiko yang tidak terkendali atau melampaui batas desain.
+
+Jangan menerapkan angka persentase beban generik tanpa basis khusus untuk mesin yang diperiksa.
+
+## 9. Evaluasi hasil
+
+Evaluasi dilakukan terhadap data aktual, dokumentasi, metode, kriteria dan persyaratan yang relevan. Identifikasi:
+- kesesuaian/ketidaksesuaian;
+- kondisi tidak aman dan fungsi proteksi;
+- hasil pengukuran dan pengujian;
+- keterbatasan pemeriksaan, kendala, atau area yang tidak diperiksa;
+- temuan, rekomendasi, tindakan korektif dan kebutuhan pemeriksaan lanjutan.
+
+Kategori atau label primer/sekunder dari sumber lama tidak digunakan sebagai satu-satunya dasar penilaian; penilaian harus memiliki basis teknis dan regulasi yang sesuai.
+
+## 10. Penanganan temuan dan penutupan
+
+1. Sampaikan temuan dan kondisi yang berpotensi membahayakan kepada pihak terkait.
+2. Rekomendasikan tindakan pengendalian, perbaikan atau pemeriksaan lanjutan sesuai tingkat risiko dan kewenangan.
+3. Jangan menyatakan mesin layak operasi bila evaluasi, kriteria, bukti atau persyaratan belum terpenuhi.
+4. Dokumentasikan batas pemeriksaan, kondisi saat inspeksi, hasil, rekomendasi, dan disposition.
+5. Setelah pengujian, kembalikan area dan mesin ke kondisi aman; pastikan perangkat pengaman dan komponen yang dilepas dipulihkan sesuai prosedur.
+6. Serahkan rekaman dan laporan melalui proses document control.
+
+## 11. Pelaporan dan rekaman
+
+Laporan/rekaman sekurang-kurangnya mencakup:
+- identitas mesin, pemilik, lokasi, tanggal dan scope;
+- dokumen acuan dan metode;
+- personel dan alat ukur;
+- hasil review dokumen;
+- hasil visual, pengukuran, pengujian, dan NDT (jika dilakukan);
+- kondisi, temuan, keterbatasan, foto dan evidence;
+- kriteria evaluasi, kesimpulan, rekomendasi dan disposition;
+- tanda tangan/approval sesuai sistem yang berlaku.
+
+Form checklist, ITP, JSA dan laporan terpisah menjadi rekaman tersendiri, bukan disisipkan sebagai catatan kerja dalam naskah SOP ini.
+
+## 12. Lampiran dan dokumen terkait
+
+Dokumen terkait dikelola terpisah dan diidentifikasi dengan nomor, revisi serta status:
+- ITP sesuai jenis mesin dan scope;
+- checklist pemeriksaan/pengujian;
+- JSA;
+- prosedur metode pengujian khusus;
+- laporan dan rekaman.
+
+> Identitas dokumen, interval pemeriksaan/pengujian, workflow statutory, dan referensi regulasi pada draft ini harus diverifikasi dan disahkan sebelum diberlakukan.
