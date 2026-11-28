@@ -26,12 +26,12 @@
 
 ## Urutan kerja
 
-- [ ] Tahap 1 — Audit mendalam dan perbaikan PAA.
+- [x] Tahap 1 — Audit awal dan draft substansial SOP induk PAA dibuat (integrasi dengan sumber/checklist dan validasi teknis per alat masih berlangsung).
 - [ ] Tahap 2 — Audit mendalam PTP; inventarisasi konten dan checklist sebelum perubahan besar.
 - [ ] Tahap 3 — Perbaikan PUBT dan penataan hubungan SOP induk dengan petunjuk boiler, bejana tekan, compressor.
 - [ ] Tahap 4 — Perbaikan SOP Proteksi Kebakaran.
 - [ ] Tahap 5 — Perbaikan SOP Elevator dan Eskalator.
-- [ ] [ ] Tahap 6 — Review silang seluruh dokumen, referensi, terminologi, keselamatan, format, dan rekaman.
+- [ ] Tahap 6 — Review silang seluruh dokumen, referensi, terminologi, keselamatan, format, dan rekaman.
 - [ ] Tahap 7 — Pembaruan register ini dengan status, commit, keputusan, dan item yang masih menunggu verifikasi.
 
 ## Catatan keselamatan dan validasi
@@ -45,5 +45,6 @@
 
 | Tanggal | Aktivitas | Status / referensi |
 |---|---|---|
-| 2026-11-28 | Audit awal lima file Markdown; dibuat register dan urutan perbaikan | Register ditambahkan langsung ke `main`; batch pertama berikutnya: PAA |
+| 2026-11-28 | Audit awal lima file Markdown; dibuat register dan urutan perbaikan | Commit `da66e8d` di `main` |
+| 2026-11-28 | Draft substansial SOP induk PAA dibuat | `MARKDOWN/REVISI-SOP-PAA.md`; commit `43913f6`; draft belum menggantikan sumber, perlu integrasi checklist dan validasi teknis per alat |
 |
