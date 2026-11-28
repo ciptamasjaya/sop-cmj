@@ -2,6 +2,10 @@
 
 > Dokumen kerja; bukan SOP dan bukan persetujuan teknis. Catatan ini merangkum pemeriksaan terhadap daftar dokumen perencanaan pada [SOP Payung Riksa Uji PTP bagian 7.3](../sop/SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md#73-dokumen-perencanaan), berdasarkan `main` `891050b` pada 28 November 2026.
 
+## Pembaruan
+
+Setelah catatan awal dibuat pada `891050b`, sembilan template draft untuk butir 7.3 telah tersedia di folder `../forms/` dan diindeks di `MARKDOWN/README.md`. Kolom "ketersediaan dokumen pendukung" pada bagian 2 menggambarkan kondisi pada `891050b` dan harus dibaca dengan pembaruan ini. Status template masih draft, belum disahkan, sehingga kesimpulan bagian 1 tetap berlaku.
+
 ## 1. Kesimpulan
 
 Kesembilan butir yang tercantum pada bagian 7.3 **sudah tercakup sebagai persyaratan** dalam SOP payung. Sebagian diuraikan lebih lanjut pada bagian 6, 8, 10, dan 14.

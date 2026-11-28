@@ -152,18 +152,23 @@ Perubahan kondisi atau temuan selama pekerjaan yang memengaruhi scope, metode, k
 
 ### 7.3 Dokumen perencanaan
 
-Dokumen perencanaan dapat mencakup:
-- rencana kerja dan daftar personel;
-- ITP;
-- JSA/risk assessment;
-- checklist/form pemeriksaan;
-- prosedur/instruksi teknis khusus;
-- daftar alat ukur dan peralatan uji;
-- rencana NDT atau pengujian khusus;
-- rencana isolasi energi/LOTO dan izin kerja;
-- rencana pengamanan area, komunikasi, dan tanggap darurat.
+Sebelum pekerjaan dimulai, penanggung jawab pekerjaan harus menetapkan dokumen perencanaan yang applicable berdasarkan objek, scope, metode, risiko, regulasi, kontrak, dan persyaratan pemilik/pengelola. Sembilan kelompok dokumen berikut memiliki template pada folder `forms/` bidang PTP (statusnya masih draft; lihat keterangan di bawah):
 
-Tidak semua dokumen tersebut harus dibuat sebagai satu paket untuk setiap pekerjaan. Kebutuhan ditentukan berdasarkan risiko, scope, regulasi, kontrak, dan sistem CMJ.
+1. **Rencana kerja dan daftar personel** — [FORM-PTP-01](../forms/FORM-PTP-01-RENCANA-KERJA-DAN-PERSONEL.md).
+2. **Inspection and Test Plan (ITP)** — [FORM-PTP-02](../forms/FORM-PTP-02-ITP.md).
+3. **JSA / risk assessment** — [FORM-PTP-03](../forms/FORM-PTP-03-JSA-RISK-ASSESSMENT.md).
+4. **Checklist / form pemeriksaan** — [FORM-PTP-04](../forms/FORM-PTP-04-CHECKLIST-PEMERIKSAAN.md).
+5. **Register prosedur / instruksi teknis khusus** — [FORM-PTP-05](../forms/FORM-PTP-05-REGISTER-PROSEDUR-TEKNIS.md).
+6. **Daftar alat ukur dan peralatan uji** — [FORM-PTP-06](../forms/FORM-PTP-06-REGISTER-ALAT-UKUR-PERALATAN-UJI.md).
+7. **Rencana NDT atau pengujian khusus** — [FORM-PTP-07](../forms/FORM-PTP-07-RENCANA-NDT-PENGUJIAN-KHUSUS.md).
+8. **Rencana isolasi energi/LOTO dan izin kerja** — [FORM-PTP-08](../forms/FORM-PTP-08-RENCANA-ISOLASI-ENERGI-LOTO-IZIN-KERJA.md).
+9. **Rencana pengamanan area, komunikasi, dan tanggap darurat** — [FORM-PTP-09](../forms/FORM-PTP-09-RENCANA-PENGAMANAN-KOMUNIKASI-TANGGAP-DARURAT.md).
+
+Template tersebut merupakan instrumen pelaksanaan, bukan catatan rekonstruksi. Template harus diisi per pekerjaan, ditinjau, dan disetujui sesuai kewenangan sebelum digunakan. Dokumen yang tidak applicable harus diberi status dan alasan; bukan dibiarkan kosong tanpa penjelasan. Dokumen izin kerja dan LOTO tetap diterbitkan/dilaksanakan melalui sistem resmi pemilik/pengelola lokasi, bukan digantikan oleh template CMJ.
+
+Checklist teknis rinci, prosedur metode, acceptance criteria, frekuensi, parameter, dan batas ukur harus ditetapkan untuk jenis serta konfigurasi unit berdasarkan regulasi, desain, OEM, standar/kode yang berlaku, dan review personel kompeten. Template induk tidak dengan sendirinya menjadi checklist teknis yang siap digunakan.
+
+**Status implementasi:** struktur sembilan template telah disediakan sebagai draft di folder `forms/`. Template belum berstatus dokumen terkendali/berlaku sampai nomor, revisi, pemilik, reviewer, approver, dan persetujuan formal ditetapkan.
 
 ## 8. Persyaratan keselamatan sebelum dan selama pekerjaan
 

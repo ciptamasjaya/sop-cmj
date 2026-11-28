@@ -20,6 +20,20 @@ Konversi teks dari PDF di folder `SOP/`, dikelompokkan per bidang. Tiap file has
 - Tanur (Furnace) — [SOP Riksa Uji Tanur (Furnace)](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TANUR-FURNACE.md) (**draft; belum disahkan; berada di bawah SOP payung**).
 - Penggerak Mula — [SOP Riksa Uji Penggerak Mula](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-PENGGERAK-MULA.md) (**draft; belum disahkan; berada di bawah SOP payung**).
 
+## Formulir perencanaan PTP
+
+Sembilan template pendukung untuk implementasi Bab 7.3 SOP Payung PTP (seluruhnya berstatus draft, belum disahkan):
+
+- [FORM-PTP-01 — Rencana kerja dan personel](pesawat-tenaga-dan-produksi/forms/FORM-PTP-01-RENCANA-KERJA-DAN-PERSONEL.md)
+- [FORM-PTP-02 — ITP](pesawat-tenaga-dan-produksi/forms/FORM-PTP-02-ITP.md)
+- [FORM-PTP-03 — JSA / risk assessment](pesawat-tenaga-dan-produksi/forms/FORM-PTP-03-JSA-RISK-ASSESSMENT.md)
+- [FORM-PTP-04 — Checklist / form pemeriksaan](pesawat-tenaga-dan-produksi/forms/FORM-PTP-04-CHECKLIST-PEMERIKSAAN.md)
+- [FORM-PTP-05 — Register prosedur / instruksi teknis](pesawat-tenaga-dan-produksi/forms/FORM-PTP-05-REGISTER-PROSEDUR-TEKNIS.md)
+- [FORM-PTP-06 — Daftar alat ukur dan peralatan uji](pesawat-tenaga-dan-produksi/forms/FORM-PTP-06-REGISTER-ALAT-UKUR-PERALATAN-UJI.md)
+- [FORM-PTP-07 — Rencana NDT / pengujian khusus](pesawat-tenaga-dan-produksi/forms/FORM-PTP-07-RENCANA-NDT-PENGUJIAN-KHUSUS.md)
+- [FORM-PTP-08 — Rencana isolasi energi / LOTO dan izin kerja](pesawat-tenaga-dan-produksi/forms/FORM-PTP-08-RENCANA-ISOLASI-ENERGI-LOTO-IZIN-KERJA.md)
+- [FORM-PTP-09 — Pengamanan area, komunikasi, dan tanggap darurat](pesawat-tenaga-dan-produksi/forms/FORM-PTP-09-RENCANA-PENGAMANAN-KOMUNIKASI-TANGGAP-DARURAT.md)
+
 Audit integrasi PTP Tahap 6: [AUDIT-INTEGRASI-SOP-PTP-TAHAP-6.md](pesawat-tenaga-dan-produksi/docs/AUDIT-INTEGRASI-SOP-PTP-TAHAP-6.md) — audit struktur, hierarki SOP payung/khusus, pemisahan dokumen kerja, dan gate validasi sebelum penerbitan.
 
 Dokumen kerja PTP: [WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md), [WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md](pesawat-tenaga-dan-produksi/docs/WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md), [WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md), [WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md), dan [WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md).
