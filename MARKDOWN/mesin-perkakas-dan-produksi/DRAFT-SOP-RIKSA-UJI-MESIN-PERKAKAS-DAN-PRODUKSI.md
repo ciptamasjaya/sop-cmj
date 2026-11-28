@@ -196,26 +196,41 @@ Peralatan pemeriksaan dan pengujian dipilih berdasarkan scope, jenis mesin, meto
 ## 7. Persiapan pemeriksaan
 
 ### 7.1 Survey lokasi dan identifikasi unit
-- Konfirmasi pemilik, lokasi, jenis, merek, model, serial number, tahun, kapasitas, konfigurasi, dan kondisi mesin.
-- Survey lingkungan, akses, area kerja, layout, sumber energi, dan pengamanan.
-- Dokumentasikan kondisi aktual, bila diperlukan.
+- Konfirmasi pemilik/pengelola, lokasi, jenis mesin, merek, model, serial number atau identitas unit, tahun pembuatan (jika tersedia), kapasitas/spesifikasi, konfigurasi, fungsi proses dan kondisi aktual.
+- Pastikan unit yang diperiksa dapat diidentifikasi secara konsisten, termasuk mesin utama, komponen, aksesori atau sistem pendukung yang masuk scope.
+- Survey area, akses, layout, kondisi lingkungan, sumber energi, zona bahaya, ruang kerja, titik pemeriksaan dan pengamanan yang tersedia.
+- Konfirmasi mesin dan area dapat diakses secara aman. Identifikasi kebutuhan platform kerja, alat bantu akses, pembukaan enclosure, pengamanan atau dukungan khusus.
+- Dokumentasikan kondisi aktual dan identitas unit melalui foto atau rekaman lain bila diperlukan.
 
 ### 7.2 Review dokumen
-Review dokumen teknis yang tersedia, termasuk:
-- drawing konstruksi/instalasi;
-- manual operasi dan pemeliharaan;
-- manufacturing data record;
-- data teknis, riwayat perbaikan/perubahan, hasil pemeriksaan sebelumnya, dan catatan pemeliharaan yang relevan.
+Review dokumen yang tersedia dan relevan, termasuk:
+- drawing konstruksi, instalasi, layout, wiring diagram, diagram hidraulik/pneumatik atau dokumen konfigurasi;
+- manual operasi, pemeliharaan, instalasi dan keselamatan dari pabrikan;
+- manufacturing data record, spesifikasi, nameplate, data teknis dan informasi kapasitas;
+- catatan pemeliharaan, perbaikan, modifikasi, penggantian komponen, gangguan dan hasil pemeriksaan sebelumnya;
+- prosedur pengoperasian, pengamanan, isolasi energi dan dokumen lain yang relevan terhadap scope.
 
-Catat ketidaklengkapan dan perbedaan antara dokumen dan unit aktual. Dokumen pendukung/non-teknis dapat ditinjau sesuai scope, tetapi tidak menggantikan evaluasi teknis.
+Catat dokumen yang tidak tersedia, tidak sesuai, tidak terbaca, atau berbeda dengan unit aktual. Ketidaklengkapan dokumen harus ditinjau untuk menentukan dampaknya terhadap scope, metode, kriteria, keterbatasan atau kebutuhan tindakan lanjutan. Dokumen pendukung/non-teknis dapat ditinjau sesuai scope, tetapi tidak menggantikan evaluasi teknis.
 
-### 7.3 Perencanaan
-- Tentukan scope, metode, titik pemeriksaan, kriteria dan referensi.
-- Siapkan ITP, checklist, JSA, alat ukur, personel, koordinasi, izin dan pengendalian area.
-- Tentukan witness/hold/review points bila diperlukan.
-- Tetapkan prasyarat pengujian, batas operasi, monitoring, abort criteria, dan rencana pemulihan.
-- Pengujian beban, NDT atau running test hanya dimasukkan jika memiliki dasar dan applicability yang jelas.
+### 7.3 Penetapan scope, metode dan kriteria
+- Tentukan batas pemeriksaan, komponen, sistem, parameter, titik pemeriksaan dan tahapan yang akan dilakukan berdasarkan identifikasi unit, risiko, referensi dan persyaratan yang berlaku.
+- Tentukan metode pemeriksaan, pengukuran atau pengujian serta kriteria evaluasi yang dapat ditelusuri. Jangan menetapkan kriteria yang tidak memiliki dasar teknis atau regulasi.
+- Identifikasi metode atau tahapan yang tidak dapat dilaksanakan dan rencana penanganan keterbatasannya.
+- Tentukan kebutuhan personel, kompetensi khusus, alat ukur, akses, fasilitas, dukungan operator, pengamanan dan izin.
 
+### 7.4 Penyusunan ITP dan checklist
+- Susun atau gunakan ITP dan checklist sesuai scope dan jenis mesin.
+- ITP/checklist mengidentifikasi tahapan, item pemeriksaan, metode, kriteria, rekaman, personel serta witness/hold/review point bila relevan.
+- Pastikan dokumen kerja yang digunakan merupakan versi terkendali atau versi yang disetujui untuk pekerjaan tersebut.
+- Checklist berfungsi sebagai alat bantu pencatatan dan tidak menggantikan penilaian teknis, metode atau kriteria.
+
+### 7.5 Persiapan keselamatan dan pelaksanaan
+- Lakukan koordinasi dengan pemilik/pengelola, operator dan personel terkait untuk jadwal, kondisi mesin, akses, izin, komunikasi, batas area, isolasi energi dan pengamanan.
+- Siapkan JSA atau kajian risiko pekerjaan sesuai kondisi aktual dan tahapan yang direncanakan.
+- Konfirmasi kesiapan alat, status kalibrasi/verifikasi bila diperlukan, kelengkapan, kondisi dan kesesuaiannya dengan metode.
+- Tentukan prasyarat energisasi, running test atau pengujian khusus, termasuk batas operasi, monitoring, abort/stop criteria, pengendalian zona bahaya dan rencana pemulihan.
+- Pengujian beban, NDT, pengukuran khusus atau running test hanya direncanakan jika memiliki dasar, metode, kriteria, personel dan applicability yang jelas.
+- Jika prasyarat keselamatan, teknis atau administrasi yang diperlukan tidak terpenuhi, tunda atau batasi kegiatan dan dokumentasikan kondisi tersebut.
 ## 8. Pemeriksaan
 
 ### 8.1 Pemeriksaan visual
