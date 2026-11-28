@@ -233,48 +233,91 @@ Catat dokumen yang tidak tersedia, tidak sesuai, tidak terbaca, atau berbeda den
 - Jika prasyarat keselamatan, teknis atau administrasi yang diperlukan tidak terpenuhi, tunda atau batasi kegiatan dan dokumentasikan kondisi tersebut.
 ## 8. Pemeriksaan
 
+Pemeriksaan dilaksanakan sesuai scope, ITP/checklist, metode dan kriteria yang telah ditetapkan. Urutan kegiatan dapat disesuaikan dengan kondisi unit dan kebutuhan teknis, dengan tetap memastikan pengendalian risiko, ketertelusuran hasil serta pemenuhan prasyarat setiap tahap. Tahap yang tidak applicable atau tidak dapat dilakukan harus dinyatakan dan diberi alasan.
+
 ### 8.1 Pemeriksaan visual
-Periksa komponen dan kondisi yang relevan, antara lain:
-- struktur, rangka, pondasi, anchorage dan bantalan;
-- spindle/poros, motor, transmisi dan komponen mekanis utama;
-- sistem pelumasan dan kebocoran;
-- sistem kelistrikan, panel, kabel, koneksi dan grounding;
-- sistem pendingin;
-- guard, interlock, emergency stop, limit switch, two-hand control, dan safety device lain yang terpasang;
-- kondisi fisik, korosi, retak, deformasi, keausan, kerusakan, kebersihan, nameplate/label dan identifikasi;
-- lingkungan kerja dan akses, jika menjadi bagian scope.
 
-Dokumentasikan temuan, lokasi, kondisi, bukti foto, dan referensi kriterianya. Pemeriksaan visual tidak boleh dianggap membuktikan integritas internal yang tidak terlihat.
+Lakukan pemeriksaan visual terhadap bagian dan kondisi yang dapat diakses secara aman, mencakup item yang relevan terhadap mesin dan scope, antara lain:
 
-### 8.2 Pengukuran kondisi shutdown
-Pengukuran dimensi dan parameter lain pada kondisi shutdown dilakukan sesuai metode, scope, dan batas aman. Isolasi energi diterapkan bila diperlukan. Catat titik ukur, kondisi, alat, hasil, unit, dan kriteria.
+- rangka, struktur, dudukan, pondasi, anchorage, sambungan dan bantalan;
+- poros, spindle, chuck, tool holder, transmisi, kopling, belt, pulley, gear, rantai, sprocket dan komponen bergerak lainnya;
+- motor penggerak, sistem pelumasan, pendingin, hidraulik, pneumatik dan sistem proses;
+- panel, kabel, koneksi, proteksi listrik, pembumian dan komponen kontrol;
+- guard, enclosure, interlock, emergency stop, limit switch, sensor, two-hand control dan perangkat keselamatan lain yang terpasang;
+- retak, deformasi, korosi, keausan, kebocoran, kerusakan, kelonggaran, indikasi overheating, kontaminasi, kondisi abnormal dan ketidaksesuaian;
+- label, nameplate, instruksi, tanda bahaya, akses, area kerja dan kondisi instalasi yang masuk scope.
 
-### 8.3 Pengujian fungsi
-Pengujian fungsi dilakukan berdasarkan kebutuhan dan metode yang telah direncanakan. Contoh parameter yang mungkin relevan:
-- pembumian/kelistrikan;
-- kecepatan putar;
-- getaran;
-- suhu operasi;
-- fungsi safety device;
-- parameter operasi lainnya.
+Verifikasi kesesuaian identitas, spesifikasi dan konfigurasi aktual dengan dokumen yang tersedia. Periksa kondisi yang dapat diamati tanpa membuka, membongkar atau memasuki area berbahaya. Intervensi yang membutuhkan pembukaan enclosure, pembongkaran atau akses ke zona bahaya dilakukan dengan pengendalian energi dan izin yang sesuai.
 
-Uji fungsi yang memerlukan energisasi hanya dilakukan setelah prasyarat keselamatan dipenuhi. Catat kondisi pengujian, hasil, respons mesin, dan setiap malfungsi. Jangan memaksakan pengujian apabila berisiko atau tidak didukung metode yang tepat.
+Dokumentasikan item yang diperiksa, kondisi, lokasi, bukti foto bila diperlukan, serta kriteria atau referensi. Pemeriksaan visual tidak membuktikan integritas bagian internal yang tidak terlihat atau tidak dapat diakses.
 
-### 8.4 NDT
-NDT dilakukan bila dibutuhkan oleh scope, risiko, persyaratan atau evaluasi teknis. Metode dapat mencakup PT/DPT, MT/MPT atau metode lain yang sesuai.
+### 8.2 Pengukuran teknis dan dimensi
 
-Pelaksanaan NDT mengikuti prosedur spesifik yang mencakup material, persiapan permukaan, coverage, teknik, personel kompeten, interpretasi, acceptance criteria dan pelaporan. NDT tidak otomatis diterapkan pada semua mesin atau komponen.
+- Lakukan pengukuran teknis/dimensi pada komponen, parameter atau titik ukur yang ditentukan dalam scope dan metode.
+- Pengukuran dapat dilakukan bersamaan dengan pemeriksaan visual atau pada tahap terpisah, selama kondisi pengukuran dan keselamatan terpenuhi.
+- Parameter dapat meliputi dimensi, clearance, alignment, run-out, kecepatan, temperatur, getaran, kebisingan, pencahayaan, parameter listrik atau parameter lain sesuai applicability.
+- Pengukuran pada kondisi shutdown atau kondisi berenergi harus ditentukan secara jelas. Terapkan isolasi energi jika diperlukan; pengukuran saat mesin beroperasi hanya dilakukan melalui metode yang aman dan disetujui.
+- Catat titik ukur, parameter, satuan, kondisi, metode, identitas alat, hasil dan kriteria evaluasi. Hindari menyimpulkan kesesuaian tanpa kriteria yang dapat ditelusuri.
 
-### 8.5 Uji beban/performance
-Uji beban atau performance test bukan tahapan generik yang otomatis wajib untuk semua mesin. Uji hanya dilakukan jika:
-- diperlukan oleh persyaratan yang berlaku, desain, OEM, scope atau evaluasi teknis;
-- metode, beban/parameter, durasi, kondisi, instrumentasi, kriteria dan batas aman telah ditentukan;
-- area, personel, pengamanan, monitoring dan abort criteria tersedia;
-- uji tidak menimbulkan risiko yang tidak terkendali atau melampaui batas desain.
+### 8.3 Pemeriksaan dan pengujian khusus / NDT
 
-Jangan menerapkan angka persentase beban generik tanpa basis khusus untuk mesin yang diperiksa.
+NDT atau metode pemeriksaan khusus dilakukan jika diperlukan berdasarkan scope, kondisi, risiko, persyaratan, desain atau evaluasi teknis. Metode dapat meliputi PT/DPT, MT/MPT, UT, RT atau metode lain yang relevan, dengan mempertimbangkan material, geometri, lokasi, potensi cacat dan keterbatasan metode.
 
-## 9. Evaluasi hasil
+- Tentukan area/coverage, teknik, tahapan, persiapan, kondisi permukaan, peralatan, personel, prosedur dan acceptance criteria sebelum pelaksanaan.
+- Pastikan metode dan pelaksana sesuai kompetensi serta persyaratan yang berlaku.
+- Catat lokasi dan extent pemeriksaan, teknik, hasil, indikasi, interpretasi, kriteria, keterbatasan dan laporan pendukung.
+- Indikasi atau hasil yang memerlukan evaluasi lanjutan harus ditangani berdasarkan metode, kriteria dan kewenangan yang sesuai.
+
+NDT tidak otomatis diwajibkan untuk seluruh mesin, komponen atau setiap pelaksanaan pemeriksaan. Jangan menetapkan coverage atau acceptance criteria tanpa dasar teknis yang sesuai.
+
+### 8.4 Pengujian fungsi
+
+Pengujian fungsi dilakukan untuk menilai respons, operasi, kendali, gerakan, sistem dan perangkat keselamatan mesin yang termasuk scope. Pengujian ditentukan berdasarkan desain, metode, kondisi aktual, risiko dan persyaratan.
+
+Pengujian fungsi dapat mencakup, bila applicable:
+- fungsi start, stop, mode operasi, arah dan kendali gerakan;
+- fungsi motor, transmisi, spindle, tool, aktuator, sistem hidraulik/pneumatik, pendingin atau sistem proses;
+- respons, kestabilan dan indikasi parameter operasi;
+- emergency stop, guard/interlock, limit, sensor, two-hand control dan perangkat proteksi yang terpasang;
+- pengujian tanpa beban atau pada kondisi operasi tertentu, sesuai metode yang ditetapkan.
+
+- Pengujian harus memiliki prasyarat, urutan, kondisi, metode, kriteria, monitoring dan batas penghentian yang jelas.
+- Pengujian energised/running hanya dilakukan setelah pengendalian keselamatan dan area dipastikan, sesuai Section 5.
+- Jangan melakukan bypass atau menonaktifkan perangkat keselamatan untuk memperoleh hasil pengujian, kecuali metode khusus yang secara teknis dibenarkan, disetujui dan memiliki pengendalian yang memadai.
+- Catat fungsi yang diuji, kondisi, hasil, respons, malfungsi, keterbatasan dan bukti yang relevan.
+- Jika pengujian tidak dapat dilaksanakan secara aman atau sesuai metode, nyatakan sebagai keterbatasan; jangan menyatakan fungsi terverifikasi tanpa bukti.
+
+### 8.5 Pengujian beban atau performance test
+
+Uji beban/performance test hanya dilakukan bila dipersyaratkan atau dibenarkan oleh scope, peraturan, desain, OEM atau evaluasi teknis. Uji ini bukan tahap wajib yang seragam bagi seluruh mesin perkakas dan produksi.
+
+Sebelum uji:
+- tentukan tujuan, parameter, metode, kondisi, tahapan, durasi, beban atau material/proses yang digunakan, kriteria dan batas pengujian;
+- tinjau kondisi mesin, komponen, penggerak, sistem terkait, hasil pemeriksaan sebelumnya dan prasyarat keselamatan;
+- pastikan area, personel, komunikasi, pengamanan, monitoring, instrumentasi dan rencana abort/stop tersedia;
+- pastikan uji tidak melampaui batas desain, kapasitas, spesifikasi atau kondisi yang diizinkan.
+
+Selama pengujian:
+- ikuti metode dan instruksi yang disetujui;
+- pantau parameter, respons mesin, kondisi komponen, indikasi abnormal dan perangkat keselamatan yang relevan;
+- hentikan pengujian apabila kondisi tidak aman, batas terlampaui, terjadi malfungsi atau prasyarat tidak lagi terpenuhi.
+
+Catat kondisi, parameter, hasil, instrumentasi, kriteria, kejadian abnormal dan keterbatasan. Jangan menggunakan persentase beban, durasi atau parameter generik tanpa basis yang relevan terhadap mesin yang diperiksa.
+
+### 8.6 Pemeriksaan setelah pengujian
+
+Setelah pengujian fungsi, running test, performance test atau uji beban, lakukan pemeriksaan kembali sesuai metode dan scope untuk menilai apakah timbul kondisi abnormal, kerusakan, perubahan, kelonggaran, kebocoran, deformasi, overheating, indikasi gangguan atau ketidaksesuaian lain.
+
+- Pastikan mesin dihentikan dan kondisi energi dikendalikan sebelum pemeriksaan pascapengujian yang memerlukan akses atau intervensi.
+- Periksa item kritis dan area yang terpapar selama pengujian serta item yang ditentukan metode.
+- Pastikan guard, enclosure, perangkat keselamatan, komponen dan pengamanan yang dilepas atau diubah sementara telah dipulihkan dan diverifikasi.
+- Catat hasil pemeriksaan pascapengujian dan tindak lanjuti kondisi abnormal sebelum evaluasi akhir.
+
+### 8.7 Dokumentasi hasil pemeriksaan
+
+Rekam hasil tiap tahap dalam checklist, ITP, lembar pengukuran, laporan NDT, foto atau rekaman terkait. Rekaman harus mengidentifikasi item/titik, metode, kondisi, hasil, kriteria, bukti, keterbatasan dan personel pelaksana, sesuai kebutuhan.
+
+Pastikan item scope dapat ditelusuri terhadap hasil pemeriksaan. Item yang tidak diperiksa, tidak diuji, tidak dapat diakses atau tidak applicable harus dibedakan secara jelas dari item yang telah diperiksa dan memenuhi kriteria.## 9. Evaluasi hasil
 
 Evaluasi dilakukan terhadap data aktual, dokumentasi, metode, kriteria dan persyaratan yang relevan. Identifikasi:
 - kesesuaian/ketidaksesuaian;
