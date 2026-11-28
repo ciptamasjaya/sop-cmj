@@ -87,3 +87,6 @@
 
 
 | 2026-11-28 | Batch MEWP special risks and lifecycle: trapping/crushing prevention, pedestrian control mode, familiarization/handover, loading/unloading/transport dan service/inspection/maintenance | 5 draft instruksi teknis pada branch `docs/mewp-special-risks-batch-6`; kontrol, prosedur, limits dan acceptance perlu review OEM, standar, regulasi dan site risk assessment |
+
+
+| 2026-11-28 | Batch Material Hoist, Suspended Access Platform dan Winch: inspection/operation material hoist, suspended platform inspection/operation, winch inspection-operation | 5 draft instruksi teknis pada branch `docs/hoist-winch-suspended-platform-batch-7`; kelayakan, anchorage, capacity, test dan acceptance perlu validasi OEM, engineering, standar, regulasi dan site assessment |
