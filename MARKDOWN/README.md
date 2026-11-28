@@ -27,7 +27,8 @@ Sembilan template pendukung untuk implementasi Bab 7.3 SOP Payung PTP (seluruhny
 - [FORM-PTP-01 — Rencana kerja dan personel](pesawat-tenaga-dan-produksi/forms/FORM-PTP-01-RENCANA-KERJA-DAN-PERSONEL.md)
 - [FORM-PTP-02 — ITP](pesawat-tenaga-dan-produksi/forms/FORM-PTP-02-ITP.md)
 - [FORM-PTP-03 — JSA / risk assessment](pesawat-tenaga-dan-produksi/forms/FORM-PTP-03-JSA-RISK-ASSESSMENT.md)
-- [FORM-PTP-04 — Checklist / form pemeriksaan](pesawat-tenaga-dan-produksi/forms/FORM-PTP-04-CHECKLIST-PEMERIKSAAN.md)
+- [FORM-PTP-04 — Checklist / form pemeriksaan (template induk)](pesawat-tenaga-dan-produksi/forms/FORM-PTP-04-CHECKLIST-PEMERIKSAAN.md)
+  - Mesin Perkakas dan Produksi: [MP-01 Bubut](pesawat-tenaga-dan-produksi/forms/FORM-PTP-MP-01-CHECKLIST-MESIN-BUBUT.md), [MP-02 Frais](pesawat-tenaga-dan-produksi/forms/FORM-PTP-MP-02-CHECKLIST-MESIN-FRAIS.md), [MP-03 Molding](pesawat-tenaga-dan-produksi/forms/FORM-PTP-MP-03-CHECKLIST-MESIN-MOLDING.md), [MP-04 Sekrap](pesawat-tenaga-dan-produksi/forms/FORM-PTP-MP-04-CHECKLIST-MESIN-SEKRAP.md), [MP-05 Bor](pesawat-tenaga-dan-produksi/forms/FORM-PTP-MP-05-CHECKLIST-MESIN-BOR.md), [MP-06 Gerinda](pesawat-tenaga-dan-produksi/forms/FORM-PTP-MP-06-CHECKLIST-MESIN-GERINDA.md), dan [MP-07 Gergaji](pesawat-tenaga-dan-produksi/forms/FORM-PTP-MP-07-CHECKLIST-MESIN-GERGAJI.md) — seluruhnya draft rekonstruksi, belum disetujui.
 - [FORM-PTP-05 — Register prosedur / instruksi teknis](pesawat-tenaga-dan-produksi/forms/FORM-PTP-05-REGISTER-PROSEDUR-TEKNIS.md)
 - [FORM-PTP-06 — Daftar alat ukur dan peralatan uji](pesawat-tenaga-dan-produksi/forms/FORM-PTP-06-REGISTER-ALAT-UKUR-PERALATAN-UJI.md)
 - [FORM-PTP-07 — Rencana NDT / pengujian khusus](pesawat-tenaga-dan-produksi/forms/FORM-PTP-07-RENCANA-NDT-PENGUJIAN-KHUSUS.md)
