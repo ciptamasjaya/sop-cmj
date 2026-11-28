@@ -64,3 +64,35 @@ Pemisahan berikut adalah arsitektur hasil, bukan penetapan bahwa semua dokumen s
 ## 6. Batas pekerjaan tahap ini
 
 Peta ini hanya berdasarkan desk review transkripsi Markdown. Belum merupakan verifikasi terhadap PDF asli, approval teknis, atau penetapan kelaikan. Peta halaman bersifat sementara sampai diperiksa terhadap sumber visual.
+
+
+## 7. Acuan regulasi eksternal dan koreksi cakupan bidang
+
+### 7.1 Cakupan resmi PTP
+
+Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi (tercatat **berlaku** pada JDIH Kemnaker saat ditelusuri 28 November 2026) menetapkan cakupan PTP pada Pasal 4 ayat (2), yaitu empat kelompok:
+
+1. **Penggerak mula** — BAB IV, Pasal 29–37.
+2. **Mesin perkakas dan produksi** — BAB V, Pasal 38–83.
+3. **Transmisi tenaga mekanik** — BAB VI, Pasal 84–92.
+4. **Tanur (furnace)** — BAB VII, Pasal 93–109.
+
+Klasifikasi ini dipakai sebagai kerangka audit sumber 139 halaman. Nama folder saat ini `mesin-perkakas-dan-produksi` tidak boleh dipahami sebagai batas keseluruhan bidang PTP; folder tersebut menampung dokumen sumber bidang yang mencakup keempat kelompok di atas.
+
+### 7.2 Pemeriksaan dan pengujian
+
+Regulasi mencakup siklus perencanaan, pembuatan, pemasangan/perakitan, pemakaian/pengoperasian, pemeliharaan, perbaikan, perubahan/modifikasi, pemeriksaan dan pengujian. Karena itu rekonstruksi SOP riksa uji tidak boleh menyamakan seluruh mesin dengan satu metode uji universal. Applicability pemeriksaan, NDT, fungsi, pengukuran, load test, kriteria dan interval harus ditentukan per kelompok, jenis, konstruksi, risiko dan basis teknis.
+
+### 7.3 Lampiran regulasi
+
+Lampiran Permenaker 38/2016 mencantumkan tabel parameter roda gerinda (termasuk diameter poros/tebal, kecepatan operasi dan kecepatan tes), tabel jumlah/kualifikasi operator, formulir pemeriksaan dan pengujian, serta contoh surat/sticker. Materi lampiran tersebut perlu diperiksa relevansinya dan dipetakan ke artefak yang tepat; jangan disalin secara generik ke checklist seluruh jenis PTP.
+
+### 7.4 Sumber referensi
+
+- [JDIH Kemnaker — Permenaker Nomor 38 Tahun 2016](https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-ketenagakerjaan-nomor-38-tahun-2016) (metadata/status dan informasi peraturan).
+- [PDF Permenaker 38/2016 — JDIH Kemnaker](https://jdih.kemnaker.go.id/asset/data_puu/permen_38_2016.pdf) (naskah regulasi; perlu ditelaah langsung saat validasi pasal dan lampiran).
+- [PDF Permenaker 38/2016 — Database Peraturan BPK](https://peraturan.bpk.go.id/Download/138027/Kemnaker%20No.%2038%20Tahun%202016.pdf) (lampiran: formulir riksa uji, tabel, dan contoh dokumen).
+
+### 7.5 Batas verifikasi eksternal
+
+Penelusuran regulasi dan referensi web memperjelas cakupan dan struktur regulasi, tetapi belum memverifikasi setiap penanda halaman PDF sumber CMJ. PDF sumber asli 139 halaman masih harus dibandingkan secara visual untuk memastikan nomor dokumen, sampul, header/footer, batas checklist/JSA, tabel, gambar, angka dan OCR. Status peta tetap desk review hingga langkah tersebut selesai.
