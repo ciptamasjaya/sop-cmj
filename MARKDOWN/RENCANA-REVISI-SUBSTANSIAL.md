@@ -49,3 +49,4 @@
 | 2026-11-28 | Draft substansial SOP induk PAA dibuat | `MARKDOWN/REVISI-SOP-PAA.md`; commit `43913f6`; draft belum menggantikan sumber, perlu integrasi checklist dan validasi teknis per alat |
 |
 | 2026-11-28 | Draft instruksi teknis pemeriksaan/pengujian forklift disusun | `MARKDOWN/INSTRUKSI-TEKNIS-FORKLIFT.md`; commit `8c94001`; parameter dan kriteria spesifik masih perlu validasi |
+| 2026-11-28 | Draft instruksi teknis Overhead/Gantry Crane disusun | `MARKDOWN/INSTRUKSI-TEKNIS-OVERHEAD-GANTRY-CRANE.md`; draft prosedur dan checklist 30 kelompok; commit `076db89`; parameter dan kriteria belum divalidasi |
