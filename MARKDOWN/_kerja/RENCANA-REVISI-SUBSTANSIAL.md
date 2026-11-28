@@ -78,3 +78,6 @@
 
 
 | 2026-11-28 | Batch Forklift Safety Special: fork/mast inspection, load stability, pedestrian interaction, LPG refueling, emergency response dan slope operation | 6 draft instruksi teknis; acceptance criteria fork dan operasi ramp harus mengikuti OEM/regulasi, hindari parameter universal; emergency dan segregasi pedestrian dibahas terpisah |
+
+
+| 2026-11-28 | Batch Telehandler dan Loader: inspeksi telehandler, operasi, verifikasi capacity chart, attachment/changeover, stabilizer/leveling dan loader inspection-operation | 6 draft instruksi teknis pada branch `docs/telehandler-loader-safety-batch-4`; kapasitas/chart, ground support, attachment compatibility dan acceptance perlu validasi OEM, standar, engineering dan risk assessment site |
