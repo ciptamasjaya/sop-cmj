@@ -71,22 +71,49 @@ Referensi teknis ditetapkan sesuai jenis mesin, komponen, metode pemeriksaan dan
 
 ## 4. Tanggung jawab
 
-### 4.1 Ahli K3 / pemeriksa kompeten
-- Menetapkan scope dan metode pemeriksaan sesuai kompetensi, persyaratan dan risiko.
-- Meninjau dokumen, ITP dan checklist yang relevan.
-- Melaksanakan atau mengawasi inspeksi/pengujian sesuai kewenangan.
-- Menilai, mendokumentasikan, dan menyampaikan temuan serta rekomendasi.
+Pembagian tanggung jawab dalam prosedur ini merupakan pembagian peran pelaksanaan. Tanggung jawab legal, kewenangan sertifikasi, penetapan status atau rekomendasi laik/tidak laik, serta penandatanganan dokumen mengikuti ketentuan yang berlaku, kompetensi, penugasan, dan sistem organisasi yang sah.
 
-### 4.2 Teknisi
-- Menyediakan dukungan teknis dan informasi mesin.
-- Melaksanakan pekerjaan pemasangan, pemeliharaan, perbaikan atau perubahan sesuai kewenangan.
-- Mendukung isolasi energi, persiapan, pengujian, dan pemulihan kondisi mesin.
+### 4.1 Penanggung jawab kegiatan / koordinator pemeriksaan
+- Mengkoordinasikan jadwal, personel, fasilitas, akses, dokumen, dan kesiapan lokasi dengan pemilik atau pengelola mesin.
+- Memastikan scope, ITP, metode, kebutuhan alat, serta prasyarat pemeriksaan disepakati dan tersedia sebelum pekerjaan dimulai.
+- Memastikan koordinasi keselamatan, izin kerja, pengendalian area, serta pengaturan komunikasi dan penghentian pekerjaan.
+- Mengelola perubahan scope, kendala, keterlambatan, atau kondisi yang membutuhkan keputusan dan eskalasi.
+- Memastikan rekaman dan hasil pekerjaan disampaikan melalui jalur dokumentasi yang ditetapkan.
 
-### 4.3 Operator / pemilik / perwakilan perusahaan
-- Menyediakan informasi, dokumen, akses, fasilitas, operator, dan dukungan keselamatan.
-- Menjelaskan operasi dan kondisi mesin.
-- Melaksanakan instruksi operasi atau tindakan yang disepakati; mengendalikan mesin dan area selama kegiatan.
-- Menindaklanjuti temuan dan rekomendasi sesuai tanggung jawab.
+### 4.2 Ahli K3 / pemeriksa kompeten
+- Menentukan atau mengonfirmasi batas scope, metode, titik pemeriksaan, kriteria dan referensi berdasarkan kompetensi serta kewenangan.
+- Meninjau dokumen teknis, riwayat, ITP, checklist, dan kondisi aktual yang relevan.
+- Melaksanakan pemeriksaan dan pengujian, atau mengawasi kegiatan yang didelegasikan, sesuai penugasan, kompetensi, metode dan persyaratan.
+- Memastikan pengujian khusus, NDT, pengukuran atau uji fungsi dilakukan oleh personel kompeten menggunakan metode dan peralatan yang sesuai.
+- Mendokumentasikan hasil objektif, bukti, penyimpangan, keterbatasan dan temuan serta menyampaikan rekomendasi.
+- Menghentikan atau menolak kegiatan yang tidak aman, tidak memiliki dasar teknis yang memadai, atau berada di luar kompetensi/kewenangannya.
+- Melakukan evaluasi dan menyusun atau menandatangani laporan hanya dalam batas kewenangan yang berlaku.
+
+### 4.3 Teknisi / personel pendukung
+- Menyediakan dukungan teknis terkait identifikasi, konfigurasi, operasi, instalasi, pemeliharaan dan kondisi mesin.
+- Menyiapkan atau melaksanakan isolasi energi, pengamanan, pembukaan/pemasangan komponen, dan pemulihan kondisi sesuai prosedur serta kewenangan.
+- Mengoperasikan mesin untuk kebutuhan pemeriksaan atau pengujian hanya atas koordinasi, instruksi, dan pengendalian yang disepakati.
+- Menyampaikan informasi kondisi, perubahan, kerusakan atau kendala yang diketahui secara akurat.
+- Tidak mengubah kriteria, hasil pemeriksaan atau rekaman, dan tidak melakukan tindakan di luar kewenangan.
+
+### 4.4 Operator mesin
+- Menjelaskan cara operasi, fungsi, kondisi abnormal, riwayat gangguan dan batas operasional mesin berdasarkan pengetahuan serta rekaman yang tersedia.
+- Mendukung pengoperasian saat pengujian yang direncanakan, jika ditugaskan dan kondisi aman telah dipastikan.
+- Mematuhi instruksi pemeriksa, pengendalian area, komunikasi, serta perintah stop selama kegiatan.
+- Tidak mengoperasikan mesin atau mengaktifkan energi ketika isolasi atau larangan operasi sedang diberlakukan.
+
+### 4.5 Pemilik / pengelola / perwakilan perusahaan
+- Menyediakan mesin, akses, dokumen, fasilitas, personel pendamping, informasi dan kondisi lokasi yang diperlukan.
+- Menunjuk personel yang berwenang untuk koordinasi, operasi, isolasi energi dan pengendalian lokasi.
+- Memastikan izin kerja, pengamanan area, isolasi energi dan dukungan operasional dilaksanakan sesuai sistem lokasi.
+- Menginformasikan kondisi mesin, modifikasi, riwayat pemeliharaan, gangguan, serta keterbatasan yang diketahui.
+- Menindaklanjuti temuan dan rekomendasi, termasuk pengendalian risiko, perbaikan, pembatasan atau penghentian penggunaan sesuai kewenangan dan persyaratan.
+- Mengendalikan penggunaan dan pengoperasian mesin selama serta setelah kegiatan pemeriksaan, termasuk keputusan operasional yang menjadi tanggung jawabnya.
+
+### 4.6 Personel pengujian khusus
+- Melaksanakan metode khusus, termasuk NDT atau pengukuran spesifik, sesuai kompetensi, kualifikasi, prosedur, dan penugasan yang dipersyaratkan.
+- Menyampaikan hasil, indikasi, keterbatasan metode dan rekaman kepada pemeriksa/penanggung jawab kegiatan.
+- Tidak menentukan disposition keseluruhan mesin di luar lingkup kompetensi dan penugasannya.
 
 ## 5. Keselamatan kerja
 
