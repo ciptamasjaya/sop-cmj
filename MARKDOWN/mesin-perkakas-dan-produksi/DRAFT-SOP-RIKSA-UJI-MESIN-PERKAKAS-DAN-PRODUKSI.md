@@ -401,25 +401,83 @@ Penanganan temuan dilakukan berdasarkan bukti pemeriksaan, evaluasi teknis, risi
 
 ## 11. Pelaporan dan rekaman
 
-Laporan/rekaman sekurang-kurangnya mencakup:
-- identitas mesin, pemilik, lokasi, tanggal dan scope;
-- dokumen acuan dan metode;
-- personel dan alat ukur;
-- hasil review dokumen;
-- hasil visual, pengukuran, pengujian, dan NDT (jika dilakukan);
-- kondisi, temuan, keterbatasan, foto dan evidence;
-- kriteria evaluasi, kesimpulan, rekomendasi dan disposition;
-- tanda tangan/approval sesuai sistem yang berlaku.
+### 11.1 Penyusunan laporan
 
-Form checklist, ITP, JSA dan laporan terpisah menjadi rekaman tersendiri, bukan disisipkan sebagai catatan kerja dalam naskah SOP ini.
+Laporan riksa uji disusun berdasarkan rekaman pemeriksaan, pengukuran, pengujian, evaluasi, temuan, keterbatasan dan kesimpulan. Laporan harus objektif, konsisten dengan scope yang dilaksanakan, dapat ditelusuri dan ditinjau sebelum diterbitkan.
+
+Laporan sekurang-kurangnya memuat, sesuai kebutuhan dan format dokumen terkendali:
+- identitas pelaksana/organisasi, nomor laporan, tanggal penerbitan dan identitas personel yang bertanggung jawab;
+- identitas pemilik/pengelola, lokasi dan identitas mesin (jenis, merek, model, serial number atau identitas unik, serta spesifikasi relevan yang tersedia);
+- tanggal pemeriksaan, scope, batas pemeriksaan dan metode;
+- referensi teknis/peraturan serta kriteria evaluasi yang digunakan;
+- ringkasan review dokumen, kondisi dan hasil pemeriksaan visual;
+- hasil pengukuran, pengujian fungsi, pengujian khusus/NDT atau performance/load test jika dilaksanakan, berikut parameter, satuan, titik, kondisi, alat dan kriteria yang relevan;
+- temuan, bukti, kondisi yang memerlukan tindakan, rekomendasi dan prioritas jika menggunakan sistem klasifikasi yang ditetapkan;
+- keterbatasan, item yang tidak diperiksa/tidak diuji, data yang tidak tersedia serta pengaruhnya terhadap evaluasi;
+- kesimpulan yang sesuai scope dan bukti, serta status/disposition hanya jika dasar dan kewenangannya tersedia;
+- nama, identitas, tanda tangan atau approval pemeriksa, peninjau dan pihak lain sesuai persyaratan.
+
+### 11.2 Review, persetujuan dan penerbitan
+
+- Laporan ditinjau untuk memastikan akurasi data, kelengkapan rekaman, kesesuaian scope, konsistensi hasil-evaluasi-kesimpulan, referensi, keterbatasan dan rekomendasi.
+- Review dan approval dilakukan oleh personel sesuai kompetensi, penugasan, kewenangan dan sistem dokumentasi yang berlaku.
+- Perubahan setelah review atau penerbitan harus mengikuti pengendalian revisi. Perubahan substansial harus dapat ditelusuri, termasuk alasan, pihak yang melakukan perubahan dan persetujuan yang diperlukan.
+- Distribusi laporan dilakukan kepada penerima yang ditetapkan dan dicatat sesuai sistem organisasi atau persyaratan pekerjaan.
+- Temuan yang memerlukan pengendalian segera tidak boleh menunggu penerbitan laporan final; komunikasi awal dan bukti penyampaiannya direkam.
+
+### 11.3 Rekaman pendukung
+
+Rekaman yang mendukung laporan dapat meliputi ITP, checklist, JSA, catatan survey, foto, lembar pengukuran, data alat, laporan NDT, hasil uji fungsi, hasil pengujian khusus, dokumen teknis, komunikasi temuan dan rekaman verifikasi tindak lanjut.
+
+Rekaman harus:
+- memiliki identitas yang menghubungkannya dengan laporan dan unit yang diperiksa;
+- menunjukkan tanggal, pelaksana, item/titik, metode, hasil, kondisi dan kriteria sesuai jenis rekaman;
+- disimpan dalam media dan lokasi yang ditetapkan, dengan perlindungan terhadap kehilangan, kerusakan, perubahan tanpa otorisasi atau akses yang tidak sesuai;
+- dapat ditemukan kembali dan dibaca selama masa penyimpanan;
+- disimpan dan dimusnahkan sesuai ketentuan retensi, kontrak, regulasi serta sistem pengendalian dokumen yang berlaku.
+
+### 11.4 Pengelolaan laporan dan status tindak lanjut
+
+- Laporan pemeriksaan dan status tindakan atas temuan dikelola secara terpisah namun saling tertaut.
+- Laporan awal/final, laporan tambahan, verifikasi ulang atau perubahan disposition harus diberi identitas dan status yang jelas agar tidak membingungkan penerima.
+- Status temuan (misalnya terbuka, dalam tindakan, menunggu verifikasi, atau tertutup) hanya digunakan jika definisi dan pengendaliannya ditetapkan dalam sistem yang berlaku.
+- Penutupan laporan tidak otomatis menutup temuan atau menyatakan mesin laik digunakan. Status tindak lanjut dan keputusan penggunaan tetap didasarkan pada bukti, kriteria dan kewenangan.
 
 ## 12. Lampiran dan dokumen terkait
 
-Dokumen terkait dikelola terpisah dan diidentifikasi dengan nomor, revisi serta status:
-- ITP sesuai jenis mesin dan scope;
-- checklist pemeriksaan/pengujian;
-- JSA;
-- prosedur metode pengujian khusus;
-- laporan dan rekaman.
+Lampiran dan dokumen pendukung disusun, disahkan, digunakan dan dikendalikan sebagai dokumen tersendiri sesuai kebutuhan pekerjaan. Dokumen yang digunakan harus memiliki identitas, status dan revisi yang dapat ditelusuri.
 
-> Identitas dokumen, interval pemeriksaan/pengujian, workflow statutory, dan referensi regulasi pada draft ini harus diverifikasi dan disahkan sebelum diberlakukan.
+Dokumen pendukung yang dapat diperlukan meliputi:
+
+### 12.1 Dokumen perencanaan dan keselamatan
+- JSA atau kajian risiko pekerjaan;
+- izin kerja dan rekaman koordinasi, jika dipersyaratkan lokasi;
+- ITP atau rencana pemeriksaan dan pengujian;
+- rencana isolasi energi/LOTO dan pengendalian area sesuai prosedur lokasi.
+
+### 12.2 Formulir dan checklist
+- checklist pemeriksaan visual;
+- checklist pemeriksaan kondisi shutdown;
+- checklist pengukuran dan pemeriksaan dimensi;
+- checklist pengujian fungsi/perangkat keselamatan;
+- checklist pengujian khusus, NDT atau performance/load test jika applicable;
+- lembar pencatatan temuan dan rekomendasi.
+
+Formulir dapat digabung atau dipisahkan sesuai jenis mesin, scope dan kebutuhan rekaman; daftar ini tidak berarti semua formulir wajib untuk setiap unit.
+
+### 12.3 Prosedur dan referensi teknis
+- prosedur isolasi energi/LOTO yang berlaku di lokasi;
+- prosedur metode pemeriksaan, pengukuran, NDT atau pengujian khusus;
+- manual, drawing, spesifikasi dan dokumen OEM;
+- standar, kode, peraturan atau referensi yang telah ditinjau applicability dan statusnya.
+
+### 12.4 Rekaman pelaksanaan dan tindak lanjut
+- laporan riksa uji dan rekaman review/approval;
+- rekaman alat ukur dan kalibrasi/verifikasi jika dipersyaratkan;
+- bukti foto, data pengukuran dan laporan pengujian;
+- rekaman penyampaian temuan, pengendalian sementara, tindakan korektif dan verifikasi ulang jika dilakukan;
+- rekaman serah terima dan pemulihan kondisi mesin setelah pemeriksaan.
+
+Dokumen lampiran dan rekaman aktual ditentukan berdasarkan scope serta sistem pengendalian dokumen. Lampiran yang belum disusun atau belum disahkan tidak boleh dianggap sebagai formulir resmi yang berlaku.
+
+> Draft rekonstruksi ini memerlukan review teknis, verifikasi referensi dan applicability regulasi, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.
