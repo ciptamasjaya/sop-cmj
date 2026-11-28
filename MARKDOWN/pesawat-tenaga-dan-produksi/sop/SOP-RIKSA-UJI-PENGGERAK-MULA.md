@@ -443,11 +443,11 @@ Rekaman pendukung dikendalikan terpisah: ITP, checklist spesifik motor bakar/tur
 
 Dokumen berikut harus dikendalikan terpisah dari SOP:
 - ITP riksa uji penggerak mula sesuai jenis dan konfigurasi;
-- checklist motor diesel/motor bakar;
-- checklist turbin uap;
-- checklist turbin gas;
-- checklist turbin air;
-- checklist turbin/kincir angin;
+- [Checklist motor bakar (PM-01)](../forms/FORM-PTP-PM-01-CHECKLIST-MOTOR-BAKAR.md);
+- [Checklist turbin uap (PM-02)](../forms/FORM-PTP-PM-02-CHECKLIST-TURBIN-UAP.md);
+- [Checklist turbin gas (PM-03)](../forms/FORM-PTP-PM-03-CHECKLIST-TURBIN-GAS.md);
+- [Checklist turbin air (PM-04)](../forms/FORM-PTP-PM-04-CHECKLIST-TURBIN-AIR.md);
+- [Checklist turbin angin (PM-05)](../forms/FORM-PTP-PM-05-CHECKLIST-TURBIN-ANGIN.md);
 - JSA sesuai jenis unit, proses, lokasi dan aktivitas;
 - prosedur NDT dan lembar hasil;
 - prosedur pengujian governor, overspeed trip, emergency stop, generator, sistem pembakaran, dan sistem bantu;
