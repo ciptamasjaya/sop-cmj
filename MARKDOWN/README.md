@@ -36,6 +36,8 @@ Sembilan template pendukung untuk implementasi Bab 7.3 SOP Payung PTP (seluruhny
 
 Audit integrasi PTP Tahap 6: [AUDIT-INTEGRASI-SOP-PTP-TAHAP-6.md](pesawat-tenaga-dan-produksi/docs/AUDIT-INTEGRASI-SOP-PTP-TAHAP-6.md) — audit struktur, hierarki SOP payung/khusus, pemisahan dokumen kerja, dan gate validasi sebelum penerbitan.
 
+Catatan cakupan Bab 7.3: [CATATAN-CAKUPAN-DOKUMEN-PERENCANAAN-7-3.md](pesawat-tenaga-dan-produksi/docs/CATATAN-CAKUPAN-DOKUMEN-PERENCANAAN-7-3.md) — kesesuaian sembilan butir dengan template dan status draftnya.
+
 Dokumen kerja PTP: [WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md), [WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md](pesawat-tenaga-dan-produksi/docs/WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md), [WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md), [WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md), dan [WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md).
 
 ## Instruksi teknis pesawat angkat dan angkut
