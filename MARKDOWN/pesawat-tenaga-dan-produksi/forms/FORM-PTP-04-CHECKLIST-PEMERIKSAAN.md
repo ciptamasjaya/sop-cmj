@@ -44,5 +44,14 @@ Tujuh checklist terpisah telah direkonstruksi sebagai turunan dari template indu
 
 **Batas status:** ketujuh checklist merupakan hasil rekonstruksi yang telah ditinjau berbasis transkripsi sumber halaman 16–43. Daftar tautan ini tidak menyatakan dokumen telah diverifikasi terhadap PDF visual, divalidasi SME, disetujui, atau berlaku operasional.
 
-## G. Pengesahan
+## G. Checklist khusus Transmisi Tenaga Mekanik
+
+Tiga checklist terpisah direkonstruksi berdasarkan jenis transmisi. Pilih sesuai konfigurasi aktual:
+1. [FORM-PTP-TM-01 — Transmisi Sabuk](FORM-PTP-TM-01-CHECKLIST-TRANSMISI-SABUK.md)
+2. [FORM-PTP-TM-02 — Transmisi Rantai](FORM-PTP-TM-02-CHECKLIST-TRANSMISI-RANTAI.md)
+3. [FORM-PTP-TM-03 — Transmisi Roda Gigi / Gearbox](FORM-PTP-TM-03-CHECKLIST-TRANSMISI-RODA-GIGI.md)
+
+**Batas status:** ketiga checklist telah ditinjau, belum disetujui dan belum boleh digunakan operasional sebelum verifikasi visual PDF, validasi teknis/OEM, review kompeten dan persetujuan formal.
+
+## H. Pengesahan
 Pemeriksa: ____  Reviewer teknis: ____  Wakil pemilik/pengelola (bila dipersyaratkan): ____  Tanggal: ____

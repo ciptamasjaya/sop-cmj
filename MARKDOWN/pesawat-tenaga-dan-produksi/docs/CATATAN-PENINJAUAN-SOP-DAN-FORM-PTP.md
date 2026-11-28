@@ -17,6 +17,7 @@
 | Hierarki SOP | [SOP Payung](../sop/SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md) menjadi kerangka umum; empat SOP khusus menyatakan diri sebagai turunan dan memuat tautan relatif ke payung. |
 | Bab 7.3 | Kesembilan butir masing-masing memiliki satu template; tautan SOP ke template dan indeks README aktif. [Audit penerapan Bab 7.3](AUDIT-PENERAPAN-BAB-7-3-EMPAT-SOP-KHUSUS.md) menemukan kewajiban perencanaan diatur di empat SOP khusus; artefak khusus per kelompok saat audit belum tersedia dan template induk tidak dihitung sebagai dokumen khusus. |
 | Checklist mesin perkakas | Tujuh checklist khusus MP-01–MP-07 kini tersedia untuk halaman 16–43 sumber; cakupan rekonstruksi lengkap menurut [catatan implementasi Tahap 2](WORK-IMPLEMENTASI-CHECKLIST-MESIN-PERKAKAS-TAHAP-2.md), tetapi discrepancy `MP-*` masih terbuka. |
+| Checklist transmisi | Tiga checklist TM-01–TM-03 tersedia untuk halaman 62–64 sumber menurut [catatan implementasi Tahap 3](WORK-IMPLEMENTASI-CHECKLIST-TRANSMISI-TAHAP-3.md); 15 discrepancy `TM-B6-*` masih terbuka. |
 | Konsistensi isi | Tidak ditemukan penanda konflik, duplikasi H1, tautan rusak, atau nama file berspasi pada berkas yang diperiksa. |
 | Identitas dokumen | Nomor dokumen, revisi terkendali, tanggal berlaku, pemilik, reviewer, approver, dan pejabat pengesah belum ditetapkan di naskah. |
 | Discrepancy | `PTP-D001` sampai `PTP-D012` dalam [register discrepancy](REGISTER-DISCREPANCY-PTP.md) masih terbuka. |
@@ -29,6 +30,7 @@ Label status diubah menjadi:
 - SOP: **TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU**.
 - Form: **TEMPLATE TELAH DITINJAU — BELUM DISETUJUI**, dengan varian **TEMPLATE INDUK TELAH DITINJAU** dan **TEMPLATE KOORDINASI TELAH DITINJAU** sesuai jenisnya.
 - Checklist khusus mesin perkakas: **TELAH DITINJAU — BELUM DISETUJUI / BELUM BOLEH DIGUNAKAN SEBAGAI FORMULIR OPERASIONAL**.
+- Checklist khusus transmisi tenaga mekanik: **TELAH DITINJAU — BELUM DISETUJUI / BELUM BOLEH DIGUNAKAN SEBAGAI FORMULIR OPERASIONAL**.
 
 Perubahan ini hanya menyatakan bahwa peninjauan struktural telah dilakukan. Label baru **tidak** berarti dokumen disetujui, berlaku, terverifikasi terhadap PDF, lolos legal/SME, atau siap dipakai sebagai instruksi operasional. Gate pada Bab 15 SOP payung tetap berlaku penuh.
 
@@ -41,12 +43,14 @@ Perubahan ini hanya menyatakan bahwa peninjauan struktural telah dilakukan. Labe
 - `../sop/SOP-RIKSA-UJI-PENGGERAK-MULA.md`
 - Sembilan berkas `FORM-PTP-01` sampai `FORM-PTP-09` di `../forms/`
 - Tujuh berkas `FORM-PTP-MP-01` sampai `FORM-PTP-MP-07` di `../forms/`
+- Tiga berkas `FORM-PTP-TM-01` sampai `FORM-PTP-TM-03` di `../forms/`
 - `MARKDOWN/README.md`
 - [Catatan cakupan Bab 7.3](CATATAN-CAKUPAN-DOKUMEN-PERENCANAAN-7-3.md)
 - [Audit integrasi Tahap 6](AUDIT-INTEGRASI-SOP-PTP-TAHAP-6.md)
 - [RENCANA-REVISI-SUBSTANSIAL.md](../../_kerja/RENCANA-REVISI-SUBSTANSIAL.md)
 - [AUDIT-PENERAPAN-BAB-7-3-EMPAT-SOP-KHUSUS.md](AUDIT-PENERAPAN-BAB-7-3-EMPAT-SOP-KHUSUS.md) — dokumen audit pendukung, berbasis snapshot `e846d53`.
 - [WORK-IMPLEMENTASI-CHECKLIST-MESIN-PERKAKAS-TAHAP-2.md](WORK-IMPLEMENTASI-CHECKLIST-MESIN-PERKAKAS-TAHAP-2.md) — jejak rekonstruksi dan status tujuh checklist.
+- [WORK-IMPLEMENTASI-CHECKLIST-TRANSMISI-TAHAP-3.md](WORK-IMPLEMENTASI-CHECKLIST-TRANSMISI-TAHAP-3.md) — jejak rekonstruksi dan status tiga checklist transmisi.
 
 ## 5. Batasan dan tindak lanjut
 
@@ -78,3 +82,13 @@ Branch `forms/ptp-checklist-mesin-perkakas-batch-2` di-merge ke `main`. Pembarua
 - `main` lokal dan remote berada pada `5d805f0ae6b1120abb0a4ef54ffa52d6709e684c`; tidak ada commit baru untuk di-merge.
 - Branch `forms/ptp-checklist-transmisi-batch-3` menunjuk ke commit yang sama dengan `main`, tanpa commit unik (`0` commit). Branch ini dihapus setelah lolos `git merge-base --is-ancestor`; tidak ada perubahan isi yang perlu di-merge atau di-push.
 - Status SOP, sembilan template, dan tujuh checklist tidak berubah dari keputusan bagian 3 dan 7: telah ditinjau, belum disetujui, belum berlaku.
+
+## 9. Pembaruan checklist transmisi tenaga mekanik
+
+Branch `forms/ptp-checklist-transmisi-batch-3` di-merge ke `main` dengan commit `e5b8405` sebagai dasar perubahan sebelum peninjauan.
+
+- Tiga checklist TM-01 sabuk, TM-02 rantai, dan TM-03 roda gigi/gearbox tersedia sebagai artefak terpisah untuk halaman 62–64 sumber; JSA halaman 65–67 tetap rujukan dokumen kerja, bukan checklist operasional.
+- Status ketiga checklist diselaraskan menjadi "TELAH DITINJAU — BELUM DISETUJUI / BELUM BOLEH DIGUNAKAN SEBAGAI FORMULIR OPERASIONAL" sesuai keputusan bagian 3; ini bukan validasi teknis maupun persetujuan.
+- SOP transmisi §12, FORM-PTP-04, dan README ditautkan ke tiga checklist; path `.md` pada berkas baru diperbaiki dan duplikasi heading `G` pada FORM-PTP-04 dihilangkan dengan menomori ulang bagian pengesahan menjadi `H`.
+- Discrepancy `TM-B6-01` sampai `TM-B6-15` masih terbuka, termasuk terminologi OCR, tabel listrik, kriteria Baik/Buruk, klasifikasi NDT, LOTO/zero-energy, dan sign-off.
+- Paket dokumen perencanaan belum lengkap secara keseluruhan: ITP, JSA khusus, prosedur teknis, lembar pengukuran, dan rencana pengujian untuk kelompok/peralatan lain masih belum tersedia. Gate verifikasi PDF visual, review SME, validasi lapangan, document control, dan approval formal tetap berlaku.

@@ -330,9 +330,9 @@ Rekaman pendukung meliputi ITP, checklist, JSA, catatan survey, drawing, manual,
 
 Dokumen berikut dikendalikan terpisah dari SOP:
 - ITP riksa uji transmisi tenaga mekanik;
-- checklist identifikasi dan pemeriksaan transmisi sabuk;
-- checklist identifikasi dan pemeriksaan transmisi rantai;
-- checklist identifikasi dan pemeriksaan transmisi roda gigi/gearbox;
+- [FORM-PTP-TM-01 — Checklist transmisi sabuk](../forms/FORM-PTP-TM-01-CHECKLIST-TRANSMISI-SABUK.md);
+- [FORM-PTP-TM-02 — Checklist transmisi rantai](../forms/FORM-PTP-TM-02-CHECKLIST-TRANSMISI-RANTAI.md);
+- [FORM-PTP-TM-03 — Checklist transmisi roda gigi/gearbox](../forms/FORM-PTP-TM-03-CHECKLIST-TRANSMISI-RODA-GIGI.md);
 - lembar pengukuran alignment, tension/slack, elongasi, backlash, run-out, getaran, dan temperatur sesuai kebutuhan;
 - JSA riksa uji transmisi tenaga mekanik;
 - instruksi metode NDT atau pengujian khusus;
@@ -349,3 +349,4 @@ Dokumen sumber yang belum diverifikasi dan disahkan tidak boleh digunakan sebaga
 5. Status "TELAH DITINJAU — BELUM DISETUJUI DAN BELUM BERLAKU" pada SOP payung dan SOP terkait tidak menjadi persetujuan otomatis atas SOP ini.
 
 > Naskah hasil peninjauan ini memerlukan review SME, validasi legal dan teknis, verifikasi visual PDF sumber, validasi lapangan, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.
+
