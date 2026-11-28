@@ -99,3 +99,6 @@
 
 
 | 2026-11-28 | Batch Hoist & Winch Systems: wire rope hoist, chain hoist, winch brake/drum dan hoist limit/load protection | 4 instruksi teknis pada branch `docs-hoist-winch-suspended-load-batch-10`; overlap dengan batch terdahulu dibatasi melalui fokus pada pemeriksaan komponen dan proteksi sistem |
+
+
+| 2026-11-28 | Batch Rail Crane & Travel Systems: monorail crane, RMG, crane rail/runway inspection dan travel/anti-collision/end-stop systems | 4 draft instruksi teknis di branch `docs-rail-monorail-crane-systems-batch-11`; tolerances, assessment structural, test method dan safety settings memerlukan basis OEM/engineering/standar/site-specific |
