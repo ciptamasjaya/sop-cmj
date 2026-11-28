@@ -18,8 +18,9 @@ Konversi teks dari PDF di folder `SOP/`, dikelompokkan per bidang. Tiap file has
 - Mesin Perkakas dan Produksi — [SOP Riksa Uji Mesin Perkakas dan Produksi](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-MESIN-PERKAKAS-DAN-PRODUKSI.md) (**draft; belum disahkan; berada di bawah SOP payung**).
 - Transmisi Tenaga Mekanik — [SOP Riksa Uji Transmisi Tenaga Mekanik](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TRANSMISI-TENAGA-MEKANIK.md) (**draft; belum disahkan; berada di bawah SOP payung**).
 - Tanur (Furnace) — [SOP Riksa Uji Tanur (Furnace)](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TANUR-FURNACE.md) (**draft; belum disahkan; berada di bawah SOP payung**).
+- Penggerak Mula — [SOP Riksa Uji Penggerak Mula](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-PENGGERAK-MULA.md) (**draft; belum disahkan; berada di bawah SOP payung**).
 
-Dokumen kerja PTP: [WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md), [WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md](pesawat-tenaga-dan-produksi/docs/WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md), [WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md), dan [WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md).
+Dokumen kerja PTP: [WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PAYUNG-PTP.md), [WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md](pesawat-tenaga-dan-produksi/docs/WORK-HARMONISASI-SOP-MESIN-PERKAKAS-DAN-PRODUKSI.md), [WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TRANSMISI-TENAGA-MEKANIK.md), [WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-TANUR-FURNACE.md), dan [WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md](pesawat-tenaga-dan-produksi/docs/WORK-PENYUSUNAN-SOP-PENGGERAK-MULA.md).
 
 ## Instruksi teknis pesawat angkat dan angkut
 
