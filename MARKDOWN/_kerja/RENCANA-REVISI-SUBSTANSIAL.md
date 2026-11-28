@@ -93,3 +93,6 @@
 
 
 | 2026-11-28 | Batch Special Lifting Devices: magnetic lifter, vacuum lifter, drum lifting/handling, pipe/tube lifting dan pengendalian personnel lifting dengan crane basket | 5 draft instruksi teknis pada branch `docs/special-lifting-devices-batch-8`; penggunaan dan kelayakan memerlukan validasi OEM, engineering, regulasi, izin dan risk assessment spesifik |
+
+
+| 2026-11-28 | Batch Mounted Crane & Specialized Lifting: truck-mounted crane, excavator lifting (hanya unit yang diizinkan), container spreader, verifikasi load chart/configuration | 4 draft instruksi teknis di branch `docs-mounted-crane-excavator-lifting-batch-9`; kapasitas, konfigurasi dan kelayakan harus diverifikasi terhadap OEM, regulasi, engineering dan lift plan |
