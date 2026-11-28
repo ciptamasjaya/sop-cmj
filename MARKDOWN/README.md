@@ -54,6 +54,17 @@ Operasi lifting dan perencanaan rigging:
 - [Signaling dan komunikasi](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-SIGNALING-AND-COMMUNICATION.md)
 - [Exclusion zone](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-EXCLUSION-ZONE.md)
 
+
+Load handling, transport dan storage:
+
+- [Load handling](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LOAD-HANDLING.md)
+- [Load securing dan restraint](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LOAD-SECURING.md)
+- [Transportasi beban truck/trailer](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TRANSPORT-LOAD-TRUCK-TRAILER.md)
+- [Penyimpanan lifting accessories](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-STORAGE-LIFTING-ACCESSORIES.md)
+- [Transportasi dan storage crane components](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TRANSPORT-CRANE-COMPONENTS.md)
+- [Lifting point dan attachment pada beban](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-POINT-AND-ATTACHMENT.md)
+- [Irregular, fragile dan unstable load](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-IRREGULAR-AND-FRAGILE-LOAD.md)
+
 Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/REVISI-SOP-PAA.md).
 
 ## Dokumen kerja
