@@ -42,11 +42,32 @@ Mesin, sistem, instalasi atau peralatan yang berada di luar klasifikasi PTP, mau
 Tidak semua mesin wajib menjalani pengukuran, NDT, uji fungsi, uji beban atau performance test yang sama. Pemilihan metode dan tahapan ditentukan berdasarkan applicability dan persyaratan unit yang diperiksa.
 ## 3. Referensi
 
-Referensi awal yang disebut sumber transkripsi dan perlu verifikasi status/relevansi pada saat pekerjaan:
+### 3.1 Referensi peraturan
+
+Referensi peraturan yang digunakan harus ditinjau terhadap status berlaku, perubahan, pencabutan, ruang lingkup, serta applicability pada jenis mesin dan kegiatan pemeriksaan yang dilaksanakan. Referensi awal untuk verifikasi:
+
 - Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.
-- Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi.
-- Permenaker Nomor 5 Tahun 2018 tentang K3 Lingkungan Kerja.
-- Standar teknis, manual OEM, drawing, metode inspeksi dan ketentuan lain yang relevan terhadap jenis mesin dan pengujian.
+- Peraturan Menteri Ketenagakerjaan Nomor 38 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Pesawat Tenaga dan Produksi.
+- Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja, apabila ketentuan atau aspek lingkungan kerja terkait menjadi bagian pemeriksaan.
+- Peraturan perundang-undangan lain yang berlaku dan secara khusus terkait dengan mesin, instalasi, proses, personel, atau metode pemeriksaan yang menjadi scope pekerjaan.
+
+Daftar di atas merupakan referensi awal, bukan pernyataan bahwa setiap ketentuan di dalamnya berlaku untuk semua mesin atau semua kegiatan riksa uji. Pemeriksa harus memastikan ketentuan yang relevan dan status terkininya sebelum digunakan sebagai dasar evaluasi.
+
+### 3.2 Referensi teknis
+
+Referensi teknis ditetapkan sesuai jenis mesin, komponen, metode pemeriksaan dan pengujian, serta kriteria yang digunakan, antara lain:
+
+- Manual operasi, pemeliharaan, instalasi, dan keselamatan dari pabrikan (OEM).
+- Drawing, spesifikasi, data teknis, dan dokumen konstruksi atau instalasi yang tersedia dan relevan.
+- Standar nasional (SNI), standar internasional, kode, atau metode teknis yang relevan, sepanjang edition/status dan applicability telah ditentukan.
+- Prosedur pemeriksaan, pengukuran, pengujian, NDT, atau evaluasi khusus yang telah disetujui dan sesuai dengan kompetensi pelaksana.
+
+### 3.3 Pengendalian referensi
+
+- Referensi dan kriteria pemeriksaan harus diidentifikasi pada perencanaan atau ITP dan, bila diperlukan, dicantumkan pada laporan.
+- Jangan menetapkan acceptance criteria, interval, nilai uji, atau persentase beban hanya berdasarkan kebiasaan atau kutipan dari dokumen lama tanpa dasar yang dapat ditelusuri.
+- Jika referensi bertentangan, tidak tersedia, tidak jelas statusnya, atau tidak sesuai dengan unit yang diperiksa, kondisi tersebut harus ditinjau dan diselesaikan sebelum evaluasi atau pengujian yang bergantung pada referensi tersebut dilakukan.
+- Referensi yang tidak relevan terhadap scope unit tidak perlu dipaksakan sebagai dasar pemeriksaan.
 
 ## 4. Tanggung jawab
 
