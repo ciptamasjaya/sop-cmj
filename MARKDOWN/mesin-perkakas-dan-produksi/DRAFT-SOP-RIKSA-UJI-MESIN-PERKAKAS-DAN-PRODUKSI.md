@@ -4,11 +4,18 @@
 
 ## 1. Maksud dan tujuan
 
-Prosedur ini mengatur pendekatan pelaksanaan pemeriksaan dan pengujian K3 pada mesin perkakas dan produksi untuk:
-- menilai kondisi keselamatan, fungsi, dan integritas mesin sesuai scope pemeriksaan;
-- memastikan pemeriksaan dilaksanakan berdasarkan ketentuan yang berlaku, dokumentasi teknis, dan metode yang relevan;
-- mengidentifikasi kondisi tidak aman, kerusakan, penyimpangan, serta kebutuhan tindak lanjut;
-- mendokumentasikan hasil, temuan, rekomendasi, dan disposition secara traceable.
+Prosedur ini menjadi pedoman pelaksanaan pemeriksaan dan pengujian Keselamatan dan Kesehatan Kerja (K3) pada mesin perkakas dan produksi, agar kegiatan dilakukan secara terencana, sistematis, terdokumentasi, dan sesuai dengan ruang lingkup serta kewenangan pemeriksa.
+
+Tujuan prosedur ini adalah:
+
+1. Menilai kondisi teknis, keselamatan, dan fungsi mesin perkakas dan produksi berdasarkan pemeriksaan, pengukuran, dan pengujian yang relevan.
+2. Memastikan pelaksanaan riksa uji mengacu pada peraturan perundang-undangan yang berlaku, standar atau kode teknis yang relevan, dokumentasi pabrikan, serta kaidah keteknikan yang baik, sesuai applicability.
+3. Mengidentifikasi kerusakan, keausan, penyimpangan, kegagalan fungsi, kondisi berbahaya, dan aspek yang dapat memengaruhi keselamatan penggunaan mesin.
+4. Menetapkan dan mendokumentasikan hasil pemeriksaan, evaluasi, keterbatasan, temuan, serta rekomendasi tindak lanjut secara objektif dan dapat ditelusuri.
+5. Menyediakan dasar teknis bagi pemilik atau pengelola mesin untuk menindaklanjuti temuan, melakukan perbaikan atau pengendalian risiko, dan menentukan tindakan lanjutan sesuai persyaratan serta kewenangan yang berlaku.
+
+Prosedur ini tidak dengan sendirinya menetapkan bahwa seluruh mesin wajib menjalani jenis pengukuran, NDT, uji fungsi, atau uji beban yang sama. Metode dan tahapan pemeriksaan ditentukan berdasarkan jenis, konfigurasi, kondisi, risiko, persyaratan yang berlaku, dan scope pemeriksaan unit terkait.
+
 
 ## 2. Ruang lingkup
 
