@@ -1,6 +1,6 @@
-# Draft Rekonstruksi — Prosedur Riksa Uji K3 Mesin Perkakas dan Produksi
+# SOP Khusus Riksa Uji K3 Mesin Perkakas dan Produksi
 
-> **Status: draft rekonstruksi untuk review teknis.** Naskah ini dibangun dari materi prosedural dalam transkripsi sumber 139 halaman, bukan SOP yang telah disahkan. Identitas, nomor dokumen, revisi, approval, interval statutory, dan klaim regulasi belum ditetapkan. Catatan audit dan progres kerja tidak disertakan dalam naskah operasional.
+> **Status: DRAFT — BELUM DISETUJUI DAN BELUM BERLAKU.** Naskah ini merupakan SOP khusus turunan dari [SOP Payung Riksa Uji Pesawat Tenaga dan Produksi](SOP-PAYUNG-PESAWAT-TENAGA-DAN-PRODUKSI.md). Naskah direkonstruksi dari materi prosedural dalam transkripsi sumber 139 halaman dan telah diharmonisasi pada tingkat kerangka dengan SOP payung. Nomor dokumen, revisi terkendali, tanggal berlaku, pemilik dokumen, pejabat pengesah, serta validasi legal dan teknis tetap harus ditetapkan sebelum penerbitan. Dokumen kerja, audit, dan progres tidak menjadi bagian dari SOP ini.
 
 ## 1. Maksud dan tujuan
 
@@ -19,7 +19,9 @@ Prosedur ini tidak dengan sendirinya menetapkan bahwa seluruh mesin wajib menjal
 
 ## 2. Ruang lingkup
 
-Prosedur ini berlaku sebagai pedoman umum riksa uji K3 untuk mesin perkakas dan mesin produksi, baik yang dioperasikan secara konvensional maupun menggunakan sistem otomatis/CNC, sepanjang mesin dan kegiatan pemeriksaannya termasuk dalam ruang lingkup Pesawat Tenaga dan Produksi (PTP) serta ketentuan yang relevan.
+Prosedur ini mengatur pelaksanaan riksa uji K3 untuk kelompok **mesin perkakas dan produksi** sebagai salah satu dari empat kelompok Pesawat Tenaga dan Produksi (PTP). Prosedur ini berlaku untuk mesin yang dioperasikan secara konvensional maupun menggunakan sistem otomatis/CNC, sepanjang klasifikasi mesin dan kegiatan pemeriksaannya termasuk dalam ruang lingkup PTP serta ketentuan yang relevan.
+
+Prosedur ini merupakan dokumen turunan dan harus dibaca bersama SOP Payung Riksa Uji PTP. SOP payung mengatur tata kelola dan prinsip umum lintas kelompok; SOP ini mengatur rincian pelaksanaan khusus mesin perkakas dan produksi. Ketentuan umum SOP payung berlaku sepanjang tidak digantikan oleh ketentuan khusus yang sah dan lebih spesifik dalam SOP ini.
 
 Kelompok mesin yang dapat termasuk dalam cakupan, antara lain:
 - mesin asah, gerinda, poles dan mesin finishing sejenis;
@@ -47,7 +49,8 @@ Tidak semua mesin wajib menjalani pengukuran, NDT, uji fungsi, uji beban atau pe
 Referensi peraturan yang digunakan harus ditinjau terhadap status berlaku, perubahan, pencabutan, ruang lingkup, serta applicability pada jenis mesin dan kegiatan pemeriksaan yang dilaksanakan. Referensi awal untuk verifikasi:
 
 - Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.
-- Peraturan Menteri Ketenagakerjaan Nomor 38 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Pesawat Tenaga dan Produksi.
+- Peraturan Menteri Ketenagakerjaan Nomor 38 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Pesawat Tenaga dan Produksi, dengan memperhatikan perubahan/pencabutan sebagian ketentuannya berdasarkan peraturan yang lebih baru.
+- Peraturan Menteri Ketenagakerjaan Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan sebagaimana telah diubah dengan Peraturan Menteri Ketenagakerjaan Nomor 15 Tahun 2026, khususnya untuk menilai ketentuan yang berdampak pada tata cara pengawasan dan ketentuan riksa uji.
 - Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja, apabila ketentuan atau aspek lingkungan kerja terkait menjadi bagian pemeriksaan.
 - Peraturan perundang-undangan lain yang berlaku dan secara khusus terkait dengan mesin, instalasi, proses, personel, atau metode pemeriksaan yang menjadi scope pekerjaan.
 
@@ -480,4 +483,16 @@ Formulir dapat digabung atau dipisahkan sesuai jenis mesin, scope dan kebutuhan 
 
 Dokumen lampiran dan rekaman aktual ditentukan berdasarkan scope serta sistem pengendalian dokumen. Lampiran yang belum disusun atau belum disahkan tidak boleh dianggap sebagai formulir resmi yang berlaku.
 
-> Draft rekonstruksi ini memerlukan review teknis, verifikasi referensi dan applicability regulasi, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.
+### 12.5 Hubungan dengan SOP Payung PTP
+
+SOP Payung Riksa Uji Pesawat Tenaga dan Produksi merupakan acuan tata kelola umum untuk penerimaan pekerjaan, perencanaan, keselamatan, pelaksanaan, evaluasi, pelaporan, dan pengendalian rekaman. SOP khusus ini melengkapi acuan tersebut dengan ruang lingkup serta tahapan pemeriksaan mesin perkakas dan produksi. ITP, JSA, checklist, instruksi metode, dan formulir tetap merupakan dokumen pendukung terpisah yang dikendalikan sesuai sistem dokumen CMJ.
+
+## 13. Ketentuan hubungan dan pengendalian perbedaan
+
+1. Pelaksanaan riksa uji mesin perkakas dan produksi mengikuti prinsip umum, tanggung jawab, pengendalian keselamatan, dan tata kelola dalam SOP Payung PTP serta ketentuan khusus dalam SOP ini.
+2. Rincian metode, titik pemeriksaan, parameter, dan kriteria harus ditetapkan berdasarkan regulasi yang berlaku, standar/kode yang applicable, desain, dokumen OEM, kondisi aktual, serta kompetensi dan kewenangan personel. SOP ini tidak menetapkan angka atau kriteria universal untuk seluruh mesin.
+3. Jika ditemukan perbedaan antara SOP payung, SOP ini, ITP, instruksi teknis, atau dokumen sumber, pekerjaan yang terdampak ditahan dan perbedaan dieskalasikan kepada penanggung jawab teknis/pemilik dokumen untuk ditinjau. Tidak boleh memilih ketentuan secara sepihak atau menggunakan ketentuan yang bertentangan dengan regulasi.
+4. Perubahan terhadap SOP payung atau SOP khusus harus ditinjau dampaknya terhadap dokumen lain, termasuk SOP kelompok PTP lainnya, ITP, checklist, JSA, dan formulir.
+5. Status draft SOP payung tidak dapat dianggap sebagai persetujuan otomatis atas SOP khusus ini. Kedua dokumen memerlukan review dan persetujuan formal masing-masing sebelum digunakan secara operasional.
+
+> Draft ini memerlukan review teknis/SME, verifikasi referensi dan applicability regulasi, pemeriksaan konsistensi terhadap sumber asli, serta persetujuan formal sebelum ditetapkan sebagai SOP operasional.
