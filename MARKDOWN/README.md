@@ -89,6 +89,18 @@ Crane safety devices, controls dan functional testing:
 - [Crane operational functional test](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-FUNCTIONAL-TEST.md)
 - [Interlock dan warning system](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-INTERLOCK-WARNING-SYSTEM.md)
 
+
+Crane installation, erection, dismantling dan site preparation:
+
+- [Erection planning](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-ERECTION-PLANNING.md)
+- [Mobile crane setup dan ground preparation](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-MOBILE-CRANE-SETUP-GROUND.md)
+- [Tower crane erection dan dismantling](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-TOWER-CRANE-ERECTION-DISMANTLING.md)
+- [Boom/jib assembly dan disassembly](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-BOOM-JIB-ASSEMBLY-DISASSEMBLY.md)
+- [Counterweight installation/removal](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-COUNTERWEIGHT-INSTALL-REMOVE.md)
+- [Crane leveling dan setup verification](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-LEVELING-SETUP-VERIFICATION.md)
+- [Crane relocation dan transport preparation](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-RELOCATION-TRANSPORT-PREPARATION.md)
+- [Commissioning dan post-erection inspection](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-COMMISSIONING-POST-ERECTION.md)
+
 Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/REVISI-SOP-PAA.md).
 
 ## Dokumen kerja
