@@ -65,6 +65,18 @@ Load handling, transport dan storage:
 - [Lifting point dan attachment pada beban](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-LIFTING-POINT-AND-ATTACHMENT.md)
 - [Irregular, fragile dan unstable load](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-IRREGULAR-AND-FRAGILE-LOAD.md)
 
+
+Crane structural inspection dan mechanical components:
+
+- [Pemeriksaan boom dan jib](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-BOOM-JIB-INSPECTION.md)
+- [Pemeriksaan wire rope crane](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-WIRE-ROPE-INSPECTION.md)
+- [Pemeriksaan sheave dan pulley](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-SHEAVE-PULLEY.md)
+- [Pemeriksaan drum dan anchorage](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-DRUM-AND-ANCHORAGE.md)
+- [Hook block assembly](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-HOOK-BLOCK-ASSEMBLY.md)
+- [Slewing mechanism dan bearing](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-SLEWING-MECHANISM.md)
+- [Outrigger, jack dan support system](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-OUTRIGGER-JACK-SUPPORT.md)
+- [Pemeriksaan weld dan NDT](pesawat-angkat-dan-angkut/INSTRUKSI-TEKNIS-CRANE-WELD-NDT.md)
+
 Draf revisi SOP bidang yang sama: [REVISI-SOP-PAA.md](pesawat-angkat-dan-angkut/REVISI-SOP-PAA.md).
 
 ## Dokumen kerja
