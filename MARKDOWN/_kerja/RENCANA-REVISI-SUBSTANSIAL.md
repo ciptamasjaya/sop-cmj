@@ -72,3 +72,6 @@
 | 2026-11-28 | Batch Crane Operation Safety & Operating Environment: safe operation, weather/wind, powerline hazard, pedestrian/traffic control, operator readiness, stop-work/abnormal conditions, shift handover dan parking/shutdown | 8 draft instruksi teknis; limit cuaca, jarak listrik, operational limits, emergency actions dan restart criteria wajib diverifikasi terhadap OEM, regulasi, risk assessment dan site procedures |
 
 | 2026-11-28 | Batch Forklift Attachment, Configuration & Capacity Management: attachment inspection, changeover, sideshifter, fork positioner, clamp, rotator, capacity/configuration verification dan release | 8 draft instruksi teknis pada branch `docs/forklift-material-handling-batch-1`; kapasitas residual, test, repair acceptance dan konfigurasi wajib verifikasi OEM/engineering/regulasi/site risk assessment |
+
+
+| 2026-11-28 | Batch Warehouse Truck & Material Handling: reach truck, reach truck operation, order picker, powered/manual pallet truck, battery charging, warehouse pedestrian traffic dan loading dock/ramp | 8 draft instruksi teknis di branch `docs/forklift-warehouse-truck-batch-2`; inspeksi, konfigurasi, grade/ramp, charging, traffic control dan emergency response harus divalidasi dengan OEM, regulasi dan risk assessment site |
