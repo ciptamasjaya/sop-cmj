@@ -48,3 +48,4 @@
 | 2026-11-28 | Audit awal lima file Markdown; dibuat register dan urutan perbaikan | Commit `da66e8d` di `main` |
 | 2026-11-28 | Draft substansial SOP induk PAA dibuat | `MARKDOWN/REVISI-SOP-PAA.md`; commit `43913f6`; draft belum menggantikan sumber, perlu integrasi checklist dan validasi teknis per alat |
 |
+| 2026-11-28 | Draft instruksi teknis pemeriksaan/pengujian forklift disusun | `MARKDOWN/INSTRUKSI-TEKNIS-FORKLIFT.md`; commit `8c94001`; parameter dan kriteria spesifik masih perlu validasi |
