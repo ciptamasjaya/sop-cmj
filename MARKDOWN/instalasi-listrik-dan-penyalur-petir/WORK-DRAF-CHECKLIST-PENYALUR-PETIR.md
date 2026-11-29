@@ -1,8 +1,21 @@
 # DRAF REKONSTRUKSI — Checklist Instalasi Penyalur Petir (Paket B)
 
-> **Penyempurnaan Tahap 10/13:** struktur item dipertahankan; jenis verifikasi dipisahkan secara eksplisit (review dokumen, observasi visual, pengukuran/pengujian, evaluasi teknis, rekaman). Kolom metode/bukti menjelaskan pendekatan, bukan kriteria lulus. Kriteria penerimaan tetap harus ditetapkan dari sumber yang telah diverifikasi.
+> **Penyempurnaan Tahap 10/13:** struktur item dipertahankan; jenis verifikasi dipisahkan secara eksplisit (visual, dokumen/desain, pengukuran, uji fungsi, evaluasi teknis, rekaman). Kolom metode/bukti menjelaskan pendekatan, bukan kriteria lulus. Kriteria penerimaan tetap harus ditetapkan dari sumber yang telah diverifikasi.
 
 > **Status: DRAFT KERJA — belum disahkan.** Kriteria, metode pengukuran dan basis teknis harus diverifikasi sesuai desain, standar, kondisi instalasi dan lingkup. Bukan formulir operasional terkendali.
+
+## Panduan klasifikasi pemeriksaan (hasil tahap 10/13)
+
+Setiap item harus dijalankan menggunakan jenis pemeriksaan yang sesuai. Kategori metode merupakan petunjuk awal dan dapat dikombinasikan:
+
+- **V — Visual:** observasi langsung kondisi yang dapat diakses; foto/lokasi menjadi bukti.
+- **D — Dokumen/desain:** review gambar, spesifikasi, perhitungan, riwayat, identitas atau dokumen.
+- **M — Pengukuran:** parameter, titik, metode, instrumen, kondisi dan kriteria penerimaan harus ditetapkan.
+- **F — Uji fungsi:** pengujian dengan rencana, pengamanan, metode dan kriteria yang disetujui.
+- **E — Evaluasi:** analisis desain, risiko, konfigurasi atau data; bukan semata observasi.
+- **R — Rekaman:** dokumentasi bukti, hasil, temuan dan keputusan.
+
+**Aturan:** label metode bukan berarti pengujian wajib dilakukan di setiap lokasi. Pemeriksa menetapkan applicability, metode, keselamatan, kriteria dan keterbatasan berdasarkan lingkup serta sumber terverifikasi. Jangan menandai “sesuai” tanpa dasar yang dapat ditelusuri. Jika kriteria belum tersedia, catat *basis pending*, bukan lulus/gagal.
 
 ## B.1 Administrasi, desain dan identifikasi
 
@@ -19,7 +32,7 @@
 
 ## B.2 Keselamatan, akses dan kondisi kerja
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B2-01 | Penugasan, izin dan koordinasi lokasi tersedia | Dokumen | |
 | B2-02 | JSA mencakup akses ketinggian, cuaca, bahaya petir dan pekerjaan simultan | Dokumen/briefing | |
@@ -32,7 +45,7 @@
 
 ## B.3 Terminasi udara
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B3-01 | Terminasi udara dan konfigurasi dibandingkan dengan desain | Dokumen/visual | |
 | B3-02 | Lokasi, jumlah dan posisi komponen teridentifikasi | Visual/dokumen | |
@@ -45,7 +58,7 @@
 
 ## B.4 Konduktor penyalur dan rute
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B4-01 | Rute konduktor dibandingkan dengan gambar/desain | Visual/dokumen | |
 | B4-02 | Kondisi fisik konduktor diperiksa | Visual | |
@@ -58,7 +71,7 @@
 
 ## B.5 Konektor, sambungan dan komponen
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B5-01 | Sambungan antar komponen IPP teridentifikasi | Visual | |
 | B5-02 | Klem, lug, konektor dan sambungan mekanis diperiksa | Visual, aman | |
@@ -69,7 +82,7 @@
 
 ## B.6 Pembumian dan titik uji
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B6-01 | Konfigurasi pembumian dan elektroda diidentifikasi dari desain/aktual | Dokumen/visual | |
 | B6-02 | Titik uji dan sambungan dapat diidentifikasi | Visual | |
@@ -83,7 +96,7 @@
 
 ## B.7 Bonding dan integrasi sistem
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B7-01 | Bonding yang relevan teridentifikasi sesuai desain | Dokumen/visual | |
 | B7-02 | Kondisi koneksi bonding diperiksa | Visual | |
@@ -94,7 +107,7 @@
 
 ## B.8 SPD dan koordinasi proteksi (bila relevan)
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B8-01 | Keberadaan, jenis dan lokasi SPD diidentifikasi | Visual/dokumen | |
 | B8-02 | Identifikasi, status indikator dan kondisi SPD diperiksa | Visual | |
@@ -116,7 +129,7 @@
 
 ### Pemeriksaan pasca-sambaran
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B9-07 | Informasi kejadian, waktu dan lokasi terdokumentasi | Dokumen/wawancara | |
 | B9-08 | Kerusakan, tanda panas, deformasi, komponen hilang dan sambungan diperiksa | Visual | |
@@ -126,7 +139,7 @@
 
 ## B.10 Temuan dan tindak lanjut
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B10-01 | Temuan diidentifikasi berdasarkan lokasi/komponen | Rekaman | |
 | B10-02 | Bukti foto, data dan referensi dicatat | Rekaman | |
@@ -153,18 +166,21 @@
 | Laporan final | |
 
 
-## Aturan pengisian dan penilaian (Tahap 10)
+## Aturan penilaian (Tahap 10)
 
-Jenis verifikasi pada kolom metode/bukti harus dibaca sebagai berikut:
-- **Dokumen (D):** telaah desain, gambar, spesifikasi, laporan terdahulu, manual, perhitungan atau catatan.
-- **Visual (V):** observasi langsung atas komponen dan kondisi yang dapat diakses; tidak menyimpulkan kecukupan desain atau fungsi tersembunyi.
-- **Pengukuran/pengujian (U):** dilakukan hanya jika metode, titik ukur, kondisi, instrumen, kriteria dan keselamatan telah ditentukan serta disetujui.
-- **Evaluasi teknis (E):** penilaian/analisis terhadap desain, konfigurasi, data atau hasil ukur berdasarkan basis yang ditelusuri.
-- **Rekaman (R):** pencatatan bukti, data, foto, keterbatasan, temuan dan tindak lanjut.
+Kode V, D, M, F, E, dan R mengikuti "Panduan klasifikasi pemeriksaan" di atas dan dapat dikombinasikan. Kode tersebut menjelaskan pendekatan, bukan kriteria lulus.
 
-Jenis verifikasi dapat dikombinasikan. Status hasil bukan otomatis lulus/gagal; sebelum kriteria tersedia, gunakan status deskriptif seperti **terverifikasi**, **perlu klarifikasi**, **tidak dapat diverifikasi**, **temuan**, atau **tidak berlaku (dengan alasan)**. Jangan menyatakan memenuhi/tidak memenuhi tanpa kriteria dan basis yang dapat ditelusuri.
+Sebelum kriteria tersedia, gunakan status deskriptif berikut:
 
-Kriteria penerimaan, nilai numerik, interval, metode ukur, serta keputusan kelayakan tetap **pending** apabila sumber, edisi, klausul, applicability atau desain belum dikonfirmasi. Checklist ini bukan pengganti perhitungan desain, prosedur pengujian, atau laporan hasil pemeriksaan.
+- **Terverifikasi / sesuai:** bukti memenuhi kriteria yang telah ditetapkan dan sumbernya dapat ditelusuri.
+- **Tidak sesuai:** bukti menunjukkan kriteria terverifikasi tidak terpenuhi.
+- **Perlu klarifikasi:** bukti atau basis belum cukup untuk menyimpulkan.
+- **Tidak dapat diverifikasi:** akses, kondisi, metode, atau bukti tidak memadai.
+- **Temuan:** terdapat kondisi yang perlu dicatat dan ditindaklanjuti.
+- **Tidak berlaku:** item di luar lingkup, dengan alasan terdokumentasi.
+- **Basis pending:** sumber atau kriteria belum dikunci; ini bukan status kelulusan.
+
+Jangan menyatakan memenuhi atau tidak memenuhi tanpa kriteria dan basis yang dapat ditelusuri. Kriteria penerimaan, nilai numerik, interval, metode ukur, dan keputusan kelayakan tetap **pending** apabila sumber, edisi, klausul, applicability, atau desain belum dikonfirmasi. Skema status ini masih usulan untuk review dan belum disahkan CMJ. Checklist ini bukan pengganti perhitungan desain, prosedur pengujian, atau laporan hasil pemeriksaan.
 
 ## Catatan review
 
@@ -177,3 +193,20 @@ Kriteria penerimaan, nilai numerik, interval, metode ukur, serta keputusan kelay
 ## Referensi matriks keterlacakan
 
 Mapping konseptual ID Paket B, basis verifikasi, bukti minimum dan catatan pengendalian (termasuk B11 rekaman) terdapat di `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md`. Matriks tidak menetapkan kriteria teknis final.
+
+
+## Lembar evaluasi teknis (diisi untuk item yang memerlukan pengukuran, uji fungsi, atau evaluasi desain)
+
+| ID checklist | Applicable (ya/tidak + alasan) | Sumber/klausul dan edisi | Metode/prosedur | Instrumen/data/dokumen | Kriteria penerimaan | Hasil/temuan | Evaluator |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+Gunakan lembar ini sebagai tambahan rekaman atau lampiran laporan bila kolom checklist ringkas tidak cukup. Kriteria harus ditentukan sebelum pengujian/evaluasi; nilai hasil tidak boleh ditafsirkan tanpa metode, kondisi, dan basis.
+
+## Catatan hasil tahap 10/13
+
+- Struktur dan ID B1–B11 dipertahankan.
+- Metode pemeriksaan diklasifikasikan dengan kode V, D, M, F, E, dan R sesuai panduan di atas.
+- Item pengukuran/evaluasi dipisahkan dari pemeriksaan visual dan memerlukan sumber serta kriteria sebelum keputusan.
+- Nilai tahanan bumi 5 ohm, interval 2 tahun, metode cakupan, separation distance, ukuran/material, dan kriteria SPD **tidak** diisi atau ditetapkan dalam tahap ini.
+- Dokumen ini tetap draf kerja. Tidak menggantikan regulasi, standar, desain, SOP keselamatan atau kewenangan pemeriksa.

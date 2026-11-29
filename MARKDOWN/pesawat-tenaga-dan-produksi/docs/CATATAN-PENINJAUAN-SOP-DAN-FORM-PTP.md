@@ -186,3 +186,12 @@ Branch `docs/konsolidasi-regulasi-standar-ipp` di-merge ke `main` dengan commit 
 - Dokumen menetapkan hierarki sumber untuk checklist dan register gap prioritas tinggi: naskah konsolidasi, status Pasal 50–54, adopsi SNI atas IEC 62305, klausul IEC 62305-2/3/4, metode dan acceptance criteria, serta data desain lapangan.
 - Keputusan sementara menolak penggunaan otomatis 5 ohm, interval 2 tahun, metode cakupan, separation distance, dan angka material historis sebagai kriteria lulus/gagal tanpa sumber terverifikasi.
 - Ini bukan legal opinion, penetapan standar wajib, atau acceptance criteria. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
+
+## 20. Penyempurnaan checklist Paket B tahap 10
+
+Dua branch di-merge ke `main`: `docs/penyempurnaan-checklist-paket-b` (commit `d12798e`) dan `docs/refine-checklist-paket-b-ipp` (commit `2015af8`, dengan `3146b2a`).
+
+- [WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md](../../instalasi-listrik-dan-penyalur-petir/WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md) kini memisahkan jenis verifikasi dengan kode V (visual), D (dokumen/desain), M (pengukuran), F (uji fungsi), E (evaluasi teknis), dan R (rekaman).
+- Kedua branch menambahkan panduan yang tumpang tindih; disatukan menjadi satu "Panduan klasifikasi pemeriksaan" dan satu "Aturan penilaian" agar tidak ada dua skema status yang bertentangan. Header tabel item diseragamkan, dan skema status ditandai sebagai usulan untuk review, belum disahkan CMJ.
+- Struktur ID B1–B11 dipertahankan. Nilai 5 ohm, interval 2 tahun, metode cakupan, separation distance, ukuran/material, dan kriteria SPD tidak ditetapkan; item pengukuran/evaluasi memerlukan sumber dan kriteria sebelum keputusan.
+- Ini penyempurnaan struktural tahap 10/13, bukan penetapan kriteria operasional. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
