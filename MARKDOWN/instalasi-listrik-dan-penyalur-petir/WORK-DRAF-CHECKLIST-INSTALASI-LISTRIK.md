@@ -152,3 +152,8 @@
 - Kriteria dan referensi klausul harus ditambahkan sebelum digunakan.
 - Checklist tidak boleh mengeluarkan kesimpulan laik/tidak laik tanpa basis, kewenangan, data dan cakupan yang memadai.
 - Checklist final harus diberi kode dokumen, revisi, tanggal, pengesahan dan instruksi pengisian.
+
+
+## Referensi rekonstruksi
+
+Mapping konseptual keterlacakan per ID checklist tersedia pada dokumen kerja `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-INSTALASI-LISTRIK.md`. Matriks tersebut belum menetapkan klausul atau nilai penerimaan final; review terhadap salinan PUIL/SNI dan desain tetap wajib.
