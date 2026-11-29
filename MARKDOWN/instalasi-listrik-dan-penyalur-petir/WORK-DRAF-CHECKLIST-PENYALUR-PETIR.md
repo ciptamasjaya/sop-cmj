@@ -2,6 +2,8 @@
 
 > **Penyempurnaan Tahap 10/13:** struktur item dipertahankan; jenis verifikasi dipisahkan secara eksplisit (visual, dokumen/desain, pengukuran, uji fungsi, evaluasi teknis, rekaman). Kolom metode/bukti menjelaskan pendekatan, bukan kriteria lulus. Kriteria penerimaan tetap harus ditetapkan dari sumber yang telah diverifikasi.
 
+> **Batas penggunaan (Tahap 12/13):** file ini merupakan dokumen kerja (WORK), bukan checklist operasional terkendali. Sebelum digunakan di lapangan, perlu review teknis, validasi metode/kriteria, persetujuan, kode/revisi dan distribusi terkendali. Pemisahan dan daftar dokumen calon operasional: `WORK-PEMISAHAN-DOKUMEN-KERJA-DAN-OPERASIONAL-IPP.md`.
+
 > **Status: DRAFT KERJA — belum disahkan.** Kriteria, metode pengukuran dan basis teknis harus diverifikasi sesuai desain, standar, kondisi instalasi dan lingkup. Bukan formulir operasional terkendali.
 
 ## Panduan klasifikasi pemeriksaan (hasil tahap 10/13)
