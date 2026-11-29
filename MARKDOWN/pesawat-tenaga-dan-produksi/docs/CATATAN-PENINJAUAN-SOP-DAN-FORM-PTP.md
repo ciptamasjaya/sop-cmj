@@ -177,3 +177,12 @@ Branch `docs/klausul-teknis-paket-b-ipp` di-merge ke `main` dengan commit `8a0b0
 - Klausul kandidat diberi status "teridentifikasi", "parsial", atau "perlu review"; angka, dimensi, jarak, dan material historis tidak otomatis menjadi kriteria penerimaan. Ketentuan Pasal 50–54 wajib dikonsolidasikan dengan Permenaker 31/2015 dan perubahan berikutnya.
 - Penomoran diselaraskan dengan checklist: B7 dan B8 hanya sampai 06, B11 adalah kelompok rekaman tanpa sub-ID bernomor. Baris "aspek lintas item" tidak menambah ID baru.
 - Ini bukan pengesahan kriteria operasional maupun audit klausul final. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
+
+## 19. Konsolidasi regulasi dan standar teknis IPP
+
+Branch `docs/konsolidasi-regulasi-standar-ipp` di-merge ke `main` dengan commit `d1db721` sebagai dasar perubahan sebelum peninjauan.
+
+- [WORK-KONSOLIDASI-REGULASI-STANDAR-IPP.md](../../instalasi-listrik-dan-penyalur-petir/WORK-KONSOLIDASI-REGULASI-STANDAR-IPP.md) menyatukan status PER.02/MEN/1989, Permenaker 31/2015, 11/2026, 15/2026, UU 1/1970, serta IEC 62305 dan IEC 62561.
+- Dokumen menetapkan hierarki sumber untuk checklist dan register gap prioritas tinggi: naskah konsolidasi, status Pasal 50–54, adopsi SNI atas IEC 62305, klausul IEC 62305-2/3/4, metode dan acceptance criteria, serta data desain lapangan.
+- Keputusan sementara menolak penggunaan otomatis 5 ohm, interval 2 tahun, metode cakupan, separation distance, dan angka material historis sebagai kriteria lulus/gagal tanpa sumber terverifikasi.
+- Ini bukan legal opinion, penetapan standar wajib, atau acceptance criteria. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
