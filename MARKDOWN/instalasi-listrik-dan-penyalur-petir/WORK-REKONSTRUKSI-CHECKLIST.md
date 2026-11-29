@@ -124,7 +124,7 @@ Hal tersebut harus disusun dalam checklist final atau metode kerja berdasarkan r
 
 - [x] Membuat peta rekonstruksi dan struktur checklist.
 - [ ] Menginventarisasi sumber internal CMJ.
-- [ ] Verifikasi referensi regulasi dan standar.
+- [x] Verifikasi awal status regulasi dan peta kandidat standar (klausul teknis masih perlu review).
 - [ ] Rekonstruksi checklist instalasi listrik (paket A).
 - [ ] Rekonstruksi checklist penyalur petir (paket B).
 - [ ] Review teknis item, metode dan kriteria.
@@ -137,3 +137,8 @@ Hal tersebut harus disusun dalam checklist final atau metode kerja berdasarkan r
 |---|---|
 | 29 November 2026 | Rekonstruksi checklist dipisahkan dari SOP. Dokumen ini hanya peta sumber dan kerangka kerja; belum merupakan formulir operasional. |
 
+
+
+## 11. Hasil verifikasi referensi awal
+
+Hasil dan matriks keterlacakan disimpan terpisah pada `WORK-VERIFIKASI-REFERENSI-REGULASI-STANDAR.md`. Verifikasi awal mengonfirmasi status JDIH untuk Permenaker 12/2015, PER.02/MEN/1989 dan perubahan Permenaker 31/2015; mapping klausul teknis PUIL/SNI/IEC belum dianggap selesai. Checklist tetap draft dan tidak boleh menetapkan angka kriteria generik tanpa basis.
