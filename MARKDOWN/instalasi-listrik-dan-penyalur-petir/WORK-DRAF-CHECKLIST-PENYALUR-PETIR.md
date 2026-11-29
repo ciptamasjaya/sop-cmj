@@ -2,6 +2,19 @@
 
 > **Status: DRAFT KERJA — belum disahkan.** Kriteria, metode pengukuran dan basis teknis harus diverifikasi sesuai desain, standar, kondisi instalasi dan lingkup. Bukan formulir operasional terkendali.
 
+## Panduan klasifikasi pemeriksaan (hasil tahap 10/13)
+
+Setiap item harus dijalankan menggunakan jenis pemeriksaan yang sesuai. Kategori metode merupakan petunjuk awal dan dapat dikombinasikan:
+
+- **V — Visual:** observasi langsung kondisi yang dapat diakses; foto/lokasi menjadi bukti.
+- **D — Dokumen/desain:** review gambar, spesifikasi, perhitungan, riwayat, identitas atau dokumen.
+- **M — Pengukuran:** parameter, titik, metode, instrumen, kondisi dan kriteria penerimaan harus ditetapkan.
+- **F — Uji fungsi:** pengujian dengan rencana, pengamanan, metode dan kriteria yang disetujui.
+- **E — Evaluasi:** analisis desain, risiko, konfigurasi atau data; bukan semata observasi.
+- **R — Rekaman:** dokumentasi bukti, hasil, temuan dan keputusan.
+
+**Aturan:** label metode bukan berarti pengujian wajib dilakukan di setiap lokasi. Pemeriksa menetapkan applicability, metode, keselamatan, kriteria dan keterbatasan berdasarkan lingkup serta sumber terverifikasi. Jangan menandai “sesuai” tanpa dasar yang dapat ditelusuri. Jika kriteria belum tersedia, catat *basis pending*, bukan lulus/gagal.
+
 ## B.1 Administrasi, desain dan identifikasi
 
 | ID | Item | Metode/bukti | Status/catatan |
