@@ -67,6 +67,7 @@ Peraturan atau standar hanya menjadi kriteria checklist apabila kesesuaian ruang
 - A7. Pembumian, PE dan bonding
 - A8. Pengujian dan pengukuran
 - A9. Temuan, rekomendasi dan tindak lanjut
+- A10. Rekaman pemeriksaan
 
 ### Paket B — Pemeriksaan instalasi penyalur petir
 - B1. Administrasi, desain dan identifikasi sistem
@@ -157,3 +158,8 @@ Checklist draft Paket B tersedia pada `WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md`. M
 ## 14. Audit konsistensi
 
 Temuan struktural/editorial atas Paket A dan B dicatat di `WORK-AUDIT-KONSISTENSI-CHECKLIST.md`. Audit belum memvalidasi klausul teknis atau acceptance criteria.
+
+
+## 15. Audit konsistensi
+
+Audit struktural Paket A dan B dicatat di `WORK-AUDIT-KONSISTENSI-CHECKLIST.md`. Struktur Paket A telah diselaraskan dengan A10 — Rekaman pemeriksaan. Review teknis klausul dan kriteria tetap pending.
