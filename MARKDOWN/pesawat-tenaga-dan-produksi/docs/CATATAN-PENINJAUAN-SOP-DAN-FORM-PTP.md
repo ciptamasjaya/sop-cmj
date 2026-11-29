@@ -195,3 +195,12 @@ Dua branch di-merge ke `main`: `docs/penyempurnaan-checklist-paket-b` (commit `d
 - Kedua branch menambahkan panduan yang tumpang tindih; disatukan menjadi satu "Panduan klasifikasi pemeriksaan" dan satu "Aturan penilaian" agar tidak ada dua skema status yang bertentangan. Header tabel item diseragamkan, dan skema status ditandai sebagai usulan untuk review, belum disahkan CMJ.
 - Struktur ID B1–B11 dipertahankan. Nilai 5 ohm, interval 2 tahun, metode cakupan, separation distance, ukuran/material, dan kriteria SPD tidak ditetapkan; item pengukuran/evaluasi memerlukan sumber dan kriteria sebelum keputusan.
 - Ini penyempurnaan struktural tahap 10/13, bukan penetapan kriteria operasional. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
+
+## 21. Validasi metode ukur dan kriteria penerimaan IPP
+
+Branch `validation/metode-ukur-kriteria-ipp` di-merge ke `main` dengan commit `c5c3c4a` sebagai dasar perubahan sebelum peninjauan.
+
+- [WORK-VALIDASI-METODE-UKUR-KRITERIA-PENERIMAAN-IPP.md](../../instalasi-listrik-dan-penyalur-petir/WORK-VALIDASI-METODE-UKUR-KRITERIA-PENERIMAAN-IPP.md) memuat sembilan gerbang validasi (G1–G9) sebelum pengukuran, tinjauan metode B9 (kontinuitas, pembumian, bonding, SPD, pasca-sambaran), dan register kriteria yang seluruhnya masih **pending**.
+- Tidak ada angka universal yang disahkan: nilai 5 ohm, interval pemeriksaan, batas kontinuitas, tegangan uji, jarak, dan kriteria SPD tidak dipindahkan menjadi pass/fail tanpa applicability, konsolidasi, standar, desain, dan metode terverifikasi.
+- Metode pembumian tidak bersifat universal; fall-of-potential dan clamp-on masing-masing memiliki syarat konfigurasi dan batas. Jika gerbang kritis belum terpenuhi, hasil dicatat sebagai *belum dapat dinilai / basis pending*.
+- Tahap 11/13 belum selesai sampai sumber clause-level, kriteria applicable, dan metode spesifik ditelaah serta disetujui reviewer teknis dan diuji pada konfigurasi nyata. Ini bukan SOP atau prosedur ukur lapangan. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
