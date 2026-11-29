@@ -293,3 +293,84 @@ Klasifikasi ini adalah kerangka internal dan harus disesuaikan dengan ketentuan 
 - Temuan tidak dinyatakan selesai hanya berdasarkan pemberitahuan lisan atau foto jika verifikasi teknis diperlukan.
 - Jika belum selesai, status temuan dan keterbatasan harus tetap tercantum dalam laporan atau rekaman tindak lanjut.
 
+## 11. Pelaporan
+
+Laporan pemeriksaan/pengujian disusun berdasarkan data aktual dan bukti yang dikumpulkan. Laporan sekurang-kurangnya memuat:
+
+1. Nomor laporan, tanggal, lokasi dan identitas penugasan.
+2. Identitas pemilik/pengelola instalasi.
+3. Identifikasi instalasi, panel, sirkuit atau sistem penyalur petir yang diperiksa, sesuai lingkup.
+4. Tujuan, ruang lingkup, batas pemeriksaan dan bagian yang tidak diperiksa.
+5. Referensi peraturan, standar, desain, spesifikasi dan manual yang digunakan.
+6. Dokumen yang ditelaah dan keterbatasan dokumentasi.
+7. Metode pemeriksaan, pengukuran dan pengujian yang dilakukan.
+8. Identitas alat ukur/instrumen, data kalibrasi atau verifikasi yang relevan.
+9. Hasil pemeriksaan visual, data ukur, hasil pengujian, kriteria evaluasi dan status.
+10. Temuan, foto atau bukti, klasifikasi, rekomendasi dan batasan.
+11. Hasil verifikasi tindak lanjut jika tersedia.
+12. Kesimpulan yang terbatas pada ruang lingkup, metode, bukti, kriteria dan kewenangan pemeriksa.
+13. Identitas pemeriksa, penanggung jawab teknis dan pengesahan sesuai sistem CMJ.
+
+Kesimpulan harus menghindari pernyataan menyeluruh yang tidak didukung cakupan pemeriksaan. Ketidakpastian, bagian yang tidak dapat diakses, pengujian yang tidak dilakukan dan keterbatasan evaluasi harus dinyatakan secara jelas.
+
+## 12. Penanganan keadaan darurat
+
+Apabila terjadi sengatan listrik, kebakaran listrik, arc flash, kerusakan instalasi, indikasi sambaran petir, atau keadaan darurat lain:
+- Hentikan kegiatan dan jangan mendekati atau menyentuh korban maupun bagian instalasi yang mungkin masih bertegangan.
+- Panggil bantuan darurat dan personel yang berwenang.
+- Pemutusan sumber energi dilakukan oleh personel berwenang jika dapat dilakukan dengan aman.
+- Pertolongan kepada korban sengatan listrik hanya dilakukan setelah bahaya listrik dikendalikan; lakukan pertolongan pertama/CPR/AED oleh personel terlatih sesuai kondisi dan prosedur darurat.
+- Kendalikan akses ke area dan jangan melakukan pemulihan atau pengoperasian kembali sebelum pemeriksaan keselamatan.
+- Laporkan kejadian kepada pengelola dan penanggung jawab, dokumentasikan serta lakukan investigasi sesuai prosedur.
+- Setelah kejadian, tentukan kebutuhan inspeksi, pengujian, perbaikan dan persetujuan pemulihan.
+
+## 13. Pemeliharaan dan rekomendasi
+
+Pemeliharaan instalasi menjadi tanggung jawab pengelola/pemilik dan dilakukan melalui program yang sesuai kondisi, desain, petunjuk pabrikan, persyaratan dan risiko. Rekomendasi pemeriksaan dapat meliputi:
+- jadwal inspeksi rutin dan pemeriksaan khusus;
+- pembersihan atau pengendalian kontaminasi, kelembapan dan korosi;
+- perbaikan atau penggantian komponen yang rusak atau tidak sesuai;
+- pembaruan label, diagram, dokumentasi dan identifikasi;
+- pemeriksaan ulang koneksi, proteksi, pembumian, bonding dan komponen IPP;
+- pengujian ulang sesuai kebutuhan dan persyaratan;
+- pengendalian perubahan instalasi dan rekaman pemeliharaan.
+
+Rekomendasi tidak boleh memberikan interval, parameter, metode atau batas penggantian universal tanpa basis teknis. Interval ditetapkan berdasarkan ketentuan, desain, lingkungan, risiko, riwayat, instruksi pabrikan dan hasil pemeriksaan.
+
+## 14. Pengendalian rekaman
+
+Rekaman yang dihasilkan atau dikumpulkan sesuai penugasan meliputi:
+- surat tugas, lingkup pekerjaan dan rencana pemeriksaan;
+- JSA, briefing, izin kerja dan rekaman LOTO jika relevan;
+- dokumen teknis yang ditelaah atau daftar dokumen;
+- checklist pemeriksaan;
+- data pengukuran dan pengujian;
+- identitas instrumen dan sertifikat kalibrasi/verifikasi;
+- foto dan bukti kondisi;
+- laporan pemeriksaan/pengujian;
+- daftar temuan, rekomendasi, bukti perbaikan dan verifikasi;
+- komunikasi terkait temuan penting atau penghentian kerja.
+
+Rekaman disimpan, diidentifikasi, diakses, dilindungi, dipelihara dan dimusnahkan sesuai prosedur kendali dokumen/rekaman CMJ serta ketentuan yang berlaku. Rekaman harus dapat ditelusuri terhadap instalasi, lokasi, tanggal dan penugasan.
+
+## 15. Ketentuan penutup dan pengendalian SOP
+
+SOP ini menjadi kerangka prosedur bagi penugasan pemeriksaan instalasi listrik dan instalasi penyalur petir. Penggunaan SOP harus disertai instruksi kerja, checklist, metode dan kriteria yang relevan dengan instalasi yang ditangani.
+
+Review SOP dilakukan apabila terdapat perubahan regulasi, standar, metode, organisasi, kompetensi, peralatan, kondisi risiko, hasil evaluasi pekerjaan atau kebutuhan perbaikan sistem.
+
+Sebelum diterbitkan sebagai dokumen terkendali, draft harus:
+- diverifikasi referensi dan status regulasi/standar;
+- ditinjau oleh personel teknis yang kompeten;
+- diselaraskan dengan ruang lingkup layanan, kompetensi dan kewenangan CMJ;
+- divalidasi terhadap praktik kerja dan kebutuhan lapangan;
+- disetujui serta diberi status/revisi melalui sistem kendali dokumen.
+
+### Pengesahan
+
+| Dibuat oleh | Disetujui oleh |
+|---|---|
+| **Kuswata Imam Rusdi** | **Teguh Iman Priyadi** |
+| Ahli K3 Instalasi Listrik dan Penyalur Petir | Direktur |
+| Tanggal: 21 Juni 2021 | Tanggal: 21 Juni 2021 |
+
