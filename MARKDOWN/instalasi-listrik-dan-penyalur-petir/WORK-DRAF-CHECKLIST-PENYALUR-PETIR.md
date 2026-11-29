@@ -161,3 +161,30 @@
 ## Referensi matriks keterlacakan
 
 Mapping konseptual ID Paket B, basis verifikasi, bukti minimum dan catatan pengendalian (termasuk B11 rekaman) terdapat di `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md`. Matriks tidak menetapkan kriteria teknis final.
+
+
+## Lembar evaluasi teknis (diisi untuk item yang memerlukan pengukuran, uji fungsi, atau evaluasi desain)
+
+| ID checklist | Applicable (ya/tidak + alasan) | Sumber/klausul dan edisi | Metode/prosedur | Instrumen/data/dokumen | Kriteria penerimaan | Hasil/temuan | Evaluator |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+Gunakan lembar ini sebagai tambahan rekaman atau lampiran laporan bila kolom checklist ringkas tidak cukup. Kriteria harus ditentukan sebelum pengujian/evaluasi; nilai hasil tidak boleh ditafsirkan tanpa metode, kondisi, dan basis.
+
+## Pengendalian keputusan dan status
+
+- **Sesuai:** bukti memenuhi kriteria yang telah ditetapkan dan sumbernya dapat ditelusuri.
+- **Tidak sesuai:** bukti menunjukkan kriteria yang terverifikasi tidak terpenuhi.
+- **Tidak dapat diverifikasi:** akses, kondisi, metode atau bukti tidak memadai.
+- **Tidak berlaku:** item di luar lingkup, dengan alasan terdokumentasi.
+- **Basis pending:** sumber/kriteria belum dikunci; bukan status kelulusan.
+
+Status di atas merupakan usulan definisi untuk review dan belum merupakan skema penilaian yang disahkan CMJ.
+
+## Catatan hasil tahap 10/13
+
+- Struktur dan ID B1–B11 dipertahankan.
+- Metode pemeriksaan diklasifikasikan sebagai visual, dokumen/desain, pengukuran, uji fungsi, evaluasi dan rekaman.
+- Item pengukuran/evaluasi dipisahkan dari pemeriksaan visual dan memerlukan sumber serta kriteria sebelum keputusan.
+- Nilai tahanan bumi 5 ohm, interval 2 tahun, metode cakupan, separation distance, ukuran/material, dan kriteria SPD **tidak** diisi atau ditetapkan dalam tahap ini.
+- Dokumen ini tetap draf kerja. Tidak menggantikan regulasi, standar, desain, SOP keselamatan atau kewenangan pemeriksa.
