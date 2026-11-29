@@ -106,3 +106,92 @@ Rencana kerja menetapkan titik pemeriksaan, metode, basis evaluasi, personel, ko
 - Tetapkan kontrol, batas area, komunikasi, peran dan kondisi penghentian.
 - APD ditentukan berdasarkan risiko dan pekerjaan, bukan semata-mata daftar generik.
 
+## 7. Pengamanan pekerjaan dan pengendalian energi
+
+### 7.1 Prinsip kerja aman
+Pemeriksaan dan pekerjaan instalasi listrik sedapat mungkin dilakukan dalam kondisi tidak bertegangan. Pekerjaan bertegangan hanya dapat dilakukan apabila dibenarkan oleh ketentuan, dinilai perlu, direncanakan secara khusus, dan dilaksanakan oleh personel berwenang/kompeten dengan metode, perlengkapan, APD dan kontrol yang sesuai. SOP ini tidak menjadi dasar untuk melakukan pekerjaan bertegangan.
+
+### 7.2 Isolasi, LOTO dan verifikasi
+- Identifikasi semua sumber energi dan kemungkinan suplai balik, termasuk generator, UPS, baterai, PV, kapasitor, induksi dan sumber lain yang relevan.
+- Koordinasikan pemutusan dengan pihak pengelola dan petugas berwenang.
+- Isolasi sumber, kunci dan beri label sesuai prosedur LOTO lokasi.
+- Tangani energi tersimpan dan lakukan waktu tunggu yang ditentukan oleh peralatan.
+- Verifikasi kondisi bebas tegangan dengan alat yang sesuai dan prosedur verifikasi yang aman, termasuk pemeriksaan alat sebelum dan sesudah verifikasi (prove-test-prove) jika relevan.
+- Jangan menyentuh atau menganggap penghantar aman hanya berdasarkan indikator, posisi switch, atau informasi lisan.
+- Pengamanan dan pemulihan energi hanya dilakukan oleh personel berwenang melalui prosedur yang telah disepakati.
+
+### 7.3 Pengamanan lokasi
+- Pasang pembatas, rambu dan kontrol akses.
+- Hindari kontak dengan bagian konduktif yang berpotensi bertegangan.
+- Kendalikan risiko jatuh, akses ke panel, ruang terbatas, cuaca, dan pekerjaan simultan.
+- Pada pemeriksaan penyalur petir di area terbuka atau ketinggian, hentikan pekerjaan saat kondisi cuaca menimbulkan risiko petir, angin atau bahaya lain; gunakan sistem akses dan proteksi jatuh yang sesuai.
+- Pastikan prosedur tanggap darurat, komunikasi dan pertolongan tersedia.
+
+### 7.4 Penghentian pekerjaan
+Pekerjaan dihentikan apabila isolasi tidak terjamin, identifikasi sumber energi tidak lengkap, alat atau APD tidak memadai, cuaca membahayakan, kondisi instalasi berisiko, akses tidak aman, metode tidak sesuai atau terjadi perubahan kondisi yang tidak dinilai. Amankan lokasi, komunikasikan dan lakukan penilaian ulang sebelum melanjutkan.
+
+## 8. Pemeriksaan instalasi listrik
+
+Pemeriksaan dilakukan secara sistematis berdasarkan desain, peraturan, standar, jenis instalasi dan kondisi lokasi. Pemeriksaan visual tidak menggantikan pengujian yang diwajibkan atau diperlukan untuk memastikan karakteristik keselamatan.
+
+### 8.1 Pemeriksaan dokumen dan identifikasi
+- Cocokkan panel, sirkuit, peralatan dan instalasi terhadap diagram satu garis, label, data dan kondisi aktual.
+- Periksa kesesuaian perubahan instalasi terhadap dokumentasi.
+- Catat sistem suplai, karakteristik instalasi dan batas pemeriksaan yang dapat dipastikan.
+- Identifikasi sirkuit yang tidak dapat ditelusuri, label tidak jelas atau dokumentasi yang tidak cocok.
+
+### 8.2 Panel dan perangkat proteksi
+Periksa kondisi panel dan komponen, sesuai relevansi:
+- kondisi enclosure, pintu, penutup, gasket, ventilasi dan akses;
+- tanda bahaya, label panel, identifikasi sirkuit dan diagram;
+- indikasi kerusakan, korosi, kontaminasi, kelembapan, panas, perubahan warna atau bau terbakar;
+- kondisi koneksi, terminasi, penghantar dan busbar yang dapat diperiksa dengan aman;
+- kesesuaian, kondisi dan identifikasi pemutus, fuse, RCD/ELCB, relay dan perangkat proteksi;
+- akses, ruang kerja, penghalang, penutup bagian aktif serta potensi kontak langsung;
+- kesesuaian rating dan koordinasi proteksi terhadap basis desain bila dapat diverifikasi;
+- kondisi perangkat interlock dan mekanisme operasi, bila pemeriksaan tersebut termasuk lingkup.
+
+Pemeriksaan internal panel dilakukan setelah pengamanan energi yang memadai. Tidak membuka penutup atau melakukan pengukuran pada bagian aktif tanpa metode kerja dan kontrol yang sesuai.
+
+### 8.3 Kabel dan penghantar
+- Periksa rute, penyangga, conduit, tray, duct, gland dan proteksi mekanis.
+- Periksa isolasi, kerusakan, abrasi, retak, paparan panas, korosi, kelembapan, kontaminasi dan tanda gangguan.
+- Periksa sambungan, terminasi, lug, gland, strain relief dan penutup sesuai akses aman.
+- Periksa kondisi kabel yang melewati area berbahaya, jalur lalu lintas, area panas, basah atau potensi kerusakan mekanis.
+- Periksa penandaan, identifikasi, pemisahan dan penataan penghantar sesuai desain serta ketentuan.
+- Catat indikasi kelebihan beban, pemanasan, sambungan longgar atau ketidakcocokan instalasi untuk evaluasi teknis.
+
+### 8.4 Stopkontak, sakelar dan peralatan listrik
+- Periksa kondisi fisik, penutup, pemasangan, akses, label, kerusakan dan indikasi panas.
+- Periksa kesesuaian penggunaan dengan lingkungan (basah, berdebu, korosif, outdoor atau area khusus).
+- Periksa proteksi, polaritas dan karakteristik yang relevan melalui metode pengujian sesuai standar.
+- Periksa kabel fleksibel, plug, koneksi dan peralatan yang dapat diperiksa tanpa membahayakan.
+- Catat kondisi improvisasi, sambungan sementara, kabel ekstensi yang tidak sesuai atau potensi overload.
+
+### 8.5 Motor, mesin dan peralatan tetap
+- Periksa kondisi motor, enclosure, terminal, koneksi, ventilasi dan proteksi.
+- Periksa perangkat isolasi lokal, emergency stop dan kontrol yang relevan.
+- Periksa sistem pembumian dan bonding sesuai desain.
+- Evaluasi kondisi dan pengujian khusus sesuai jenis motor/peralatan, standar dan kebutuhan lingkup.
+- Pemeriksaan ini tidak menggantikan inspeksi mekanis atau prosedur keselamatan mesin lainnya.
+
+### 8.6 Sistem pembumian dan bonding instalasi listrik
+- Identifikasi sistem pembumian, penghantar PE, bonding dan titik pembumian sesuai diagram.
+- Periksa kontinuitas visual, kondisi koneksi, korosi, kerusakan mekanis, kelonggaran dan identifikasi.
+- Periksa kesesuaian koneksi terhadap desain dan fungsi proteksi.
+- Pengukuran kontinuitas, impedansi loop, resistansi pembumian atau parameter lainnya dilakukan jika diperlukan dan ditentukan dalam rencana, menggunakan metode dan instrumen yang sesuai.
+- Nilai ukur harus dievaluasi terhadap persyaratan desain, proteksi, sistem dan standar yang relevan; tidak menggunakan satu nilai universal sebagai kriteria semua instalasi.
+- Catat metode, titik pengukuran, kondisi, instrumen, data aktual dan kriteria evaluasi.
+
+### 8.7 Pengujian instalasi listrik
+Pengujian dipilih sesuai lingkup, kondisi instalasi, standar dan risiko. Pengujian dapat mencakup:
+- kontinuitas penghantar proteksi dan bonding;
+- resistansi isolasi, dengan memperhatikan isolasi peralatan sensitif, elektronik, SPD dan komponen yang dapat terdampak;
+- verifikasi polaritas dan identifikasi sirkuit;
+- verifikasi fungsi perangkat proteksi dan RCD menggunakan metode yang sesuai;
+- pengukuran impedansi loop atau parameter sistem proteksi apabila relevan;
+- pengukuran resistansi pembumian sesuai metode dan tujuan;
+- pengujian fungsi kontrol, interlock dan perangkat keselamatan yang termasuk lingkup.
+
+Sebelum pengujian, tentukan metode, batas/parameter, alat ukur, kondisi instalasi dan kriteria penerimaan. Pengujian tidak boleh merusak peralatan atau menimbulkan bahaya; jika suatu pengujian tidak dapat dilakukan, catat alasan, keterbatasan dan dampaknya terhadap kesimpulan.
+
