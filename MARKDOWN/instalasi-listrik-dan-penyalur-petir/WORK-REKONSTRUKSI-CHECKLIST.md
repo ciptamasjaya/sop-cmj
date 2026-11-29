@@ -152,3 +152,8 @@ Mapping konseptual per ID item Checklist Instalasi Listrik dicatat pada `WORK-MA
 ## 13. Paket B — mapping keterlacakan
 
 Checklist draft Paket B tersedia pada `WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md`. Mapping keterlacakan konseptual per kelompok ID, bukti dan referensi kandidat disimpan di `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md`. Klausul spesifik dan acceptance criteria tetap perlu diverifikasi terhadap sumber lengkap.
+
+
+## 14. Audit konsistensi
+
+Temuan struktural/editorial atas Paket A dan B dicatat di `WORK-AUDIT-KONSISTENSI-CHECKLIST.md`. Audit belum memvalidasi klausul teknis atau acceptance criteria.
