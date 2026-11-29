@@ -124,3 +124,11 @@ Branch `forms/ptp-checklist-penggerak-mula-batch-5` di-merge ke `main` dengan co
 ## 12. Daftar gate pengesahan
 
 Tujuh gate yang masih kurang sebelum status dapat diubah menjadi berlaku dicatat terpisah di [GATE-PENGESAHAN-PTP.md](GATE-PENGESAHAN-PTP.md): verifikasi sumber visual, legal review, SME review, dokumen pendukung, validasi lapangan, document control, dan approval formal. Seluruh gate berstatus belum terpenuhi pada `3dae23e`; peninjauan struktural dan label "telah ditinjau" tidak menggantikan gate tersebut.
+
+## 13. Pemeriksaan remote: SOP dan checklist listrik/penyalur petir
+
+- Branch `docs/sop-instalasi-listrik-penyalur-petir` dan `docs/rekonstruksi-checklist-listrik-penyalur-petir` memiliki commit unik dan di-merge ke `main`. Branch `forms/ptp-checklist-signature-doc-0098` identik dengan `main` pada `c33ac6a`, sehingga dihapus tanpa merge.
+- Naskah SOP gabungan instalasi listrik dan penyalur petir dipindahkan dari folder `SOP/` yang diabaikan git ke `../../instalasi-listrik-dan-penyalur-petir/sop/SOP-INSTALASI-LISTRIK-DAN-PENYALUR-PETIR.md`. Perapian tidak mengubah isi naskah.
+- SOP dan lima dokumen kerja listrik/penyalur petir tetap berstatus draf rekonstruksi, belum ditinjau dan belum disahkan. Identitas `04.SOP-CMJ.I.2020`, 21 Juni 2021, revisi 00 serta pilihan satu SOP gabungan harus dikonfirmasi document control.
+- Gate listrik/penyalur petir terpisah dari tujuh gate PTP di atas: verifikasi naskah resmi Permenaker 12/2015 jo. 33/2015, PER.02/MEN/1989 jo. 31/2015, edisi PUIL/SNI/IEC, review teknis per paket, validasi lapangan, document control, dan approval formal.
+- Tidak ada label.status PTP yang diubah oleh merge ini; kelima SOP, sembilan template, dan 19 checklist PTP tetap "telah ditinjau, belum disetujui dan belum berlaku".

@@ -19,6 +19,17 @@ Konversi teks dari PDF di folder `SOP/`, dikelompokkan per bidang. Tiap file has
 - Transmisi Tenaga Mekanik — [SOP Riksa Uji Transmisi Tenaga Mekanik](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TRANSMISI-TENAGA-MEKANIK.md) (**telah ditinjau; belum disahkan; berada di bawah SOP payung**).
 - Tanur (Furnace) — [SOP Riksa Uji Tanur (Furnace)](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-TANUR-FURNACE.md) (**telah ditinjau; belum disahkan; berada di bawah SOP payung**).
 - Penggerak Mula — [SOP Riksa Uji Penggerak Mula](pesawat-tenaga-dan-produksi/sop/SOP-RIKSA-UJI-PENGGERAK-MULA.md) (**telah ditinjau; belum disahkan; berada di bawah SOP payung**).
+- Instalasi Listrik dan Penyalur Petir — [SOP Instalasi Listrik dan Penyalur Petir](instalasi-listrik-dan-penyalur-petir/sop/SOP-INSTALASI-LISTRIK-DAN-PENYALUR-PETIR.md) (**draf rekonstruksi; belum ditinjau dan belum disahkan**). Identitas `04.SOP-CMJ.I.2020`, 21 Juni 2021, revisi 00 mengikuti naskah sumber dan masih perlu dikonfirmasi document control.
+
+## Dokumen kerja instalasi listrik dan penyalur petir
+
+Artefak rekonstruksi berikut bukan SOP dan bukan formulir operasional; seluruhnya masih berstatus draf kerja serta memerlukan verifikasi referensi, review teknis, validasi, dan pengesahan:
+
+- [WORK — Rekonstruksi checklist](instalasi-listrik-dan-penyalur-petir/WORK-REKONSTRUKSI-CHECKLIST.md)
+- [Draf checklist instalasi listrik (Paket A)](instalasi-listrik-dan-penyalur-petir/WORK-DRAF-CHECKLIST-INSTALASI-LISTRIK.md)
+- [Draf checklist penyalur petir (Paket B)](instalasi-listrik-dan-penyalur-petir/WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md)
+- [Matriks keterlacakan checklist instalasi listrik](instalasi-listrik-dan-penyalur-petir/WORK-MATRIKS-KETERLACAKAN-CHECKLIST-INSTALASI-LISTRIK.md)
+- [Verifikasi referensi regulasi dan standar](instalasi-listrik-dan-penyalur-petir/WORK-VERIFIKASI-REFERENSI-REGULASI-STANDAR.md)
 
 ## Formulir perencanaan PTP
 

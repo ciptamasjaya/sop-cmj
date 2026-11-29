@@ -1,0 +1,158 @@
+# DRAF REKONSTRUKSI — Checklist Instalasi Penyalur Petir (Paket B)
+
+> **Status: DRAFT KERJA — belum disahkan.** Kriteria, metode pengukuran dan basis teknis harus diverifikasi sesuai desain, standar, kondisi instalasi dan lingkup. Bukan formulir operasional terkendali.
+
+## B.1 Administrasi, desain dan identifikasi
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B1-01 | Identitas lokasi, bangunan dan pemilik/pengelola tercatat | Dokumen | |
+| B1-02 | Lingkup, batas pemeriksaan dan sistem yang diperiksa teridentifikasi | Dokumen | |
+| B1-03 | Gambar/desain IPP dan dokumentasi teknis ditelaah | Dokumen | |
+| B1-04 | Jenis/configuration sistem IPP diidentifikasi berdasarkan dokumen | Dokumen/visual | |
+| B1-05 | Riwayat inspeksi, pengujian, pemeliharaan dan perbaikan ditelaah | Dokumen | |
+| B1-06 | Modifikasi bangunan, atap, struktur, utilitas atau sistem proteksi diketahui | Dokumen/wawancara | |
+| B1-07 | Basis regulasi, standar, desain dan kriteria evaluasi ditentukan | Dokumen | |
+| B1-08 | Bagian tidak terakses, batas dan keterbatasan pemeriksaan dicatat | Rekaman | |
+
+## B.2 Keselamatan, akses dan kondisi kerja
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B2-01 | Penugasan, izin dan koordinasi lokasi tersedia | Dokumen | |
+| B2-02 | JSA mencakup akses ketinggian, cuaca, bahaya petir dan pekerjaan simultan | Dokumen/briefing | |
+| B2-03 | Kompetensi dan kewenangan personel sesuai pekerjaan | Dokumen | |
+| B2-04 | Alat, APD dan sistem akses sesuai risiko | Verifikasi | |
+| B2-05 | Proteksi jatuh, pembatas, rambu dan pengendalian akses diterapkan | Visual | |
+| B2-06 | Kondisi cuaca dinilai; pekerjaan dihentikan jika kondisi berbahaya | Observasi/rekaman | |
+| B2-07 | Prosedur komunikasi dan tanggap darurat tersedia | Briefing | |
+| B2-08 | Risiko listrik/induksi, area terbuka dan kontak dengan sistem ditinjau | JSA | |
+
+## B.3 Terminasi udara
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B3-01 | Terminasi udara dan konfigurasi dibandingkan dengan desain | Dokumen/visual | |
+| B3-02 | Lokasi, jumlah dan posisi komponen teridentifikasi | Visual/dokumen | |
+| B3-03 | Kondisi fisik terminasi diperiksa dari kerusakan/deformasi | Visual | |
+| B3-04 | Korosi, kelonggaran, kehilangan komponen atau kerusakan dicatat | Visual | |
+| B3-05 | Penyangga, braket dan koneksi diperiksa | Visual | |
+| B3-06 | Sambungan ke konduktor penyalur diperiksa | Visual, aman | |
+| B3-07 | Perubahan atap, struktur atau objek yang berpotensi memengaruhi proteksi ditinjau | Visual/dokumen | |
+| B3-08 | Kecukupan desain/area proteksi tidak disimpulkan hanya dari visual; evaluasi desain bila diperlukan | Dokumen/evaluasi | |
+
+## B.4 Konduktor penyalur dan rute
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B4-01 | Rute konduktor dibandingkan dengan gambar/desain | Visual/dokumen | |
+| B4-02 | Kondisi fisik konduktor diperiksa | Visual | |
+| B4-03 | Kerusakan, deformasi, korosi, kehilangan material atau perubahan dicatat | Visual | |
+| B4-04 | Penyangga, klem dan pengikat diperiksa | Visual | |
+| B4-05 | Koneksi, titik sambung dan jalur penyalur diperiksa | Visual, aman | |
+| B4-06 | Proteksi mekanis dan kondisi rute dinilai | Visual | |
+| B4-07 | Jarak pemisahan/relasi terhadap instalasi lain ditinjau terhadap desain dan basis teknis | Dokumen/visual | |
+| B4-08 | Jalur tertutup, tersembunyi atau tidak terakses dicatat | Rekaman | |
+
+## B.5 Konektor, sambungan dan komponen
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B5-01 | Sambungan antar komponen IPP teridentifikasi | Visual | |
+| B5-02 | Klem, lug, konektor dan sambungan mekanis diperiksa | Visual, aman | |
+| B5-03 | Korosi, retak, kelonggaran, kerusakan atau indikasi koneksi buruk dicatat | Visual | |
+| B5-04 | Kompatibilitas material dan potensi korosi galvanik ditinjau bila relevan | Visual/dokumen | |
+| B5-05 | Pengencangan atau tindakan pada sambungan mengikuti metode dan basis yang sesuai | Dokumen/rekaman | |
+| B5-06 | Komponen atau sambungan yang tidak dapat diperiksa dicatat | Rekaman | |
+
+## B.6 Pembumian dan titik uji
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B6-01 | Konfigurasi pembumian dan elektroda diidentifikasi dari desain/aktual | Dokumen/visual | |
+| B6-02 | Titik uji dan sambungan dapat diidentifikasi | Visual | |
+| B6-03 | Kondisi terminal, konektor dan penghantar pembumian diperiksa | Visual | |
+| B6-04 | Korosi, kerusakan, kelonggaran atau gangguan dicatat | Visual | |
+| B6-05 | Proteksi mekanis dan akses ke titik uji dinilai | Visual | |
+| B6-06 | Perubahan tanah, permukaan, konstruksi atau kondisi sekitar yang relevan dicatat | Visual/dokumen | |
+| B6-07 | Metode pengukuran ditentukan berdasarkan konfigurasi, tujuan dan standar | Dokumen/metode | |
+| B6-08 | Data ukur, titik, kondisi, instrumen, kriteria dan keterbatasan dicatat | Pengujian/rekaman | |
+| B6-09 | Evaluasi tidak hanya didasarkan pada satu nilai resistansi; keseluruhan sistem dan kriteria ditinjau | Evaluasi | |
+
+## B.7 Bonding dan integrasi sistem
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B7-01 | Bonding yang relevan teridentifikasi sesuai desain | Dokumen/visual | |
+| B7-02 | Kondisi koneksi bonding diperiksa | Visual | |
+| B7-03 | Korosi, kerusakan, kelonggaran atau perubahan dicatat | Visual | |
+| B7-04 | Integrasi dengan pembumian dan instalasi listrik ditinjau | Dokumen/visual | |
+| B7-05 | Potensi beda potensial dan jalur konduktif ditinjau terhadap basis teknis | Evaluasi | |
+| B7-06 | Kontinuitas/parameter bonding diukur jika diperlukan dan metode sesuai | Pengujian | |
+
+## B.8 SPD dan koordinasi proteksi (bila relevan)
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B8-01 | Keberadaan, jenis dan lokasi SPD diidentifikasi | Visual/dokumen | |
+| B8-02 | Identifikasi, status indikator dan kondisi SPD diperiksa | Visual | |
+| B8-03 | Koneksi, proteksi dan penataan SPD diperiksa sesuai basis | Visual/dokumen | |
+| B8-04 | Koordinasi SPD dengan sistem dan desain ditinjau | Dokumen | |
+| B8-05 | Evaluasi/pengujian mengikuti manual pabrikan dan metode sesuai | Dokumen/pengujian | |
+| B8-06 | Kondisi SPD yang tidak dapat diverifikasi dicatat | Rekaman | |
+
+## B.9 Pengukuran, pengujian dan pasca-sambaran
+
+| ID | Pengujian/parameter | Metode/standar dan kriteria (setelah verifikasi) | Data aktual | Status/catatan |
+|---|---|---|---|---|
+| B9-01 | Kontinuitas jalur konduktor/komponen | | | |
+| B9-02 | Parameter pembumian dengan metode yang sesuai sistem | | | |
+| B9-03 | Pengujian bonding sesuai kebutuhan | | | |
+| B9-04 | Evaluasi/pengujian SPD jika diperlukan | | | |
+| B9-05 | Pemeriksaan pasca-sambaran atau kerusakan | | | |
+| B9-06 | Parameter lain berdasarkan desain, standar dan lingkup | | | |
+
+### Pemeriksaan pasca-sambaran
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B9-07 | Informasi kejadian, waktu dan lokasi terdokumentasi | Dokumen/wawancara | |
+| B9-08 | Kerusakan, tanda panas, deformasi, komponen hilang dan sambungan diperiksa | Visual | |
+| B9-09 | Sistem, peralatan atau komponen terdampak diidentifikasi | Visual/dokumen | |
+| B9-10 | Pengujian dan verifikasi tambahan ditetapkan sesuai risiko | Evaluasi/metode | |
+| B9-11 | Rekomendasi pengamanan, perbaikan dan pemulihan disampaikan | Laporan | |
+
+## B.10 Temuan dan tindak lanjut
+
+| ID | Item | Metode/bukti | Status/catatan |
+|---|---|---|---|
+| B10-01 | Temuan diidentifikasi berdasarkan lokasi/komponen | Rekaman | |
+| B10-02 | Bukti foto, data dan referensi dicatat | Rekaman | |
+| B10-03 | Kriteria dan basis ketidaksesuaian dapat ditelusuri | Evaluasi | |
+| B10-04 | Risiko dan urgensi tindakan dinilai | Evaluasi teknis | |
+| B10-05 | Rekomendasi serta keterbatasan dijelaskan | Laporan | |
+| B10-06 | Temuan penting dikomunikasikan | Rekaman | |
+| B10-07 | Tindak lanjut, pelaksana dan status dicatat | Rekaman | |
+| B10-08 | Verifikasi penutupan dilakukan sesuai kebutuhan | Rekaman verifikasi | |
+
+## B.11 Rekaman pemeriksaan
+
+| Rekaman | Tersedia/identifikasi |
+|---|---|
+| Identitas lokasi, penugasan dan lingkup | |
+| Desain dan dokumen IPP | |
+| JSA, izin, briefing, akses dan pengamanan | |
+| Checklist lengkap | |
+| Data pengukuran/pengujian | |
+| Identitas alat dan kalibrasi/verifikasi | |
+| Foto dan bukti | |
+| Temuan, rekomendasi dan keterbatasan | |
+| Tindak lanjut dan verifikasi | |
+| Laporan final | |
+
+## Catatan review
+
+- Checklist ini belum menetapkan kriteria final untuk laik/tidak laik.
+- Kriteria, metode, interval dan nilai harus ditelusuri ke referensi yang diverifikasi.
+- Kecukupan desain IPP tidak dapat disimpulkan hanya melalui pemeriksaan visual.
+- Checklist final memerlukan review ahli, validasi, kode dokumen, revisi dan pengesahan.
