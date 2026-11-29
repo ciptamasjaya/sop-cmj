@@ -141,3 +141,12 @@ Branch `docs/matriks-penyalur-petir-paket-b` di-merge ke `main` dengan commit `1
 - Draf checklist Paket B dan catatan rekonstruksi kini saling terhubung dengan matriks tersebut; status item "Rekonstruksi checklist penyalur petir (paket B)" ditandai selesai sebagai kerangka, bukan sebagai kriteria teknis final.
 - Matriks tidak menetapkan nilai pembumian, jarak pemisahan, jumlah terminasi udara, interval inspeksi, atau kriteria kontinuitas. Klausul PER.02/MEN/1989 jo. Permenaker 31/2015, PUIL/SNI, dan IEC 62305 masih harus diverifikasi dari sumber resmi.
 - Status tetap draf kerja, belum ditinjau dan belum disahkan; dokumen ini bukan formulir operasional dan tidak mengubah status SOP maupun form PTP.
+
+## 15. Audit konsistensi checklist listrik/penyalur petir
+
+Branch `docs/audit-konsistensi-checklist-listrik-petir` di-merge ke `main` dengan commit `47a4c7f` sebagai dasar perubahan sebelum peninjauan.
+
+- [WORK-AUDIT-KONSISTENSI-CHECKLIST.md](../../instalasi-listrik-dan-penyalur-petir/WORK-AUDIT-KONSISTENSI-CHECKLIST.md) mencatat tujuh temuan struktural/editorial (AUD-01–AUD-07) atas paket A dan B.
+- Perbaikan langsung: cakupan matriks Paket B diselaraskan menjadi B1–B11 termasuk rekaman, frasa "Jenis/configuration" diperbaiki, dan struktur Paket A ditambah A10 — Rekaman pemeriksaan.
+- Duplikasi bagian "Audit konsistensi" pada catatan rekonstruksi disatukan menjadi satu bagian 14.
+- Audit bersifat struktural/editorial. Klausul PUIL/SNI/IEC dan acceptance criteria teknis masih pending, sehingga status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.

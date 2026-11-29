@@ -31,6 +31,7 @@ Artefak rekonstruksi berikut bukan SOP dan bukan formulir operasional; seluruhny
 - [Matriks keterlacakan checklist instalasi listrik](instalasi-listrik-dan-penyalur-petir/WORK-MATRIKS-KETERLACAKAN-CHECKLIST-INSTALASI-LISTRIK.md)
 - [Matriks keterlacakan checklist penyalur petir (Paket B)](instalasi-listrik-dan-penyalur-petir/WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md)
 - [Verifikasi referensi regulasi dan standar](instalasi-listrik-dan-penyalur-petir/WORK-VERIFIKASI-REFERENSI-REGULASI-STANDAR.md)
+- [Audit konsistensi checklist](instalasi-listrik-dan-penyalur-petir/WORK-AUDIT-KONSISTENSI-CHECKLIST.md) — temuan struktural/editorial; belum memvalidasi klausul teknis atau kriteria penerimaan.
 
 ## Formulir perencanaan PTP
 

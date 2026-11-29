@@ -67,6 +67,7 @@ Peraturan atau standar hanya menjadi kriteria checklist apabila kesesuaian ruang
 - A7. Pembumian, PE dan bonding
 - A8. Pengujian dan pengukuran
 - A9. Temuan, rekomendasi dan tindak lanjut
+- A10. Rekaman pemeriksaan
 
 ### Paket B — Pemeriksaan instalasi penyalur petir
 - B1. Administrasi, desain dan identifikasi sistem
@@ -152,3 +153,8 @@ Mapping konseptual per ID item Checklist Instalasi Listrik dicatat pada `WORK-MA
 ## 13. Paket B — mapping keterlacakan
 
 Checklist draft Paket B tersedia pada `WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md`. Mapping keterlacakan konseptual per kelompok ID, bukti dan referensi kandidat disimpan di `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md`. Klausul spesifik dan acceptance criteria tetap perlu diverifikasi terhadap sumber lengkap.
+
+
+## 14. Audit konsistensi
+
+Temuan struktural/editorial atas Paket A dan B dicatat di `WORK-AUDIT-KONSISTENSI-CHECKLIST.md`. Struktur Paket A telah diselaraskan dengan A10 — Rekaman pemeriksaan, dan cakupan matriks Paket B mencakup B11 — Rekaman. Audit ini belum memvalidasi klausul teknis maupun acceptance criteria; review teknis tetap pending.

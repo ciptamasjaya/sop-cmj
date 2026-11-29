@@ -3,7 +3,7 @@
 > Status: matriks kerja; bukan kriteria penerimaan final. Mapping harus diselaraskan dengan salinan standar/regulasi resmi, desain, kondisi instalasi dan kompetensi pemeriksa sebelum checklist menjadi dokumen terkendali.
 
 ## Tujuan dan aturan
-Matriks ini menghubungkan ID checklist Paket B (B1–B10) dengan basis verifikasi, bukti dan isu yang perlu dikonfirmasi. Tidak menetapkan angka universal pembumian, jarak pemisahan, jumlah terminasi udara, interval inspeksi, atau kriteria kontinuitas.
+Matriks ini menghubungkan ID checklist Paket B (B1–B11, termasuk kelompok rekaman) dengan basis verifikasi, bukti dan isu yang perlu dikonfirmasi. Tidak menetapkan angka universal pembumian, jarak pemisahan, jumlah terminasi udara, interval inspeksi, atau kriteria kontinuitas.
 
 ## Matriks
 | ID checklist | Pokok verifikasi | Basis yang harus ditelusuri | Bukti minimum | Catatan/kendali |

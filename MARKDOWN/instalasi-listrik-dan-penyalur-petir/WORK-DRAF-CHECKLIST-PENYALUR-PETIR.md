@@ -9,7 +9,7 @@
 | B1-01 | Identitas lokasi, bangunan dan pemilik/pengelola tercatat | Dokumen | |
 | B1-02 | Lingkup, batas pemeriksaan dan sistem yang diperiksa teridentifikasi | Dokumen | |
 | B1-03 | Gambar/desain IPP dan dokumentasi teknis ditelaah | Dokumen | |
-| B1-04 | Jenis/configuration sistem IPP diidentifikasi berdasarkan dokumen | Dokumen/visual | |
+| B1-04 | Jenis/konfigurasi sistem IPP diidentifikasi berdasarkan dokumen | Dokumen/visual | |
 | B1-05 | Riwayat inspeksi, pengujian, pemeliharaan dan perbaikan ditelaah | Dokumen | |
 | B1-06 | Modifikasi bangunan, atap, struktur, utilitas atau sistem proteksi diketahui | Dokumen/wawancara | |
 | B1-07 | Basis regulasi, standar, desain dan kriteria evaluasi ditentukan | Dokumen | |
@@ -160,4 +160,4 @@
 
 ## Referensi matriks keterlacakan
 
-Mapping konseptual ID Paket B, basis verifikasi, bukti minimum dan catatan pengendalian terdapat di `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md`. Matriks tidak menetapkan kriteria teknis final.
+Mapping konseptual ID Paket B, basis verifikasi, bukti minimum dan catatan pengendalian (termasuk B11 rekaman) terdapat di `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md`. Matriks tidak menetapkan kriteria teknis final.
