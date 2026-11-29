@@ -126,7 +126,7 @@ Hal tersebut harus disusun dalam checklist final atau metode kerja berdasarkan r
 - [ ] Menginventarisasi sumber internal CMJ.
 - [x] Verifikasi awal status regulasi dan peta kandidat standar (klausul teknis masih perlu review).
 - [x] Rekonstruksi kerangka checklist instalasi listrik (paket A); mapping keterlacakan konseptual ditambahkan, klausul final pending.
-- [ ] Rekonstruksi checklist penyalur petir (paket B).
+- [x] Rekonstruksi checklist penyalur petir (paket B); matriks keterlacakan konseptual dibuat, klausul dan kriteria teknis final masih pending.
 - [ ] Review teknis item, metode dan kriteria terhadap salinan standar lengkap.
 - [ ] Pisahkan formulir/checklist final dari dokumen kerja rekonstruksi.
 - [ ] Review, validasi dan pengendalian dokumen final.
@@ -147,3 +147,8 @@ Hasil dan matriks keterlacakan disimpan terpisah pada `WORK-VERIFIKASI-REFERENSI
 ## 12. Paket A — mapping keterlacakan
 
 Mapping konseptual per ID item Checklist Instalasi Listrik dicatat pada `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-INSTALASI-LISTRIK.md`. Mapping ini memisahkan basis referensi, bukti yang perlu direkam, dan kriteria yang belum boleh diasumsikan. Klausul spesifik dan nilai penerimaan belum final.
+
+
+## 13. Paket B — mapping keterlacakan
+
+Checklist draft Paket B tersedia pada `WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md`. Mapping keterlacakan konseptual per kelompok ID, bukti dan referensi kandidat disimpan di `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md`. Klausul spesifik dan acceptance criteria tetap perlu diverifikasi terhadap sumber lengkap.

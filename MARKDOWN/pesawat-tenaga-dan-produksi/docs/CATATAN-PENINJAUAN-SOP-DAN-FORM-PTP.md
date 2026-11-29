@@ -131,4 +131,13 @@ Tujuh gate yang masih kurang sebelum status dapat diubah menjadi berlaku dicatat
 - Naskah SOP gabungan instalasi listrik dan penyalur petir dipindahkan dari folder `SOP/` yang diabaikan git ke `../../instalasi-listrik-dan-penyalur-petir/sop/SOP-INSTALASI-LISTRIK-DAN-PENYALUR-PETIR.md`. Perapian tidak mengubah isi naskah.
 - SOP dan lima dokumen kerja listrik/penyalur petir tetap berstatus draf rekonstruksi, belum ditinjau dan belum disahkan. Identitas `04.SOP-CMJ.I.2020`, 21 Juni 2021, revisi 00 serta pilihan satu SOP gabungan harus dikonfirmasi document control.
 - Gate listrik/penyalur petir terpisah dari tujuh gate PTP di atas: verifikasi naskah resmi Permenaker 12/2015 jo. 33/2015, PER.02/MEN/1989 jo. 31/2015, edisi PUIL/SNI/IEC, review teknis per paket, validasi lapangan, document control, dan approval formal.
-- Tidak ada label.status PTP yang diubah oleh merge ini; kelima SOP, sembilan template, dan 19 checklist PTP tetap "telah ditinjau, belum disetujui dan belum berlaku".
+- Tidak ada label status PTP yang diubah oleh merge ini; kelima SOP, sembilan template, dan 19 checklist PTP tetap "telah ditinjau, belum disetujui dan belum berlaku".
+
+## 14. Pembaruan matriks keterlacakan Paket B
+
+Branch `docs/matriks-penyalur-petir-paket-b` di-merge ke `main` dengan commit `177bbd9` sebagai dasar perubahan sebelum peninjauan.
+
+- [Matriks keterlacakan checklist penyalur petir](../../instalasi-listrik-dan-penyalur-petir/WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md) memetakan ID B1–B11 ke basis verifikasi, bukti minimum, dan catatan pengendalian.
+- Draf checklist Paket B dan catatan rekonstruksi kini saling terhubung dengan matriks tersebut; status item "Rekonstruksi checklist penyalur petir (paket B)" ditandai selesai sebagai kerangka, bukan sebagai kriteria teknis final.
+- Matriks tidak menetapkan nilai pembumian, jarak pemisahan, jumlah terminasi udara, interval inspeksi, atau kriteria kontinuitas. Klausul PER.02/MEN/1989 jo. Permenaker 31/2015, PUIL/SNI, dan IEC 62305 masih harus diverifikasi dari sumber resmi.
+- Status tetap draf kerja, belum ditinjau dan belum disahkan; dokumen ini bukan formulir operasional dan tidak mengubah status SOP maupun form PTP.
