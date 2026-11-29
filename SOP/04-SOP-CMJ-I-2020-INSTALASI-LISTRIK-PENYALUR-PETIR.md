@@ -195,3 +195,101 @@ Pengujian dipilih sesuai lingkup, kondisi instalasi, standar dan risiko. Penguji
 
 Sebelum pengujian, tentukan metode, batas/parameter, alat ukur, kondisi instalasi dan kriteria penerimaan. Pengujian tidak boleh merusak peralatan atau menimbulkan bahaya; jika suatu pengujian tidak dapat dilakukan, catat alasan, keterbatasan dan dampaknya terhadap kesimpulan.
 
+## 9. Pemeriksaan instalasi penyalur petir
+
+Pemeriksaan IPP dilakukan berdasarkan desain, jenis sistem, standar yang digunakan, kondisi instalasi, riwayat dan lingkup penugasan. Pemeriksaan sistem konvensional dan sistem dengan komponen elektronik/aktif harus mengikuti basis teknis masing-masing; tidak menerapkan metode atau kriteria yang tidak sesuai sistem.
+
+### 9.1 Penelaahan desain dan identifikasi sistem
+- Telaah gambar, desain, spesifikasi, perhitungan, dokumentasi instalasi, riwayat pemeriksaan dan pemeliharaan.
+- Identifikasi jenis sistem penyalur petir, konfigurasi, area proteksi, jalur konduktor, titik terminasi, titik pembumian dan komponen terkait.
+- Identifikasi perubahan struktur/bangunan, atap, peralatan, antena, instalasi utilitas atau penambahan komponen yang dapat memengaruhi sistem.
+- Catat bagian yang tidak dapat diakses atau tidak dapat diverifikasi.
+
+### 9.2 Terminasi udara (air terminal)
+Periksa sesuai desain dan akses aman:
+- keberadaan, jumlah, lokasi dan konfigurasi terminasi udara;
+- kondisi fisik, korosi, kerusakan, deformasi, kelonggaran atau kehilangan komponen;
+- kekuatan/keutuhan penyangga, braket dan sambungan yang dapat diperiksa;
+- kondisi serta kontinuitas koneksi ke konduktor penyalur;
+- perubahan atap, struktur atau objek yang dapat memengaruhi cakupan/proteksi;
+- kondisi komponen khusus sesuai desain sistem.
+
+Pemeriksaan visual tidak membuktikan kecukupan area proteksi; penilaian desain atau perubahan harus dilakukan berdasarkan metode teknis yang sesuai.
+
+### 9.3 Konduktor penyalur
+- Periksa jalur konduktor dari terminasi udara menuju sistem pembumian.
+- Periksa kondisi fisik, korosi, kerusakan, kelonggaran, sambungan, klem, penyangga dan konektor.
+- Periksa rute, perlindungan terhadap kerusakan mekanis dan kondisi pemasangan terhadap desain.
+- Periksa sambungan, perubahan jalur, titik inspeksi dan komponen yang memungkinkan verifikasi.
+- Periksa potensi pemisahan atau jarak terhadap instalasi lain sesuai desain dan standar yang menjadi basis.
+- Catat jalur yang terhalang, tertutup, tersembunyi atau tidak dapat diakses.
+
+### 9.4 Sambungan dan konektor
+- Periksa sambungan antara terminasi udara, konduktor penyalur, komponen penghubung dan sistem pembumian.
+- Periksa klem, lug, sambungan mekanis, konektor dan akses sambungan.
+- Periksa korosi, retak, kelonggaran, perubahan, kerusakan atau indikasi sambungan tidak memadai.
+- Periksa kompatibilitas material dan indikasi korosi galvanik jika relevan.
+- Verifikasi kekencangan atau kondisi sambungan hanya menggunakan metode yang sesuai; jangan melakukan pengencangan tanpa dasar teknis atau prosedur.
+- Rekam sambungan yang tidak dapat diperiksa.
+
+### 9.5 Sistem pembumian penyalur petir
+- Identifikasi konfigurasi pembumian sesuai gambar dan kondisi aktual, termasuk elektroda, penghantar, sambungan, titik uji dan komponen yang relevan.
+- Periksa kondisi akses, korosi, kerusakan, koneksi, penandaan dan proteksi mekanis.
+- Periksa sambungan konduktor penyalur dengan sistem pembumian dan titik pemeriksaan.
+- Periksa kondisi area pembumian, perubahan tanah/permukaan, pekerjaan konstruksi atau gangguan yang dapat memengaruhi sistem.
+- Lakukan pengukuran sesuai metode yang dipilih, standar dan rencana pemeriksaan. Metode pengukuran dapat bergantung pada konfigurasi elektroda, sistem terintegrasi, kondisi lokasi serta tujuan pengujian.
+- Catat metode, instrumentasi, titik ukur, kondisi, data aktual, keterbatasan dan kriteria evaluasi.
+- Nilai resistansi pembumian tidak boleh menjadi satu-satunya indikator kelayakan IPP; kondisi keseluruhan, kontinuitas, konfigurasi, desain dan kriteria yang relevan juga dievaluasi.
+
+### 9.6 Bonding dan koordinasi sistem
+- Identifikasi bonding yang dipersyaratkan pada struktur, instalasi logam, utilitas dan sistem terkait sesuai desain.
+- Periksa kondisi koneksi, kontinuitas yang dapat diverifikasi, korosi, kelonggaran dan kerusakan.
+- Evaluasi potensi beda potensial, jalur arus dan integrasi dengan sistem pembumian instalasi listrik sesuai basis teknis.
+- Periksa kebutuhan serta kondisi SPD (surge protective device) pada sistem yang relevan, termasuk identifikasi, indikator, koneksi, proteksi dan status perangkat sesuai petunjuk pabrikan.
+- Periksa kesesuaian perubahan instalasi atau perangkat elektronik terhadap koordinasi proteksi yang ditetapkan.
+- Pengujian dan evaluasi SPD dilakukan berdasarkan jenis, instruksi pabrikan, desain dan metode yang sesuai; pemeriksaan visual tidak selalu memastikan fungsi perangkat.
+
+### 9.7 Pemeriksaan setelah sambaran petir atau perubahan
+Pemeriksaan khusus dipertimbangkan setelah:
+- laporan atau indikasi sambaran petir pada bangunan/instalasi;
+- kerusakan, gangguan atau alarm pada sistem;
+- modifikasi struktur, atap, terminasi, jalur konduktor, pembumian atau instalasi terkait;
+- pekerjaan konstruksi yang berpotensi merusak sistem;
+- hasil pemeriksaan sebelumnya menunjukkan kondisi yang memerlukan verifikasi;
+- interval atau persyaratan pemeriksaan yang ditetapkan peraturan, desain atau program pemeliharaan.
+
+Pemeriksaan setelah kejadian meliputi penelaahan informasi kejadian, visual sistem, koneksi dan komponen yang relevan, pengujian yang diperlukan serta penilaian kerusakan/risiko. Jika ditemukan kerusakan atau ketidakpastian signifikan, sistem atau bagian terkait harus ditangani sesuai rekomendasi teknis dan ketentuan sebelum dinyatakan dapat digunakan.
+
+## 10. Evaluasi hasil, ketidaksesuaian dan tindakan
+
+### 10.1 Evaluasi hasil
+- Evaluasi semua data visual, pengukuran, pengujian dan dokumen terhadap persyaratan yang telah ditentukan.
+- Pastikan kriteria berasal dari regulasi, standar, desain, spesifikasi atau manual yang relevan dan dapat ditelusuri.
+- Pertimbangkan kondisi instalasi, cakupan pemeriksaan, keterbatasan, data yang tidak tersedia dan ketidakpastian pengukuran.
+- Jangan mengubah atau memilih kriteria penerimaan setelah melihat hasil untuk membenarkan kondisi.
+- Bedakan kondisi yang memenuhi, tidak memenuhi, belum dapat ditentukan dan tidak diperiksa/tidak berlaku sesuai sistem pelaporan yang digunakan.
+
+### 10.2 Klasifikasi temuan
+Temuan dapat dikategorikan menurut sistem klasifikasi CMJ yang ditetapkan. Sebagai kerangka sementara:
+- **Kritis/berbahaya:** Kondisi yang berpotensi menimbulkan bahaya serius atau proteksi utama tidak dapat dipastikan; komunikasikan segera, amankan atau rekomendasikan penghentian/pembatasan sesuai kewenangan.
+- **Mayor:** Ketidaksesuaian signifikan yang memerlukan perbaikan dan verifikasi sebelum keputusan penggunaan tertentu.
+- **Minor/observasi:** Kondisi atau penyimpangan yang perlu perbaikan, pemantauan atau tindakan terjadwal.
+- **Belum dapat dievaluasi:** Bukti, akses, metode atau kriteria tidak memadai untuk menentukan status; keterbatasan dan tindakan yang diperlukan harus dinyatakan.
+
+Klasifikasi ini adalah kerangka internal dan harus disesuaikan dengan ketentuan resmi, tingkat risiko, kompetensi serta format pelaporan CMJ; bukan pengganti klasifikasi regulator.
+
+### 10.3 Penanganan dan komunikasi temuan
+- Catat lokasi, komponen, deskripsi, bukti, referensi, hasil ukur dan evaluasi.
+- Komunikasikan temuan berisiko tinggi segera kepada pihak pengelola dan penanggung jawab teknis.
+- Rekomendasikan pengamanan, pembatasan, penghentian atau perbaikan berdasarkan risiko, bukti dan kewenangan.
+- Jangan melakukan perbaikan, perubahan atau modifikasi instalasi sebagai bagian pemeriksaan tanpa penugasan, kompetensi, izin dan prosedur pekerjaan yang terpisah.
+- Susun rekomendasi tindakan yang dapat ditelusuri, termasuk kebutuhan verifikasi ulang.
+
+### 10.4 Tindak lanjut dan verifikasi
+- Pemilik/pengelola instalasi menetapkan pelaksana dan jadwal perbaikan.
+- Perbaikan dilakukan personel yang kompeten sesuai prosedur kerja dan persyaratan yang berlaku.
+- Verifikasi tindak lanjut dilakukan sesuai sifat temuan: telaah dokumen, inspeksi, pengukuran atau pengujian ulang.
+- Catat bukti perbaikan, hasil verifikasi, tanggal, pelaksana dan status penutupan.
+- Temuan tidak dinyatakan selesai hanya berdasarkan pemberitahuan lisan atau foto jika verifikasi teknis diperlukan.
+- Jika belum selesai, status temuan dan keterbatasan harus tetap tercantum dalam laporan atau rekaman tindak lanjut.
+
