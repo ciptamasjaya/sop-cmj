@@ -1,10 +1,12 @@
 # DRAF REKONSTRUKSI — Checklist Instalasi Penyalur Petir (Paket B)
 
+> **Penyempurnaan Tahap 10/13:** struktur item dipertahankan; jenis verifikasi dipisahkan secara eksplisit (review dokumen, observasi visual, pengukuran/pengujian, evaluasi teknis, rekaman). Kolom metode/bukti menjelaskan pendekatan, bukan kriteria lulus. Kriteria penerimaan tetap harus ditetapkan dari sumber yang telah diverifikasi.
+
 > **Status: DRAFT KERJA — belum disahkan.** Kriteria, metode pengukuran dan basis teknis harus diverifikasi sesuai desain, standar, kondisi instalasi dan lingkup. Bukan formulir operasional terkendali.
 
 ## B.1 Administrasi, desain dan identifikasi
 
-| ID | Item | Metode/bukti | Status/catatan |
+| ID | Item verifikasi | Jenis verifikasi / bukti | Hasil / catatan (termasuk keterbatasan) |
 |---|---|---|---|
 | B1-01 | Identitas lokasi, bangunan dan pemilik/pengelola tercatat | Dokumen | |
 | B1-02 | Lingkup, batas pemeriksaan dan sistem yang diperiksa teridentifikasi | Dokumen | |
@@ -103,7 +105,7 @@
 
 ## B.9 Pengukuran, pengujian dan pasca-sambaran
 
-| ID | Pengujian/parameter | Metode/standar dan kriteria (setelah verifikasi) | Data aktual | Status/catatan |
+| ID | Parameter / objek uji | Metode, sumber dan kriteria (diisi setelah verifikasi) | Data aktual | Hasil / keterbatasan |
 |---|---|---|---|---|
 | B9-01 | Kontinuitas jalur konduktor/komponen | | | |
 | B9-02 | Parameter pembumian dengan metode yang sesuai sistem | | | |
@@ -137,7 +139,7 @@
 
 ## B.11 Rekaman pemeriksaan
 
-| Rekaman | Tersedia/identifikasi |
+| Rekaman wajib diidentifikasi | Bukti / lokasi rekaman |
 |---|---|
 | Identitas lokasi, penugasan dan lingkup | |
 | Desain dan dokumen IPP | |
@@ -149,6 +151,20 @@
 | Temuan, rekomendasi dan keterbatasan | |
 | Tindak lanjut dan verifikasi | |
 | Laporan final | |
+
+
+## Aturan pengisian dan penilaian (Tahap 10)
+
+Jenis verifikasi pada kolom metode/bukti harus dibaca sebagai berikut:
+- **Dokumen (D):** telaah desain, gambar, spesifikasi, laporan terdahulu, manual, perhitungan atau catatan.
+- **Visual (V):** observasi langsung atas komponen dan kondisi yang dapat diakses; tidak menyimpulkan kecukupan desain atau fungsi tersembunyi.
+- **Pengukuran/pengujian (U):** dilakukan hanya jika metode, titik ukur, kondisi, instrumen, kriteria dan keselamatan telah ditentukan serta disetujui.
+- **Evaluasi teknis (E):** penilaian/analisis terhadap desain, konfigurasi, data atau hasil ukur berdasarkan basis yang ditelusuri.
+- **Rekaman (R):** pencatatan bukti, data, foto, keterbatasan, temuan dan tindak lanjut.
+
+Jenis verifikasi dapat dikombinasikan. Status hasil bukan otomatis lulus/gagal; sebelum kriteria tersedia, gunakan status deskriptif seperti **terverifikasi**, **perlu klarifikasi**, **tidak dapat diverifikasi**, **temuan**, atau **tidak berlaku (dengan alasan)**. Jangan menyatakan memenuhi/tidak memenuhi tanpa kriteria dan basis yang dapat ditelusuri.
+
+Kriteria penerimaan, nilai numerik, interval, metode ukur, serta keputusan kelayakan tetap **pending** apabila sumber, edisi, klausul, applicability atau desain belum dikonfirmasi. Checklist ini bukan pengganti perhitungan desain, prosedur pengujian, atau laporan hasil pemeriksaan.
 
 ## Catatan review
 
