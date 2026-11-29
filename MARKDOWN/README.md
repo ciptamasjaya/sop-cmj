@@ -32,6 +32,8 @@ Artefak rekonstruksi berikut bukan SOP dan bukan formulir operasional; seluruhny
 - [Matriks keterlacakan checklist penyalur petir (Paket B)](instalasi-listrik-dan-penyalur-petir/WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md)
 - [Verifikasi referensi regulasi dan standar](instalasi-listrik-dan-penyalur-petir/WORK-VERIFIKASI-REFERENSI-REGULASI-STANDAR.md)
 - [Audit konsistensi checklist](instalasi-listrik-dan-penyalur-petir/WORK-AUDIT-KONSISTENSI-CHECKLIST.md) — temuan struktural/editorial; belum memvalidasi klausul teknis atau kriteria penerimaan.
+- [Verifikasi awal regulasi 2026](instalasi-listrik-dan-penyalur-petir/WORK-VERIFIKASI-AWAL-REGULASI-2026.md) — status Permenaker 12/2015 jo. 33/2015 dan 11/2026 serta PER.02/MEN/1989 jo. 31/2015.
+- [Pemetaan pasal PER.02/MEN/1989](instalasi-listrik-dan-penyalur-petir/WORK-PEMETAAN-PASAL-PER02-1989.md) — pasal 50–54 dan batas konsolidasinya; bukan kriteria final checklist.
 
 ## Formulir perencanaan PTP
 

@@ -2,10 +2,12 @@
 
 > Dokumen kerja verifikasi referensi. Ini bukan pengganti salinan resmi peraturan, standar berlisensi, atau review ahli. Verifikasi status dilakukan melalui indeks resmi; verifikasi klausul teknis lengkap masih diperlukan sebelum mengunci kriteria checklist.
 
+> **Pembaruan (29 November 2026):** status regulasi terbaru, termasuk pencabutan sebagian Permenaker 12/2015 oleh Permenaker 11/2026, dicatat di [WORK-VERIFIKASI-AWAL-REGULASI-2026.md](WORK-VERIFIKASI-AWAL-REGULASI-2026.md). Verifikasi awal di bawah harus dibaca bersama pembaruan tersebut.
+
 ## 1. Regulasi K3 listrik
 
 ### 1.1 Permenaker No. 12 Tahun 2015
-**Status pada indeks JDIH Kemnaker: berlaku.** Mengatur K3 listrik di tempat kerja, termasuk perencanaan, pemasangan, penggunaan, perubahan, pemeliharaan, pemeriksaan dan pengujian instalasi/perlengkapan/peralatan listrik. Pasal 2–5 menjadi landasan utama untuk checklist K3 listrik, dengan standar bidang kelistrikan sebagai rujukan teknis.
+**Status pada indeks JDIH Kemnaker: berlaku, dengan pencabutan sebagian oleh Permenaker 11/2026.** Mengatur K3 listrik di tempat kerja, termasuk perencanaan, pemasangan, penggunaan, perubahan, pemeliharaan, pemeriksaan dan pengujian instalasi/perlengkapan/peralatan listrik. Pasal 2–5 menjadi landasan utama untuk checklist K3 listrik, dengan standar bidang kelistrikan sebagai rujukan teknis.
 
 Implikasi checklist:
 - Identifikasi sistem, lingkup, perubahan, pemeliharaan dan pemeriksaan.

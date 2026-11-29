@@ -150,3 +150,12 @@ Branch `docs/audit-konsistensi-checklist-listrik-petir` di-merge ke `main` denga
 - Perbaikan langsung: cakupan matriks Paket B diselaraskan menjadi B1–B11 termasuk rekaman, frasa "Jenis/configuration" diperbaiki, dan struktur Paket A ditambah A10 — Rekaman pemeriksaan.
 - Duplikasi bagian "Audit konsistensi" pada catatan rekonstruksi disatukan menjadi satu bagian 14.
 - Audit bersifat struktural/editorial. Klausul PUIL/SNI/IEC dan acceptance criteria teknis masih pending, sehingga status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
+
+## 16. Verifikasi regulasi listrik/penyalur petir
+
+Branch `docs/verifikasi-regulasi-listrik-petir` di-merge ke `main` dengan commit `f69795e` sebagai dasar perubahan sebelum peninjauan.
+
+- [WORK-VERIFIKASI-AWAL-REGULASI-2026.md](../../instalasi-listrik-dan-penyalur-petir/WORK-VERIFIKASI-AWAL-REGULASI-2026.md) mencatat pencabutan sebagian Permenaker 12/2015 oleh Permenaker 11/2026 pada Pasal 1 angka 13 dan Pasal 10 ayat (1), serta perubahan PER.02/MEN/1989 oleh Permenaker 31/2015 (Pasal 49A dan 49B).
+- [WORK-PEMETAAN-PASAL-PER02-1989.md](../../instalasi-listrik-dan-penyalur-petir/WORK-PEMETAAN-PASAL-PER02-1989.md) memetakan Pasal 50–54 ke kelompok checklist B; nilai 5 ohm pada Pasal 54 ayat (1) dicatat sebagai teks peraturan yang **belum** boleh dipakai sebelum applicability, metode, dan status konsolidasi dikonfirmasi.
+- Verifikasi referensi listrik lama diperbarui agar tidak menyatakan Permenaker 12/2015 jo. 33/2015 sebagai kerangka yang belum terpengaruh aturan 2026.
+- Ini baru verifikasi awal atas metadata dan materi pokok sumber resmi, bukan audit pasal lengkap. Klausul, edisi, konsolidasi, review ahli, dan acceptance criteria masih pending; status dokumen tetap draf kerja, belum ditinjau dan belum disahkan.
