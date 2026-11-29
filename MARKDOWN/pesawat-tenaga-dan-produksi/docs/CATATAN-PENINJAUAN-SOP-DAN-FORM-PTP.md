@@ -159,3 +159,12 @@ Branch `docs/verifikasi-regulasi-listrik-petir` di-merge ke `main` dengan commit
 - [WORK-PEMETAAN-PASAL-PER02-1989.md](../../instalasi-listrik-dan-penyalur-petir/WORK-PEMETAAN-PASAL-PER02-1989.md) memetakan Pasal 50–54 ke kelompok checklist B; nilai 5 ohm pada Pasal 54 ayat (1) dicatat sebagai teks peraturan yang **belum** boleh dipakai sebelum applicability, metode, dan status konsolidasi dikonfirmasi.
 - Verifikasi referensi listrik lama diperbarui agar tidak menyatakan Permenaker 12/2015 jo. 33/2015 sebagai kerangka yang belum terpengaruh aturan 2026.
 - Ini baru verifikasi awal atas metadata dan materi pokok sumber resmi, bukan audit pasal lengkap. Klausul, edisi, konsolidasi, review ahli, dan acceptance criteria masih pending; status dokumen tetap draf kerja, belum ditinjau dan belum disahkan.
+
+## 17. Pemetaan teknis per ID Paket B
+
+Branch `docs/detail-pemetaan-paket-b-ipp` di-merge ke `main` dengan commit `7fdc081` sebagai dasar perubahan sebelum peninjauan.
+
+- [WORK-PEMETAAN-TEKNIS-PER-ID-PAKET-B.md](../../instalasi-listrik-dan-penyalur-petir/WORK-PEMETAAN-TEKNIS-PER-ID-PAKET-B.md) merinci objek, bukti lapangan/dokumen, dan pertanyaan verifikasi untuk kelompok ID B1–B11.
+- Pemetaan ini menerjemahkan checklist ke kebutuhan verifikasi teknis, bukan menetapkan kriteria lulus/gagal, klausul spesifik, atau acceptance criteria. Nomor klausul PER.02/MEN/1989 yang sudah dipetakan tetap merujuk ke dokumen verifikasi pasal sebelumnya.
+- Nilai 5 ohm tetap tidak otomatis dipakai; applicability, metode, konfigurasi, dan status konsolidasi harus dikonfirmasi lebih dulu.
+- Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
