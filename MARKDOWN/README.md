@@ -38,6 +38,8 @@ Artefak rekonstruksi berikut bukan SOP dan bukan formulir operasional; seluruhny
 - [Pemetaan klausul teknis Paket B](instalasi-listrik-dan-penyalur-petir/WORK-PEMETAAN-KLAUSUL-TEKNIS-PAKET-B.md) — pasal PER.02/MEN/1989 per ID, dengan batas konsolidasi; bukan pengesahan kriteria operasional.
 - [Konsolidasi regulasi dan standar teknis IPP](instalasi-listrik-dan-penyalur-petir/WORK-KONSOLIDASI-REGULASI-STANDAR-IPP.md) — hierarki sumber, keputusan sementara, dan register gap; bukan legal opinion atau acceptance criteria.
 - [Validasi metode ukur dan kriteria penerimaan IPP](instalasi-listrik-dan-penyalur-petir/WORK-VALIDASI-METODE-UKUR-KRITERIA-PENERIMAAN-IPP.md) — gerbang validasi dan register kriteria; belum mengunci metode, angka, atau acceptance criteria.
+- [Pemisahan dokumen kerja dan operasional IPP](instalasi-listrik-dan-penyalur-petir/WORK-PEMISAHAN-DOKUMEN-KERJA-DAN-OPERASIONAL-IPP.md) — inventaris artefak kerja dan calon dokumen operasional; belum diterbitkan.
+- [Review teknis akhir dan gate penerbitan Paket B](instalasi-listrik-dan-penyalur-petir/WORK-REVIEW-TEKNIS-AKHIR-PAKET-B.md) — keputusan "belum dapat diterbitkan", hold codes, dan syarat penerbitan.
 
 ## Formulir perencanaan PTP
 

@@ -204,3 +204,21 @@ Branch `validation/metode-ukur-kriteria-ipp` di-merge ke `main` dengan commit `c
 - Tidak ada angka universal yang disahkan: nilai 5 ohm, interval pemeriksaan, batas kontinuitas, tegangan uji, jarak, dan kriteria SPD tidak dipindahkan menjadi pass/fail tanpa applicability, konsolidasi, standar, desain, dan metode terverifikasi.
 - Metode pembumian tidak bersifat universal; fall-of-potential dan clamp-on masing-masing memiliki syarat konfigurasi dan batas. Jika gerbang kritis belum terpenuhi, hasil dicatat sebagai *belum dapat dinilai / basis pending*.
 - Tahap 11/13 belum selesai sampai sumber clause-level, kriteria applicable, dan metode spesifik ditelaah serta disetujui reviewer teknis dan diuji pada konfigurasi nyata. Ini bukan SOP atau prosedur ukur lapangan. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
+
+## 22. Pemisahan dokumen kerja dan operasional IPP
+
+Branch `docs/finalisasi-dokumen-kerja-paket-b` di-merge ke `main` (commit `a2dc671`, `95603ca`; merge `1586aab`).
+
+- [WORK-PEMISAHAN-DOKUMEN-KERJA-DAN-OPERASIONAL-IPP.md](../../instalasi-listrik-dan-penyalur-petir/WORK-PEMISAHAN-DOKUMEN-KERJA-DAN-OPERASIONAL-IPP.md) memisahkan artefak rekonstruksi/analisis (WORK) dari calon dokumen operasional dan inventarisnya. Catatan review ini tetap berada di kelompok dokumen kerja PTP.
+- [WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md](../../instalasi-listrik-dan-penyalur-petir/WORK-DRAF-CHECKLIST-PENYALUR-PETIR.md) diberi batas penggunaan Tahap 12/13: bukan checklist operasional terkendali sebelum review teknis, validasi metode/kriteria, persetujuan, kode/revisi, dan distribusi.
+- Delapan kelompok calon dokumen operasional beserta syarat penerbitannya dicatat, termasuk SOP pemeriksaan IPP, checklist operasional, lembar metode, form data ukur, form temuan, form verifikasi tindak lanjut, template laporan, dan JSA/izin.
+- Belum ada dokumen operasional yang diterbitkan atau diberi status berlaku. Status PTP tidak berubah.
+
+## 23. Review teknis akhir dan gate penerbitan Paket B
+
+Branch `review/teknis-akhir-paket-b` di-merge ke `main` dengan commit `5229f70` sebagai dasar perubahan sebelum peninjauan.
+
+- [WORK-REVIEW-TEKNIS-AKHIR-PAKET-B.md](../../instalasi-listrik-dan-penyalur-petir/WORK-REVIEW-TEKNIS-AKHIR-PAKET-B.md) menyimpulkan **belum dapat diterbitkan** sebagai dokumen operasional terkendali; review bersifat dokumenter atas artefak repo, bukan inspeksi lapangan.
+- Hold codes TH-01–TH-09, RH-01–RH-03, dan DC-01–DC-03 merangkum alasan: basis regulasi/standar belum terverifikasi, kriteria dan metode belum disahkan, uji coba belum dibuktikan, review ahli/approval belum ada, serta identitas dan pengendalian dokumen belum lengkap.
+- Syarat penerbitan mencakup basis dan ruang lingkup, metode dan kriteria, keselamatan dan kompetensi, bukti/rekaman dan uji coba, serta review/approval/rilis; N/A wajib beralasan dan disetujui.
+- Ini Tahap 13/13: dokumen review kerja, bukan persetujuan teknis atau bukti penerbitan. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
