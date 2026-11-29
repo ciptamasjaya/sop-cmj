@@ -125,9 +125,9 @@ Hal tersebut harus disusun dalam checklist final atau metode kerja berdasarkan r
 - [x] Membuat peta rekonstruksi dan struktur checklist.
 - [ ] Menginventarisasi sumber internal CMJ.
 - [x] Verifikasi awal status regulasi dan peta kandidat standar (klausul teknis masih perlu review).
-- [ ] Rekonstruksi checklist instalasi listrik (paket A).
+- [x] Rekonstruksi kerangka checklist instalasi listrik (paket A); mapping keterlacakan konseptual ditambahkan, klausul final pending.
 - [ ] Rekonstruksi checklist penyalur petir (paket B).
-- [ ] Review teknis item, metode dan kriteria.
+- [ ] Review teknis item, metode dan kriteria terhadap salinan standar lengkap.
 - [ ] Pisahkan formulir/checklist final dari dokumen kerja rekonstruksi.
 - [ ] Review, validasi dan pengendalian dokumen final.
 
@@ -142,3 +142,8 @@ Hal tersebut harus disusun dalam checklist final atau metode kerja berdasarkan r
 ## 11. Hasil verifikasi referensi awal
 
 Hasil dan matriks keterlacakan disimpan terpisah pada `WORK-VERIFIKASI-REFERENSI-REGULASI-STANDAR.md`. Verifikasi awal mengonfirmasi status JDIH untuk Permenaker 12/2015, PER.02/MEN/1989 dan perubahan Permenaker 31/2015; mapping klausul teknis PUIL/SNI/IEC belum dianggap selesai. Checklist tetap draft dan tidak boleh menetapkan angka kriteria generik tanpa basis.
+
+
+## 12. Paket A — mapping keterlacakan
+
+Mapping konseptual per ID item Checklist Instalasi Listrik dicatat pada `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-INSTALASI-LISTRIK.md`. Mapping ini memisahkan basis referensi, bukti yang perlu direkam, dan kriteria yang belum boleh diasumsikan. Klausul spesifik dan nilai penerimaan belum final.
