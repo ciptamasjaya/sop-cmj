@@ -168,3 +168,12 @@ Branch `docs/detail-pemetaan-paket-b-ipp` di-merge ke `main` dengan commit `7fdc
 - Pemetaan ini menerjemahkan checklist ke kebutuhan verifikasi teknis, bukan menetapkan kriteria lulus/gagal, klausul spesifik, atau acceptance criteria. Nomor klausul PER.02/MEN/1989 yang sudah dipetakan tetap merujuk ke dokumen verifikasi pasal sebelumnya.
 - Nilai 5 ohm tetap tidak otomatis dipakai; applicability, metode, konfigurasi, dan status konsolidasi harus dikonfirmasi lebih dulu.
 - Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
+
+## 18. Pemetaan klausul teknis Paket B
+
+Branch `docs/klausul-teknis-paket-b-ipp` di-merge ke `main` dengan commit `8a0b0d9` sebagai dasar perubahan sebelum peninjauan.
+
+- [WORK-PEMETAAN-KLAUSUL-TEKNIS-PAKET-B.md](../../instalasi-listrik-dan-penyalur-petir/WORK-PEMETAAN-KLAUSUL-TEKNIS-PAKET-B.md) memetakan pasal 1–54 PER.02/MEN/1989 dari PDF resmi JDIH ke kelompok ID B3–B11.
+- Klausul kandidat diberi status "teridentifikasi", "parsial", atau "perlu review"; angka, dimensi, jarak, dan material historis tidak otomatis menjadi kriteria penerimaan. Ketentuan Pasal 50–54 wajib dikonsolidasikan dengan Permenaker 31/2015 dan perubahan berikutnya.
+- Penomoran diselaraskan dengan checklist: B7 dan B8 hanya sampai 06, B11 adalah kelompok rekaman tanpa sub-ID bernomor. Baris "aspek lintas item" tidak menambah ID baru.
+- Ini bukan pengesahan kriteria operasional maupun audit klausul final. Status tetap draf kerja, belum ditinjau dan belum disahkan; status PTP tidak berubah.
