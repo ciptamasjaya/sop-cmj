@@ -156,3 +156,8 @@
 - Kriteria, metode, interval dan nilai harus ditelusuri ke referensi yang diverifikasi.
 - Kecukupan desain IPP tidak dapat disimpulkan hanya melalui pemeriksaan visual.
 - Checklist final memerlukan review ahli, validasi, kode dokumen, revisi dan pengesahan.
+
+
+## Referensi matriks keterlacakan
+
+Mapping konseptual ID Paket B, basis verifikasi, bukti minimum dan catatan pengendalian terdapat di `WORK-MATRIKS-KETERLACAKAN-CHECKLIST-PENYALUR-PETIR.md`. Matriks tidak menetapkan kriteria teknis final.
